@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Eine verbesserte Version des Raketenkörpers'
-  name: '&eFortgeschrittener Raketenrumpf'
+  name: 'Fortgeschrittener Raketenrumpf'
   type:
   - '&7&oKomponente'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Anti-Raketen / Anti-Elytren'
   - '&7Anti-Raketen-Variante'
   - '&7''Timmys Feuerwerk wurde abgesagt'''
-  name: '&eAbwehrrakete'
+  name: 'Abwehrrakete'
   stats:
   - '&8⇨ &7Reichweite: &e600 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7die eine Elytra benutzen'
   - '&7Ausgenommen sind jene mit der'
   - '&7ID, die hier zugewiesen ist'
-  name: '&6Elytra-Abwehrwerfer'
+  name: 'Elytra-Abwehrwerfer'
   type:
   - '&7&oMaschine'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Anti-Raketen / Anti-Elytren'
   - '&7Anti-Raketen-Variante'
   - '&7''Timmys Feuerwerk wurde abgesagt'''
-  name: '&eAnti-Elytra-Rakete'
+  name: 'Anti-Elytra-Rakete'
   stats:
   - '&8⇨ &7Reichweite: &e700 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Erfasst und schießt andere Raketen im Bereich ab.'
-  name: '&6Raketenabwehrwerfer'
+  name: 'Raketenabwehrwerfer'
   type:
   - '&7&oMaschine'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Giftig'
   - '&7Verursacht einen langsamen und schmerzhaften Tod!'
-  name: '&eChlor'
+  name: 'Chlor'
   type:
   - '&7&oRohstoff'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Ein Kügelchen Chlor'
-  name: '&eChlortablette'
+  name: 'Chlortablette'
   type:
   - '&7&oRohstoff'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7So stark komprimiert, dass es fest wurde'
-  name: '&eKomprimiertes Sprengpulver'
+  name: 'Komprimiertes Sprengpulver'
   type:
   - '&7&oRohstoff'
 EXPLOSIVEPOWDER:
   description:
   - '&7Mit Vorsicht behandeln!'
-  name: '&eSprengpulver'
+  name: 'Sprengpulver'
   type:
   - '&7&oRohstoff'
 GROUNDLAUNCHER:
   description:
   - '&7Beschießt einen festgelegten Bereich am Boden.'
-  name: '&6Boden-zu-Boden-Raketenwerfer'
+  name: 'Boden-zu-Boden-Raketenwerfer'
   stats:
   - '&8⇨ &7Standard-Reiseflughöhe: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Es wird dich führen?!?'
-  name: '&eHandbuch'
+  name: 'Handbuch'
   type:
   - '&7&oSonstiges'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Ein Sprengkopf voller schwerer Sprengstoffe'
-  name: '&eSchwerer Sprengkopf'
+  name: 'Schwerer Sprengkopf'
   type:
   - '&7&oKomponente'
 ICBMMISSILEBODY:
   description:
   - '&7Zur Perfektion konstruiert, elegant, tödlich.'
   - '&7Der Körper der ICBM-Rakete'
-  name: '&eICBM-Rumpf'
+  name: 'ICBM-Rumpf'
   type:
   - '&7&oKomponente'
 MANPAD:
   description:
   - '&7Handliches Anti-Raketen-Gerät'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oWaffe'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Ob das wohl bei Panzern wirkt?'
-  name: '&cMine'
+  name: 'Mine'
   stats:
   - '&8⇨ &7Sprengkraft: &e8'
   - '&8⇨ &7Zufallsschaden: &eBis zu 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG-Rakete'
   - '&7Normale Variante'
   - '&7''Deine freundliche Rakete von nebenan'''
-  name: '&eBzB-Rakete'
+  name: 'BzB-Rakete'
   stats:
   - '&8⇨ &7Reichweite: &e1000 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG-Rakete'
   - '&7Präzise Variante'
   - '&7''Deine freundliche raumräumende Rakete'''
-  name: '&eBzB-Rakete AC'
+  name: 'BzB-Rakete AC'
   stats:
   - '&8⇨ &7Reichweite: &e1250 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Fortgeschrittene GtG-Raketen'
   - '&7Präzise Variante'
   - '&7''Ziemlich genau, schätze ich'''
-  name: '&eFortgeschrittene BzB-Rakete AC'
+  name: 'Fortgeschrittene BzB-Rakete AC'
   stats:
   - '&8⇨ &7Reichweite: &e2000 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Fortgeschrittene GtG-Raketen'
   - '&7Normale Variante'
   - '&7''Angetrieben von KI (technisch gesehen)'''
-  name: '&eFortgeschrittene BzB-Rakete'
+  name: 'Fortgeschrittene BzB-Rakete'
   stats:
   - '&8⇨ &7Reichweite: &e2000 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Panzerbrechende GtG-Rakete'
   - '&7AP Stufe 1'
   - '&7''Dein Keller ist nicht mehr lange sicher!'''
-  name: '&eBzB-Rakete AP'
+  name: 'BzB-Rakete AP I'
   stats:
   - '&8⇨ &7Durchschlägt 1 Block vor der Explosion'
   - '&8⇨ &7Kommt nicht durch Obsidian'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Panzerbrechende GtG-Rakete'
   - '&7AP Stufe 3'
   - '&7''Dein Bunker ist definitiv nicht mehr lange sicher!'''
-  name: '&eBzB-Rakete AP'
+  name: 'BzB-Rakete AP III'
   stats:
   - '&8⇨ &7Durchschlägt 2 Blöcke vor der Explosion'
   - '&8⇨ &775% Chance, durch Obsidian zu kommen'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Panzerbrechende GtG-Rakete'
   - '&7AP Stufe 2'
   - '&7''Dein Bunker ist nicht mehr lange sicher!'''
-  name: '&eBzB-Rakete AP'
+  name: 'BzB-Rakete AP II'
   stats:
   - '&8⇨ &7Durchschlägt 1 Block vor der Explosion'
   - '&8⇨ &750% Chance, durch Obsidian zu kommen'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Raketenkörper mit einem Flugcomputer darin'
-  name: '&eRaketenrumpf'
+  name: 'Raketenrumpf'
   type:
   - '&7&oKomponente'
 MISSILECLUSTER:
   description:
   - '&7Streurakete, setzt vor dem Einschlag viele Raketen frei'
   - '&7''Entfernt Dörfer schneller, als du schreien kannst!'''
-  name: '&cStreurakete'
+  name: 'Streurakete'
   stats:
   - '&8⇨ &7Reichweite: &e1600 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Hat einen großen Explosionsradius, aber wenig Schaden'
   - '&7Wird zum Abbauen verwendet'
   - '&7''Besser als 100 Spitzhacken!'''
-  name: '&cAushubrakete'
+  name: 'Aushubrakete'
   stats:
   - '&8⇨ &7Reichweite: &e100 Blöcke'
   - '&8⇨ &7Sprengkraft: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Kann die Rakete besser lenken'
-  name: '&eRaketenflossen'
+  name: 'Raketenflossen'
   type:
   - '&7&oKomponente'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Reinigungsrakete'
   - '&7Setzt beim Treffen eines Ziels Giftgas frei'
   - '&7''Begehe Timmyzid.'''
-  name: '&cGasrakete'
+  name: 'Gasrakete'
   stats:
   - '&8⇨ &7Reichweite: &e1600 Blöcke'
   - '&8⇨ &7Sprengkraft: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG-Rakete'
   - '&7Hochexplosive Variante'
   - '&7''Deine nicht ganz so freundliche Rakete von nebenan'''
-  name: '&eBzB-Rakete HE'
+  name: 'BzB-Rakete HE'
   stats:
   - '&8⇨ &7Reichweite: &e1000 Blöcke'
   - '&8⇨ &7Sprengkraft: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Fortgeschrittene GtG-Raketen'
   - '&7Hochexplosive Variante'
   - '&7''Sehr gefährlich, nicht berühren'''
-  name: '&eFortgeschrittene BzB-Rakete HE'
+  name: 'Fortgeschrittene BzB-Rakete HE'
   stats:
   - '&8⇨ &7Reichweite: &e2000 Blöcke'
   - '&8⇨ &7Sprengkraft: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Langstreckenrakete'
   - '&7Interkontinentale Ballistische Rakete'
   - '&7''Nirgends ist es sicher.'''
-  name: '&cICBM-Rakete'
+  name: 'ICBM-Rakete'
   stats:
   - '&8⇨ &7Reichweite: &e7000 Blöcke'
   - '&8⇨ &7Sprengkraft: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG-Rakete'
   - '&7Weitreichende Variante'
   - '&7''Deine freundliche Stadtrakete'''
-  name: '&eBzB-Rakete LR'
+  name: 'BzB-Rakete LR'
   stats:
   - '&8⇨ &7Reichweite: &e1500 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Fortgeschrittene GtG-Raketen'
   - '&7Weitreichende Variante'
   - '&7''Mir gehen die Ideen für Sprüche aus'''
-  name: '&eFortgeschrittene BzB-Rakete LR'
+  name: 'Fortgeschrittene BzB-Rakete LR'
   stats:
   - '&8⇨ &7Reichweite: &e2500 Blöcke'
   - '&8⇨ &7Sprengkraft: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Feuerrakete'
   - '&7Napalmrakete, schleudert beim Treffer überall Feuer.'
   - '&7''Kindergarten-Entferner! Erprobt und bewährt™'''
-  name: '&cNapalmrakete'
+  name: 'Napalmrakete'
   stats:
   - '&8⇨ &7Reichweite: &e1600 Blöcke'
   - '&8⇨ &7Sprengkraft: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Sendet ein Redstone-Signal, wenn eine Rakete innerhalb von 700 Blöcken ist'
-  name: '&eRaketenradar'
+  name: 'Raketenradar'
   type:
   - '&7&oMaschine'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Fallenrakete'
   - '&7Eine kleine Explosion, die Spinnweben freisetzt'
   - '&7''Frag nicht, woraus sie besteht.'''
-  name: '&cKleberakete'
+  name: 'Kleberakete'
   stats:
   - '&8⇨ &7Reichweite: &e1600 Blöcke'
   - '&8⇨ &7Sprengkraft: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7DIESE IDS SIND GLOBAL'
   - '&7JEDER KANN SIE BEARBEITEN, WENN'
   - '&7ER DIE ID HAT'
-  name: '&6Spielerliste'
+  name: 'Spielerliste'
   type:
   - '&7&oSonstiges'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Dient zum Verfolgen von Raketen oder zu treffenden Spielern'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponente'
 ROCKETFUEL:
   description:
   - '&7Brennt mit der Kraft von 1000 Kohle...'
-  name: '&eRaketentreibstoff'
+  name: 'Raketentreibstoff'
   type:
   - '&7&oRohstoff'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Ein einfacher Computer, der eine Rakete lenken kann'
-  name: '&eEinfacher Flugcomputer'
+  name: 'Einfacher Flugcomputer'
   type:
   - '&7&oKomponente'
 SMALLBODY:
   description:
   - '&7Wird bei der Erschaffung einer Rakete verwendet'
   - '&7''Mach da bloß keine Delle rein'''
-  name: '&eKleiner Raketenrumpf'
+  name: 'Kleiner Raketenrumpf'
   type:
   - '&7&oKomponente'
 SMALLFIN:
   description:
   - '&7Wird bei der Erschaffung einer Rakete verwendet'
-  name: '&eKleine Raketenflossen'
+  name: 'Kleine Raketenflossen'
   type:
   - '&7&oKomponente'
 SMALLMISSILE:
   description:
   - '&7Kleine Boden-Boden-Rakete'
   - '&7Normale Variante'
-  name: '&eKleine BzB-Rakete'
+  name: 'Kleine BzB-Rakete'
   stats:
   - '&8⇨ &7Reichweite: &e750 Blöcke'
   - '&8⇨ &7Sprengkraft: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Kleine Boden-Boden-Rakete'
   - '&7Präzise Variante'
   - '&7''Der kleine Timmy hatte nie eine Chance'''
-  name: '&eKleine BzB-Rakete AC'
+  name: 'Kleine BzB-Rakete AC'
   stats:
   - '&8⇨ &7Reichweite: &e700 Blöcke'
   - '&8⇨ &7Sprengkraft: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Kleine Boden-Boden-Rakete'
   - '&7Hochexplosive Variante'
-  name: '&eKleine BzB-Rakete HE'
+  name: 'Kleine BzB-Rakete HE'
   stats:
   - '&8⇨ &7Reichweite: &e600 Blöcke'
   - '&8⇨ &7Sprengkraft: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Kleine Boden-Boden-Rakete'
   - '&7Weitreichende Variante'
   - '&7''Der weit entfernte Timmy hatte nie eine Chance'''
-  name: '&eKleine BzB-Rakete LR'
+  name: 'Kleine BzB-Rakete LR'
   stats:
   - '&8⇨ &7Reichweite: &e900 Blöcke'
   - '&8⇨ &7Sprengkraft: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Wird bei der Erschaffung einer Rakete verwendet.'
   - '&7''Fass das rote Teil nicht an'''
-  name: '&eKleiner Sprengkopf'
+  name: 'Kleiner Sprengkopf'
   type:
   - '&7&oKomponente'
 SUGARFUEL:
   description:
   - '&7Billig, energiereich, perfekt für kleine Raketen.'
-  name: '&eZuckertreibstoff'
+  name: 'Zuckertreibstoff'
   type:
   - '&7&oRohstoff'
 ULTRALITE_INGOT:
   description:
   - '&7Superleichter Barren für Raketen'
-  name: '&eUltraLite-Barren'
+  name: 'UltraLite-Barren'
   type:
   - '&7&oKomponente'
 ULTRALITE_PLATE:
   description:
   - '&7Eine superleichte Platte für Raketen'
-  name: '&eUltraLite-Platte'
+  name: 'UltraLite-Platte'
   type:
   - '&7&oKomponente'
 WARHEAD:
   description:
   - '&7Wird bei der Erschaffung einer Rakete verwendet.'
   - '&7''Kartoffel-ade'''
-  name: '&eRaketensprengkopf'
+  name: 'Raketensprengkopf'
   type:
   - '&7&oKomponente'
 WARHEADAP:
   description:
   - '&7Dient zur Herstellung von AP-Raketen'
   - '&7''Bunker-ade'''
-  name: '&eVerstärkter Sprengkopf'
+  name: 'Verstärkter Sprengkopf'
   type:
   - '&7&oKomponente'

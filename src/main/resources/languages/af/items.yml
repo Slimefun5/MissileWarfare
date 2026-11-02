@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7''n Opgegradeerde weergawe van die missielromp'
-  name: '&eGevorderde Missielromp'
+  name: 'Gevorderde Missielromp'
   type:
   - '&7&oKomponent'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Antimissiel / Anti-elytra'
   - '&7Antimissiel-variant'
   - '&7''Timmy se vuurwerke is gekanselleer'''
-  name: '&eAntimissiel-missiel'
+  name: 'Antimissiel-missiel'
   stats:
   - '&8⇨ &7Bereik: &e600 Blokke'
   - '&8⇨ &7Krag: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7wat ''n elytra gebruik'
   - '&7Uitgesluit diegene op die'
   - '&7ID wat hieraan toegeken is'
-  name: '&6Anti-elytra-lanseerder'
+  name: 'Anti-elytra-lanseerder'
   type:
   - '&7&oMasjien'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Antimissiel / Anti-elytra'
   - '&7Antimissiel-variant'
   - '&7''Timmy se vuurwerke is gekanselleer'''
-  name: '&eAnti-elytra-missiel'
+  name: 'Anti-elytra-missiel'
   stats:
   - '&8⇨ &7Bereik: &e700 Blokke'
   - '&8⇨ &7Krag: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Teiken en skiet ander missiele in die gebied af.'
-  name: '&6Antimissiel-lanseerder'
+  name: 'Antimissiel-lanseerder'
   type:
   - '&7&oMasjien'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Giftig'
   - '&7Veroorsaak ''n stadige en pynlike dood!'
-  name: '&eChloor'
+  name: 'Chloor'
   type:
   - '&7&oHulpbron'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7''n Korrel Chloor'
-  name: '&eChloorkorrel'
+  name: 'Chloorkorrel'
   type:
   - '&7&oHulpbron'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7So hard saamgepers dat dit ''n vaste stof geword het'
-  name: '&eSaamgeperste Plofpoeier'
+  name: 'Saamgeperste Plofpoeier'
   type:
   - '&7&oHulpbron'
 EXPLOSIVEPOWDER:
   description:
   - '&7Hanteer versigtig!'
-  name: '&ePlofpoeier'
+  name: 'Plofpoeier'
   type:
   - '&7&oHulpbron'
 GROUNDLAUNCHER:
   description:
   - '&7Skiet ''n gespesifiseerde gebied op die grond.'
-  name: '&6GtG-missiellanseerder'
+  name: 'GtG-missiellanseerder'
   stats:
   - '&8⇨ &7Verstek Kruishoogte: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Dit Sal Jou Lei?!?'
-  name: '&eGidsboek'
+  name: 'Gidsboek'
   type:
   - '&7&oAllerlei'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7''n Plofkop gepak met swaar plofstof'
-  name: '&eSwaar Plofkop'
+  name: 'Swaar Plofkop'
   type:
   - '&7&oKomponent'
 ICBMMISSILEBODY:
   description:
   - '&7Tot volmaaktheid ontwerp, Elegant, Dodelik.'
   - '&7Die romp van die ICBM-missiel'
-  name: '&eICBM-romp'
+  name: 'ICBM-romp'
   type:
   - '&7&oKomponent'
 MANPAD:
   description:
   - '&7Handgehoue antimissiel-toestel'
-  name: '&6Skouerlanseerder'
+  name: 'Skouerlanseerder'
   type:
   - '&7&oWapen'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Sal dit op tenks werk?'
-  name: '&cLandmyn'
+  name: 'Landmyn'
   stats:
   - '&8⇨ &7Ontploffingskrag: &e8'
   - '&8⇨ &7Willekeurige Skade: &eTot 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG-missiel'
   - '&7Normale Variant'
   - '&7''Jou vriendelike buurtmissiel'''
-  name: '&eGtG-missiel'
+  name: 'GtG-missiel'
   stats:
   - '&8⇨ &7Bereik: &e1000 Blokke'
   - '&8⇨ &7Krag: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG-missiel'
   - '&7Akkurate Variant'
   - '&7''Jou vriendelike kamerskoonmaakmissiel'''
-  name: '&eGtG-missiel AC'
+  name: 'GtG-missiel AC'
   stats:
   - '&8⇨ &7Bereik: &e1250 Blokke'
   - '&8⇨ &7Krag: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG Gevorderde Missiele'
   - '&7Akkurate Variant'
   - '&7''Redelik akkuraat, dink ek'''
-  name: '&eGtG Gevorderde Missiel AC'
+  name: 'GtG Gevorderde Missiel AC'
   stats:
   - '&8⇨ &7Bereik: &e2000 Blokke'
   - '&8⇨ &7Krag: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG Gevorderde Missiele'
   - '&7Normale Variant'
   - '&7''Aangedryf deur KI (tegnies gesproke)'''
-  name: '&eGtG Gevorderde Missiel'
+  name: 'GtG Gevorderde Missiel'
   stats:
   - '&8⇨ &7Bereik: &e2000 Blokke'
   - '&8⇨ &7Krag: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG Pantserdeurdringende Missiel'
   - '&7Vlak 1 AP'
   - '&7''Jou kelder is nie lank meer veilig nie!'''
-  name: '&eGtG-missiel AP'
+  name: 'GtG-missiel AP I'
   stats:
   - '&8⇨ &7Dring 1 blok binne voor dit ontplof'
   - '&8⇨ &7Gaan nie deur obsidiaan nie'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG Pantserdeurdringende Missiel'
   - '&7Vlak 3 AP'
   - '&7''Jou bunker is beslis nie lank meer veilig nie!'''
-  name: '&eGtG-missiel AP'
+  name: 'GtG-missiel AP III'
   stats:
   - '&8⇨ &7Dring 2 blokke binne voor dit ontplof'
   - '&8⇨ &775% Kans om deur obsidiaan te gaan'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG Pantserdeurdringende Missiel'
   - '&7Vlak 2 AP'
   - '&7''Jou bunker is nie lank meer veilig nie!'''
-  name: '&eGtG-missiel AP'
+  name: 'GtG-missiel AP II'
   stats:
   - '&8⇨ &7Dring 1 blok binne voor dit ontplof'
   - '&8⇨ &750% Kans om deur obsidiaan te gaan'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Missielromp wat ''n vlugrekenaar bevat'
-  name: '&eMissielromp'
+  name: 'Missielromp'
   type:
   - '&7&oKomponent'
 MISSILECLUSTER:
   description:
   - '&7Trosmissiel, Stel baie missiele vry voor dit tref'
   - '&7''Verwyder dorpies vinniger as wat jy kan skree!'''
-  name: '&cTrosmissiel'
+  name: 'Trosmissiel'
   stats:
   - '&8⇨ &7Bereik: &e1600 Blokke'
   - '&8⇨ &7Krag: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Het ''n groot ontploffingsradius maar min skade'
   - '&7Word vir mynbou gebruik'
   - '&7''Beter as 100 Pikhouwele!'''
-  name: '&cUitgrawingsmissiel'
+  name: 'Uitgrawingsmissiel'
   stats:
   - '&8⇨ &7Bereik: &e100 Blokke'
   - '&8⇨ &7Krag: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Kan die missiel beter rig'
-  name: '&eMissielvinne'
+  name: 'Missielvinne'
   type:
   - '&7&oKomponent'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Skoonmaakmissiel'
   - '&7Stel giftige gas vry wanneer dit ''n teiken tref'
   - '&7''Pleeg Timmymoord.'''
-  name: '&cGasmissiel'
+  name: 'Gasmissiel'
   stats:
   - '&8⇨ &7Bereik: &e1600 Blokke'
   - '&8⇨ &7Krag: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG-missiel'
   - '&7Hoëplofstof-variant'
   - '&7''Jou nie-so-vriendelike buurtmissiel'''
-  name: '&eGtG-missiel HE'
+  name: 'GtG-missiel HE'
   stats:
   - '&8⇨ &7Bereik: &e1000 Blokke'
   - '&8⇨ &7Krag: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG Gevorderde Missiele'
   - '&7Hoëplofstof-variant'
   - '&7''Baie gevaarlik, moenie raak nie'''
-  name: '&eGtG Gevorderde Missiel HE'
+  name: 'GtG Gevorderde Missiel HE'
   stats:
   - '&8⇨ &7Bereik: &e2000 Blokke'
   - '&8⇨ &7Krag: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Langafstandmissiel'
   - '&7Interkontinentale Ballistiese Missiel'
   - '&7''Nêrens is veilig nie.'''
-  name: '&cICBM-missiel'
+  name: 'ICBM-missiel'
   stats:
   - '&8⇨ &7Bereik: &e7000 Blokke'
   - '&8⇨ &7Krag: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG-missiel'
   - '&7Langafstand-variant'
   - '&7''Jou vriendelike stadsmissiel'''
-  name: '&eGtG-missiel LR'
+  name: 'GtG-missiel LR'
   stats:
   - '&8⇨ &7Bereik: &e1500 Blokke'
   - '&8⇨ &7Krag: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG Gevorderde Missiele'
   - '&7Langafstand-variant'
   - '&7''Ek raak sonder oorleweringsidees'''
-  name: '&eGtG Gevorderde Missiel LR'
+  name: 'GtG Gevorderde Missiel LR'
   stats:
   - '&8⇨ &7Bereik: &e2500 Blokke'
   - '&8⇨ &7Krag: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Vuurmissiel'
   - '&7Napalmmissiel, Gooi vuur oral wanneer dit tref.'
   - '&7''Kleuterskoolverwyderaar! Beproef en getoets™'''
-  name: '&cNapalmmissiel'
+  name: 'Napalmmissiel'
   stats:
   - '&8⇨ &7Bereik: &e1600 Blokke'
   - '&8⇨ &7Krag: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Stuur ''n rooiklipsein uit wanneer ''n missiel binne 700 blokke is'
-  name: '&eMissielradar'
+  name: 'Missielradar'
   type:
   - '&7&oMasjien'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Lokvalmissiel'
   - '&7''n Klein ontploffing wat spinnerakke vrystel'
   - '&7''Moenie vra waarvan dit gemaak is nie.'''
-  name: '&cKlewerige Missiel'
+  name: 'Klewerige Missiel'
   stats:
   - '&8⇨ &7Bereik: &e1600 Blokke'
   - '&8⇨ &7Krag: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7HIERDIE ID''S IS GLOBAAL'
   - '&7ENIGIEMAND KAN HULLE WYSIG AS'
   - '&7HULLE DIE ID HET'
-  name: '&6Spelerlys'
+  name: 'Spelerlys'
   type:
   - '&7&oAllerlei'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Gebruik om missiele of spelers op te spoor om te tref'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponent'
 ROCKETFUEL:
   description:
   - '&7Brand met die krag van 1000 steenkool...'
-  name: '&eVuurpylbrandstof'
+  name: 'Vuurpylbrandstof'
   type:
   - '&7&oHulpbron'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7''n Eenvoudige rekenaar wat ''n missiel kan lei'
-  name: '&eEenvoudige Vlugrekenaar'
+  name: 'Eenvoudige Vlugrekenaar'
   type:
   - '&7&oKomponent'
 SMALLBODY:
   description:
   - '&7Gebruik in die skepping van ''n missiel'
   - '&7''Jy moet dit liewer nie duik nie'''
-  name: '&eKlein Missielromp'
+  name: 'Klein Missielromp'
   type:
   - '&7&oKomponent'
 SMALLFIN:
   description:
   - '&7Gebruik in die skepping van ''n missiel'
-  name: '&eKlein Missielvinne'
+  name: 'Klein Missielvinne'
   type:
   - '&7&oKomponent'
 SMALLMISSILE:
   description:
   - '&7Klein Grond-tot-Grond-missiel'
   - '&7Normale Variant'
-  name: '&eKlein GtG-missiel'
+  name: 'Klein GtG-missiel'
   stats:
   - '&8⇨ &7Bereik: &e750 Blokke'
   - '&8⇨ &7Krag: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Klein Grond-tot-Grond-missiel'
   - '&7Akkurate Variant'
   - '&7''Klein Timmy het nooit ''n kans gestaan nie'''
-  name: '&eKlein GtG-missiel AC'
+  name: 'Klein GtG-missiel AC'
   stats:
   - '&8⇨ &7Bereik: &e700 Blokke'
   - '&8⇨ &7Krag: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Klein Grond-tot-Grond-missiel'
   - '&7Hoëplofstof-variant'
-  name: '&eKlein GtG-missiel HE'
+  name: 'Klein GtG-missiel HE'
   stats:
   - '&8⇨ &7Bereik: &e600 Blokke'
   - '&8⇨ &7Krag: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Klein Grond-tot-Grond-missiel'
   - '&7Langafstand-variant'
   - '&7''Timmy daar ver weg het nooit ''n kans gestaan nie'''
-  name: '&eKlein GtG-missiel LR'
+  name: 'Klein GtG-missiel LR'
   stats:
   - '&8⇨ &7Bereik: &e900 Blokke'
   - '&8⇨ &7Krag: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Gebruik in die skepping van ''n missiel.'
   - '&7''Moenie aan die rooi deel raak nie'''
-  name: '&eKlein Plofkop'
+  name: 'Klein Plofkop'
   type:
   - '&7&oKomponent'
 SUGARFUEL:
   description:
   - '&7Goedkoop, hoë energie, perfek vir klein missiele.'
-  name: '&eSuikerbrandstof'
+  name: 'Suikerbrandstof'
   type:
   - '&7&oHulpbron'
 ULTRALITE_INGOT:
   description:
   - '&7Super liggewig staaf wat vir missiele gebruik word'
-  name: '&eUltraLite-staaf'
+  name: 'UltraLite-staaf'
   type:
   - '&7&oKomponent'
 ULTRALITE_PLATE:
   description:
   - '&7''n Super liggewig plaat vir missiele'
-  name: '&eUltraLite-plaat'
+  name: 'UltraLite-plaat'
   type:
   - '&7&oKomponent'
 WARHEAD:
   description:
   - '&7Gebruik in die skepping van ''n missiel.'
   - '&7''Aartappel-weg-wees'''
-  name: '&eMissielplofkop'
+  name: 'Missielplofkop'
   type:
   - '&7&oKomponent'
 WARHEADAP:
   description:
   - '&7Gebruik om AP-missiele te skep'
   - '&7''Bunker-weg-wees'''
-  name: '&eVersterkte Plofkop'
+  name: 'Versterkte Plofkop'
   type:
   - '&7&oKomponent'

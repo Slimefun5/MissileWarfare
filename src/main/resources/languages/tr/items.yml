@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Füze gövdesinin yükseltilmiş sürümü'
-  name: '&eGelişmiş Füze Gövdesi'
+  name: 'Gelişmiş Füze Gövdesi'
   type:
   - '&7&oBileşen'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Füze Savar / Elytra Savar'
   - '&7Füze Savar Varyant'
   - '&7''Timmy''nin havai fişekleri iptal edildi'''
-  name: '&eFüze Savar Füze'
+  name: 'Füze Savar Füze'
   stats:
   - '&8⇨ &7Menzil: &e600 Blok'
   - '&8⇨ &7Güç: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7oyunculara füze ateşler'
   - '&7Buna atanmış kimlikte'
   - '&7olanlar hariç tutulur'
-  name: '&6Elytra Savar Rampası'
+  name: 'Elytra Savar Rampası'
   type:
   - '&7&oMakine'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Füze Savar / Elytra Savar'
   - '&7Füze Savar Varyant'
   - '&7''Timmy''nin havai fişekleri iptal edildi'''
-  name: '&eElytra Savar Füze'
+  name: 'Elytra Savar Füze'
   stats:
   - '&8⇨ &7Menzil: &e700 Blok'
   - '&8⇨ &7Güç: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Alandaki diğer füzeleri hedefleyip düşürür.'
-  name: '&6Füze Savar Rampası'
+  name: 'Füze Savar Rampası'
   type:
   - '&7&oMakine'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Zehirli'
   - '&7Yavaş ve acılı bir ölüme yol açar!'
-  name: '&eKlor'
+  name: 'Klor'
   type:
   - '&7&oKaynak'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Bir Klor peleti'
-  name: '&eKlor Peleti'
+  name: 'Klor Peleti'
   type:
   - '&7&oKaynak'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7O kadar sıkıştırıldı ki katılaştı'
-  name: '&eSıkıştırılmış Patlayıcı Toz'
+  name: 'Sıkıştırılmış Patlayıcı Toz'
   type:
   - '&7&oKaynak'
 EXPLOSIVEPOWDER:
   description:
   - '&7Dikkatli taşıyın!'
-  name: '&ePatlayıcı Toz'
+  name: 'Patlayıcı Toz'
   type:
   - '&7&oKaynak'
 GROUNDLAUNCHER:
   description:
   - '&7Yerde belirtilen bir alanı vurur.'
-  name: '&6GtG Füze Rampası'
+  name: 'GtG Füze Rampası'
   stats:
   - '&8⇨ &7Varsayılan Seyir Yüksekliği: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Size Yol Gösterecek?!?'
-  name: '&eRehber Kitap'
+  name: 'Rehber Kitap'
   type:
   - '&7&oÇeşitli'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Ağır patlayıcılarla dolu bir savaş başlığı'
-  name: '&eAğır Savaş Başlığı'
+  name: 'Ağır Savaş Başlığı'
   type:
   - '&7&oBileşen'
 ICBMMISSILEBODY:
   description:
   - '&7Kusursuz tasarlanmış, Zarif, Ölümcül.'
   - '&7ICBM füzesinin gövdesi'
-  name: '&eICBM Gövdesi'
+  name: 'ICBM Gövdesi'
   type:
   - '&7&oBileşen'
 MANPAD:
   description:
   - '&7El tipi füze savar cihaz'
-  name: '&6Omuzdan Atışlı Füze'
+  name: 'Omuzdan Atışlı Füze'
   type:
   - '&7&oSilah'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Tanklarda işe yarar mı?'
-  name: '&cMayın'
+  name: 'Mayın'
   stats:
   - '&8⇨ &7Patlama Gücü: &e8'
   - '&8⇨ &7Rastgele Hasar: &eEn fazla 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG Füzesi'
   - '&7Normal Varyant'
   - '&7''Mahallenizin cana yakın füzesi'''
-  name: '&eGtG Füzesi'
+  name: 'GtG Füzesi'
   stats:
   - '&8⇨ &7Menzil: &e1000 Blok'
   - '&8⇨ &7Güç: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG Füzesi'
   - '&7İsabetli Varyant'
   - '&7''Cana yakın oda temizleyici füzeniz'''
-  name: '&eGtG Füzesi AC'
+  name: 'GtG Füzesi AC'
   stats:
   - '&8⇨ &7Menzil: &e1250 Blok'
   - '&8⇨ &7Güç: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG Gelişmiş Füzeler'
   - '&7İsabetli Varyant'
   - '&7''Sanırım oldukça isabetli'''
-  name: '&eGtG Gelişmiş Füze AC'
+  name: 'GtG Gelişmiş Füze AC'
   stats:
   - '&8⇨ &7Menzil: &e2000 Blok'
   - '&8⇨ &7Güç: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG Gelişmiş Füzeler'
   - '&7Normal Varyant'
   - '&7''Yapay zeka ile çalışır (teknik olarak)'''
-  name: '&eGtG Gelişmiş Füze'
+  name: 'GtG Gelişmiş Füze'
   stats:
   - '&8⇨ &7Menzil: &e2000 Blok'
   - '&8⇨ &7Güç: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG Zırh Delici Füze'
   - '&7Kademe 1 AP'
   - '&7''Bodrumunuz uzun süre güvenli kalmayacak!'''
-  name: '&eGtG Füzesi AP'
+  name: 'GtG Füzesi AP I'
   stats:
   - '&8⇨ &7Patlamadan önce 1 bloğu deler'
   - '&8⇨ &7Obsidyeni geçemez'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG Zırh Delici Füze'
   - '&7Kademe 3 AP'
   - '&7''Sığınağınız kesinlikle uzun süre güvenli kalmayacak!'''
-  name: '&eGtG Füzesi AP'
+  name: 'GtG Füzesi AP III'
   stats:
   - '&8⇨ &7Patlamadan önce 2 bloğu deler'
   - '&8⇨ &7Obsidyeni geçme şansı %75'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG Zırh Delici Füze'
   - '&7Kademe 2 AP'
   - '&7''Sığınağınız uzun süre güvenli kalmayacak!'''
-  name: '&eGtG Füzesi AP'
+  name: 'GtG Füzesi AP II'
   stats:
   - '&8⇨ &7Patlamadan önce 1 bloğu deler'
   - '&8⇨ &7Obsidyeni geçme şansı %50'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Uçuş bilgisayarı içeren füze gövdesi'
-  name: '&eFüze Gövdesi'
+  name: 'Füze Gövdesi'
   type:
   - '&7&oBileşen'
 MISSILECLUSTER:
   description:
   - '&7Misket Füze, çarpmadan önce birçok füze salar'
   - '&7''Köyleri çığlık atamadan yok eder!'''
-  name: '&cMisket Füze'
+  name: 'Misket Füze'
   stats:
   - '&8⇨ &7Menzil: &e1600 Blok'
   - '&8⇨ &7Güç: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Geniş bir patlama yarıçapı var ama az hasar verir'
   - '&7Madencilik için kullanılır'
   - '&7''100 Kazmadan daha iyi!'''
-  name: '&cKazı Füzesi'
+  name: 'Kazı Füzesi'
   stats:
   - '&8⇨ &7Menzil: &e100 Blok'
   - '&8⇨ &7Güç: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Füzeyi daha iyi yönlendirebilir'
-  name: '&eFüze Kanatçıkları'
+  name: 'Füze Kanatçıkları'
   type:
   - '&7&oBileşen'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Temizleyici Füze'
   - '&7Hedefe çarpınca zehirli gaz yayar'
   - '&7''Timmy katliamı yap.'''
-  name: '&cGaz Füzesi'
+  name: 'Gaz Füzesi'
   stats:
   - '&8⇨ &7Menzil: &e1600 Blok'
   - '&8⇨ &7Güç: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG Füzesi'
   - '&7Yüksek Patlayıcı Varyant'
   - '&7''Mahallenizin pek de cana yakın olmayan füzesi'''
-  name: '&eGtG Füzesi HE'
+  name: 'GtG Füzesi HE'
   stats:
   - '&8⇨ &7Menzil: &e1000 Blok'
   - '&8⇨ &7Güç: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG Gelişmiş Füzeler'
   - '&7Yüksek Patlayıcı Varyant'
   - '&7''Çok tehlikeli, dokunmayın'''
-  name: '&eGtG Gelişmiş Füze HE'
+  name: 'GtG Gelişmiş Füze HE'
   stats:
   - '&8⇨ &7Menzil: &e2000 Blok'
   - '&8⇨ &7Güç: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Uzun Menzilli Füze'
   - '&7Kıtalararası Balistik Füze'
   - '&7''Hiçbir yer güvenli değil.'''
-  name: '&cICBM Füzesi'
+  name: 'ICBM Füzesi'
   stats:
   - '&8⇨ &7Menzil: &e7000 Blok'
   - '&8⇨ &7Güç: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG Füzesi'
   - '&7Uzun Menzil Varyantı'
   - '&7''Cana yakın şehir füzeniz'''
-  name: '&eGtG Füzesi LR'
+  name: 'GtG Füzesi LR'
   stats:
   - '&8⇨ &7Menzil: &e1500 Blok'
   - '&8⇨ &7Güç: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG Gelişmiş Füzeler'
   - '&7Uzun Menzil Varyantı'
   - '&7''Hikaye fikirlerim tükeniyor'''
-  name: '&eGtG Gelişmiş Füze LR'
+  name: 'GtG Gelişmiş Füze LR'
   stats:
   - '&8⇨ &7Menzil: &e2500 Blok'
   - '&8⇨ &7Güç: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Ateş Füzesi'
   - '&7Napalm Füzesi, çarpınca her yere ateş saçar.'
   - '&7''Anaokulu Sökücü! Denenmiş ve onaylanmış™'''
-  name: '&cNapalm Füzesi'
+  name: 'Napalm Füzesi'
   stats:
   - '&8⇨ &7Menzil: &e1600 Blok'
   - '&8⇨ &7Güç: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Bir füze 700 blok içindeyken kızıltaş sinyali verir'
-  name: '&eFüze Radarı'
+  name: 'Füze Radarı'
   type:
   - '&7&oMakine'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Tuzak Füzesi'
   - '&7Örümcek ağı yayan küçük bir patlama'
   - '&7''Neyden yapıldığını sorma.'''
-  name: '&cYapışkan Füze'
+  name: 'Yapışkan Füze'
   stats:
   - '&8⇨ &7Menzil: &e1600 Blok'
   - '&8⇨ &7Güç: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7BU KİMLİKLER KÜRESELDİR'
   - '&7KİMLİĞE SAHİP OLAN HERKES'
   - '&7ONLARI DÜZENLEYEBİLİR'
-  name: '&6Oyuncu Listesi'
+  name: 'Oyuncu Listesi'
   type:
   - '&7&oÇeşitli'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Vurulacak füzeleri veya oyuncuları izlemek için kullanılır'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oBileşen'
 ROCKETFUEL:
   description:
   - '&71000 kömürün gücüyle yanar...'
-  name: '&eRoket Yakıtı'
+  name: 'Roket Yakıtı'
   type:
   - '&7&oKaynak'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Bir füzeyi yönlendirebilen basit bir bilgisayar'
-  name: '&eBasit Uçuş Bilgisayarı'
+  name: 'Basit Uçuş Bilgisayarı'
   type:
   - '&7&oBileşen'
 SMALLBODY:
   description:
   - '&7Bir füzenin yapımında kullanılır'
   - '&7''Sakın onu göçürme'''
-  name: '&eKüçük Füze Gövdesi'
+  name: 'Küçük Füze Gövdesi'
   type:
   - '&7&oBileşen'
 SMALLFIN:
   description:
   - '&7Bir füzenin yapımında kullanılır'
-  name: '&eKüçük Füze Kanatçıkları'
+  name: 'Küçük Füze Kanatçıkları'
   type:
   - '&7&oBileşen'
 SMALLMISSILE:
   description:
   - '&7Küçük Yerden Yere Füze'
   - '&7Normal Varyant'
-  name: '&eKüçük GtG Füzesi'
+  name: 'Küçük GtG Füzesi'
   stats:
   - '&8⇨ &7Menzil: &e750 Blok'
   - '&8⇨ &7Güç: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Küçük Yerden Yere Füze'
   - '&7İsabetli Varyant'
   - '&7''Minik Timmy hiç şans bulamadı'''
-  name: '&eKüçük GtG Füzesi AC'
+  name: 'Küçük GtG Füzesi AC'
   stats:
   - '&8⇨ &7Menzil: &e700 Blok'
   - '&8⇨ &7Güç: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Küçük Yerden Yere Füze'
   - '&7Yüksek Patlayıcı Varyant'
-  name: '&eKüçük GtG Füzesi HE'
+  name: 'Küçük GtG Füzesi HE'
   stats:
   - '&8⇨ &7Menzil: &e600 Blok'
   - '&8⇨ &7Güç: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Küçük Yerden Yere Füze'
   - '&7Uzun Menzil Varyantı'
   - '&7''Çok uzaktaki timmy hiç şans bulamadı'''
-  name: '&eKüçük GtG Füzesi LR'
+  name: 'Küçük GtG Füzesi LR'
   stats:
   - '&8⇨ &7Menzil: &e900 Blok'
   - '&8⇨ &7Güç: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Bir füze yapımında kullanılır.'
   - '&7''Kırmızı kısma dokunma'''
-  name: '&eKüçük Savaş Başlığı'
+  name: 'Küçük Savaş Başlığı'
   type:
   - '&7&oBileşen'
 SUGARFUEL:
   description:
   - '&7Ucuz, yüksek enerjili, küçük füzeler için mükemmel.'
-  name: '&eŞeker Yakıtı'
+  name: 'Şeker Yakıtı'
   type:
   - '&7&oKaynak'
 ULTRALITE_INGOT:
   description:
   - '&7Füzeler için kullanılan süper hafif külçe'
-  name: '&eUltraLite Külçe'
+  name: 'UltraLite Külçe'
   type:
   - '&7&oBileşen'
 ULTRALITE_PLATE:
   description:
   - '&7Füzeler için süper hafif bir plaka'
-  name: '&eUltraLite Plaka'
+  name: 'UltraLite Plaka'
   type:
   - '&7&oBileşen'
 WARHEAD:
   description:
   - '&7Bir füze yapımında kullanılır.'
   - '&7''Patates-yok-olsun'''
-  name: '&eFüze Savaş Başlığı'
+  name: 'Füze Savaş Başlığı'
   type:
   - '&7&oBileşen'
 WARHEADAP:
   description:
   - '&7AP Füzeleri yapmak için kullanılır'
   - '&7''Sığınak-yok-olsun'''
-  name: '&eTakviyeli Savaş Başlığı'
+  name: 'Takviyeli Savaş Başlığı'
   type:
   - '&7&oBileşen'

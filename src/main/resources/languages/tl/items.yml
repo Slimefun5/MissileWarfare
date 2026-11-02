@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Isang pinahusay na bersyon ng katawan ng misil'
-  name: '&eAbanseng Katawan ng Misil'
+  name: 'Abanseng Katawan ng Misil'
   type:
   - '&7&oBahagi'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Kontra-Misil / Kontra-Elytra'
   - '&7Baryanteng Kontra-Misil'
   - '&7''Nakansela na ang mga paputok ni Timmy'''
-  name: '&eMisil Kontra-Misil'
+  name: 'Misil Kontra-Misil'
   stats:
   - '&8⇨ &7Abot: &e600 Bloke'
   - '&8⇨ &7Lakas: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7na gumagamit ng elytra'
   - '&7Maliban sa mga nasa'
   - '&7ID na nakatakda dito'
-  name: '&6Pantudla Kontra-Elytra'
+  name: 'Pantudla Kontra-Elytra'
   type:
   - '&7&oMakina'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Kontra-Misil / Kontra-Elytra'
   - '&7Baryanteng Kontra-Misil'
   - '&7''Nakansela na ang mga paputok ni Timmy'''
-  name: '&eMisil Kontra-Elytra'
+  name: 'Misil Kontra-Elytra'
   stats:
   - '&8⇨ &7Abot: &e700 Bloke'
   - '&8⇨ &7Lakas: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Tinutudla at binabaril ang iba pang misil sa lugar.'
-  name: '&6Pantudla Kontra-Misil'
+  name: 'Pantudla Kontra-Misil'
   type:
   - '&7&oMakina'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Nakalalason'
   - '&7Nagdudulot ng mabagal at masakit na kamatayan!'
-  name: '&eKlorin'
+  name: 'Klorin'
   type:
   - '&7&oRekurso'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Isang butil ng Klorin'
-  name: '&eButil ng Klorin'
+  name: 'Butil ng Klorin'
   type:
   - '&7&oRekurso'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Napakasiksik kaya naging solido'
-  name: '&eSiksik na Pampasabog na Pulbos'
+  name: 'Siksik na Pampasabog na Pulbos'
   type:
   - '&7&oRekurso'
 EXPLOSIVEPOWDER:
   description:
   - '&7Hawakan nang may pag-iingat!'
-  name: '&ePampasabog na Pulbos'
+  name: 'Pampasabog na Pulbos'
   type:
   - '&7&oRekurso'
 GROUNDLAUNCHER:
   description:
   - '&7Tinutudla ang isang tinukoy na lugar sa lupa.'
-  name: '&6GtG Pantudla ng Misil'
+  name: 'GtG Pantudla ng Misil'
   stats:
   - '&8⇨ &7Likas na Taas ng Paglalayag: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Gagabayan Ka Nito?!?'
-  name: '&eLibrong Gabay'
+  name: 'Librong Gabay'
   type:
   - '&7&oIba pa'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Isang pampasabog na ulo na siksik sa mabibigat na pampasabog'
-  name: '&eMabigat na Pampasabog na Ulo'
+  name: 'Mabigat na Pampasabog na Ulo'
   type:
   - '&7&oBahagi'
 ICBMMISSILEBODY:
   description:
   - '&7Likhang-ganap, Makinis, Mapanganib.'
   - '&7Ang katawan ng misil na ICBM'
-  name: '&eKatawan ng ICBM'
+  name: 'Katawan ng ICBM'
   type:
   - '&7&oBahagi'
 MANPAD:
   description:
   - '&7Hawak-kamay na kasangkapang kontra-misil'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oSandata'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Gagana kaya ito sa mga tangke?'
-  name: '&cMina'
+  name: 'Mina'
   stats:
   - '&8⇨ &7Lakas ng Pagsabog: &e8'
   - '&8⇨ &7Pabago-bagong Pinsala: &eHanggang 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG Misil'
   - '&7Karaniwang Baryante'
   - '&7''Ang misil ng kapitbahay mong mabait'''
-  name: '&eGtG Misil'
+  name: 'GtG Misil'
   stats:
   - '&8⇨ &7Abot: &e1000 Bloke'
   - '&8⇨ &7Lakas: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG Misil'
   - '&7Baryanteng Tumpak'
   - '&7''Ang misil mong mabait na naglilinis ng kuwarto'''
-  name: '&eGtG Misil AC'
+  name: 'GtG Misil AC'
   stats:
   - '&8⇨ &7Abot: &e1250 Bloke'
   - '&8⇨ &7Lakas: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Mga GtG Abanseng Misil'
   - '&7Baryanteng Tumpak'
   - '&7''Medyo tumpak sa palagay ko'''
-  name: '&eGtG Abanseng Misil AC'
+  name: 'GtG Abanseng Misil AC'
   stats:
   - '&8⇨ &7Abot: &e2000 Bloke'
   - '&8⇨ &7Lakas: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Mga GtG Abanseng Misil'
   - '&7Karaniwang Baryante'
   - '&7''Pinapagana ng AI (sa teknikal na usapan)'''
-  name: '&eGtG Abanseng Misil'
+  name: 'GtG Abanseng Misil'
   stats:
   - '&8⇨ &7Abot: &e2000 Bloke'
   - '&8⇨ &7Lakas: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG Misil na Pambutas ng Baluti'
   - '&7Baitang 1 AP'
   - '&7''Hindi magtatagal na magiging delikado ang silong mo!'''
-  name: '&eGtG Misil AP'
+  name: 'GtG Misil AP I'
   stats:
   - '&8⇨ &7Tumatagos ng 1 bloke bago sumabog'
   - '&8⇨ &7Hindi tatagos sa obsidiana'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG Misil na Pambutas ng Baluti'
   - '&7Baitang 3 AP'
   - '&7''Tiyak na hindi magtatagal na magiging delikado ang bunker mo!'''
-  name: '&eGtG Misil AP'
+  name: 'GtG Misil AP III'
   stats:
   - '&8⇨ &7Tumatagos ng 2 bloke bago sumabog'
   - '&8⇨ &775% na Tsansang tumagos sa obsidiana'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG Misil na Pambutas ng Baluti'
   - '&7Baitang 2 AP'
   - '&7''Hindi magtatagal na magiging delikado ang bunker mo!'''
-  name: '&eGtG Misil AP'
+  name: 'GtG Misil AP II'
   stats:
   - '&8⇨ &7Tumatagos ng 1 bloke bago sumabog'
   - '&8⇨ &750% na Tsansang tumagos sa obsidiana'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Katawan ng misil na may kompyuter ng paglipad'
-  name: '&eKatawan ng Misil'
+  name: 'Katawan ng Misil'
   type:
   - '&7&oBahagi'
 MISSILECLUSTER:
   description:
   - '&7Misil na Pangkumpol, nagpapakawala ng maraming misil bago tumama'
   - '&7''Nag-aalis ng mga nayon nang mas mabilis pa sa pagsigaw mo!'''
-  name: '&cMisil na Pangkumpol'
+  name: 'Misil na Pangkumpol'
   stats:
   - '&8⇨ &7Abot: &e1600 Bloke'
   - '&8⇨ &7Lakas: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7May malaking radyus ng pagsabog ngunit kaunting pinsala'
   - '&7Ginagamit sa pagmimina'
   - '&7''Mas mabuti pa sa 100 Piko!'''
-  name: '&cMisil Panghukay'
+  name: 'Misil Panghukay'
   stats:
   - '&8⇨ &7Abot: &e100 Bloke'
   - '&8⇨ &7Lakas: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Kayang gabayan nang mas maayos ang misil'
-  name: '&ePalikpik ng Misil'
+  name: 'Palikpik ng Misil'
   type:
   - '&7&oBahagi'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Misil Panlinis'
   - '&7Nagpapakawala ng nakalalasong gas kapag tumama sa target'
   - '&7''Gumawa ng Timmycide.'''
-  name: '&cMisil ng Gas'
+  name: 'Misil ng Gas'
   stats:
   - '&8⇨ &7Abot: &e1600 Bloke'
   - '&8⇨ &7Lakas: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG Misil'
   - '&7Baryanteng Mataas na Pampasabog'
   - '&7''Ang misil ng kapitbahay mong hindi gaanong mabait'''
-  name: '&eGtG Misil HE'
+  name: 'GtG Misil HE'
   stats:
   - '&8⇨ &7Abot: &e1000 Bloke'
   - '&8⇨ &7Lakas: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Mga GtG Abanseng Misil'
   - '&7Baryanteng Mataas na Pampasabog'
   - '&7''Napakadelikado, wag hawakan'''
-  name: '&eGtG Abanseng Misil HE'
+  name: 'GtG Abanseng Misil HE'
   stats:
   - '&8⇨ &7Abot: &e2000 Bloke'
   - '&8⇨ &7Lakas: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Misil na Malayong Abot'
   - '&7Misil Balistiko Pagitan-ng-Kontinente'
   - '&7''Walang lugar na ligtas.'''
-  name: '&cMisil na ICBM'
+  name: 'Misil na ICBM'
   stats:
   - '&8⇨ &7Abot: &e7000 Bloke'
   - '&8⇨ &7Lakas: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG Misil'
   - '&7Baryanteng Malayong Abot'
   - '&7''Ang misil mong mabait sa lungsod'''
-  name: '&eGtG Misil LR'
+  name: 'GtG Misil LR'
   stats:
   - '&8⇨ &7Abot: &e1500 Bloke'
   - '&8⇨ &7Lakas: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Mga GtG Abanseng Misil'
   - '&7Baryanteng Malayong Abot'
   - '&7''Naubusan na ako ng ideya sa kuwento'''
-  name: '&eGtG Abanseng Misil LR'
+  name: 'GtG Abanseng Misil LR'
   stats:
   - '&8⇨ &7Abot: &e2500 Bloke'
   - '&8⇨ &7Lakas: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Misil ng Apoy'
   - '&7Misil na Napalm, nagsasabog ng apoy sa lahat ng dako kapag tumama.'
   - '&7''Pang-alis ng Kindergarten! Subok at nasuri™'''
-  name: '&cMisil na Napalm'
+  name: 'Misil na Napalm'
   stats:
   - '&8⇨ &7Abot: &e1600 Bloke'
   - '&8⇨ &7Lakas: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Naglalabas ng senyas ng redstone kapag may misil sa loob ng 700 bloke'
-  name: '&eRadar ng Misil'
+  name: 'Radar ng Misil'
   type:
   - '&7&oMakina'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Misil Pambitag'
   - '&7Isang maliit na pagsabog na nagpapakawala ng mga sapot'
   - '&7''Wag mong itanong kung saan ito gawa.'''
-  name: '&cMalagkit na Misil'
+  name: 'Malagkit na Misil'
   stats:
   - '&8⇨ &7Abot: &e1600 Bloke'
   - '&8⇨ &7Lakas: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ANG MGA ID NA ITO AY PANDAIGDIG'
   - '&7KAYANG BAGUHIN NG SINUMAN KUNG'
   - '&7MAYROON SILANG ID'
-  name: '&6Listahan ng Manlalaro'
+  name: 'Listahan ng Manlalaro'
   type:
   - '&7&oIba pa'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Ginagamit upang subaybayan ang mga misil o manlalarong tatamaan'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oBahagi'
 ROCKETFUEL:
   description:
   - '&7Nagliliyab na kasinglakas ng 1000 uling...'
-  name: '&eGatong ng Rakete'
+  name: 'Gatong ng Rakete'
   type:
   - '&7&oRekurso'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Isang payak na kompyuter na kayang gabayan ang misil'
-  name: '&ePayak na Kompyuter ng Paglipad'
+  name: 'Payak na Kompyuter ng Paglipad'
   type:
   - '&7&oBahagi'
 SMALLBODY:
   description:
   - '&7Ginagamit sa paggawa ng misil'
   - '&7''Mabuti pang wag mong yupiin iyan'''
-  name: '&eMaliit na Katawan ng Misil'
+  name: 'Maliit na Katawan ng Misil'
   type:
   - '&7&oBahagi'
 SMALLFIN:
   description:
   - '&7Ginagamit sa paggawa ng misil'
-  name: '&eMaliliit na Palikpik ng Misil'
+  name: 'Maliliit na Palikpik ng Misil'
   type:
   - '&7&oBahagi'
 SMALLMISSILE:
   description:
   - '&7Maliit na Misil na Lupa-sa-Lupa'
   - '&7Karaniwang Baryante'
-  name: '&eMaliit na GtG Misil'
+  name: 'Maliit na GtG Misil'
   stats:
   - '&8⇨ &7Abot: &e750 Bloke'
   - '&8⇨ &7Lakas: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Maliit na Misil na Lupa-sa-Lupa'
   - '&7Baryanteng Tumpak'
   - '&7''Walang pag-asa ang maliit na Timmy'''
-  name: '&eMaliit na GtG Misil AC'
+  name: 'Maliit na GtG Misil AC'
   stats:
   - '&8⇨ &7Abot: &e700 Bloke'
   - '&8⇨ &7Lakas: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Maliit na Misil na Lupa-sa-Lupa'
   - '&7Baryanteng Mataas na Pampasabog'
-  name: '&eMaliit na GtG Misil HE'
+  name: 'Maliit na GtG Misil HE'
   stats:
   - '&8⇨ &7Abot: &e600 Bloke'
   - '&8⇨ &7Lakas: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Maliit na Misil na Lupa-sa-Lupa'
   - '&7Baryanteng Malayong Abot'
   - '&7''Walang pag-asa ang napakalayong timmy'''
-  name: '&eMaliit na GtG Misil LR'
+  name: 'Maliit na GtG Misil LR'
   stats:
   - '&8⇨ &7Abot: &e900 Bloke'
   - '&8⇨ &7Lakas: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Ginagamit sa paggawa ng misil.'
   - '&7''Wag mong hawakan ang pulang bahagi'''
-  name: '&eMaliit na Pampasabog na Ulo'
+  name: 'Maliit na Pampasabog na Ulo'
   type:
   - '&7&oBahagi'
 SUGARFUEL:
   description:
   - '&7Mura, mataas ang enerhiya, sakto para sa maliliit na misil.'
-  name: '&eGatong na Asukal'
+  name: 'Gatong na Asukal'
   type:
   - '&7&oRekurso'
 ULTRALITE_INGOT:
   description:
   - '&7Super magaang bareta na ginagamit para sa mga misil'
-  name: '&eBareta ng UltraLite'
+  name: 'Bareta ng UltraLite'
   type:
   - '&7&oBahagi'
 ULTRALITE_PLATE:
   description:
   - '&7Isang super magaang plaka para sa mga misil'
-  name: '&ePlaka ng UltraLite'
+  name: 'Plaka ng UltraLite'
   type:
   - '&7&oBahagi'
 WARHEAD:
   description:
   - '&7Ginagamit sa paggawa ng misil.'
   - '&7''Paalam-patatas'''
-  name: '&ePampasabog na Ulo ng Misil'
+  name: 'Pampasabog na Ulo ng Misil'
   type:
   - '&7&oBahagi'
 WARHEADAP:
   description:
   - '&7Ginagamit upang gumawa ng mga Misil na AP'
   - '&7''Paalam-bunker'''
-  name: '&ePinatibay na Pampasabog na Ulo'
+  name: 'Pinatibay na Pampasabog na Ulo'
   type:
   - '&7&oBahagi'

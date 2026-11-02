@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Versi naik taraf bagi badan peluru berpandu'
-  name: '&eBadan Peluru Berpandu Lanjutan'
+  name: 'Badan Peluru Berpandu Lanjutan'
   type:
   - '&7&oKomponen'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Anti-Peluru Berpandu / Anti-Elitra'
   - '&7Varian Anti-Peluru Berpandu'
   - '&7''Bunga api Timmy telah dibatalkan'''
-  name: '&ePeluru Berpandu Anti-Peluru Berpandu'
+  name: 'Peluru Berpandu Anti-Peluru Berpandu'
   stats:
   - '&8⇨ &7Julat: &e600 Blok'
   - '&8⇨ &7Kuasa: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7yang sedang menggunakan elitra'
   - '&7Kecuali mereka yang berada pada'
   - '&7ID yang ditetapkan pada ini'
-  name: '&6Pelancar Anti Elitra'
+  name: 'Pelancar Anti Elitra'
   type:
   - '&7&oMesin'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Anti-Peluru Berpandu / Anti-Elitra'
   - '&7Varian Anti-Peluru Berpandu'
   - '&7''Bunga api Timmy telah dibatalkan'''
-  name: '&ePeluru Berpandu Anti-Elitra'
+  name: 'Peluru Berpandu Anti-Elitra'
   stats:
   - '&8⇨ &7Julat: &e700 Blok'
   - '&8⇨ &7Kuasa: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Menyasarkan dan menembak jatuh peluru berpandu lain di kawasan itu.'
-  name: '&6Pelancar Anti Peluru Berpandu'
+  name: 'Pelancar Anti Peluru Berpandu'
   type:
   - '&7&oMesin'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Beracun'
   - '&7Menyebabkan kematian yang perlahan dan menyakitkan!'
-  name: '&eKlorin'
+  name: 'Klorin'
   type:
   - '&7&oSumber'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Sebiji pelet Klorin'
-  name: '&ePelet Klorin'
+  name: 'Pelet Klorin'
   type:
   - '&7&oSumber'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Dimampatkan begitu kuat sehingga menjadi pepejal'
-  name: '&eSerbuk Letupan Termampat'
+  name: 'Serbuk Letupan Termampat'
   type:
   - '&7&oSumber'
 EXPLOSIVEPOWDER:
   description:
   - '&7Kendalikan dengan berhati-hati!'
-  name: '&eSerbuk Letupan'
+  name: 'Serbuk Letupan'
   type:
   - '&7&oSumber'
 GROUNDLAUNCHER:
   description:
   - '&7Menembak kawasan tertentu di atas tanah.'
-  name: '&6Pelancar Peluru Berpandu GtG'
+  name: 'Pelancar Peluru Berpandu GtG'
   stats:
   - '&8⇨ &7Altitud Layar Lalai: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Ia Akan Memandu Anda?!?'
-  name: '&eBuku Panduan'
+  name: 'Buku Panduan'
   type:
   - '&7&oPelbagai'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Kepala peledak yang padat dengan bahan letupan berat'
-  name: '&eKepala Peledak Berat'
+  name: 'Kepala Peledak Berat'
   type:
   - '&7&oKomponen'
 ICBMMISSILEBODY:
   description:
   - '&7Dijuruterakan hingga sempurna, Langsing, Maut.'
   - '&7Badan peluru berpandu ICBM'
-  name: '&eBadan ICBM'
+  name: 'Badan ICBM'
   type:
   - '&7&oKomponen'
 MANPAD:
   description:
   - '&7Peranti anti-peluru berpandu genggam'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oSenjata'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Berkesankah ia pada kereta kebal?'
-  name: '&cPeriuk Api'
+  name: 'Periuk Api'
   stats:
   - '&8⇨ &7Kuasa Letupan: &e8'
   - '&8⇨ &7Kerosakan Rawak: &eSehingga 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Peluru Berpandu GtG'
   - '&7Varian Biasa'
   - '&7''Peluru berpandu jiran mesra anda'''
-  name: '&ePeluru Berpandu GtG'
+  name: 'Peluru Berpandu GtG'
   stats:
   - '&8⇨ &7Julat: &e1000 Blok'
   - '&8⇨ &7Kuasa: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Peluru Berpandu GtG'
   - '&7Varian Tepat'
   - '&7''Peluru berpandu mesra pembersih bilik anda'''
-  name: '&ePeluru Berpandu GtG AC'
+  name: 'Peluru Berpandu GtG AC'
   stats:
   - '&8⇨ &7Julat: &e1250 Blok'
   - '&8⇨ &7Kuasa: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Peluru Berpandu Lanjutan GtG'
   - '&7Varian Tepat'
   - '&7''Agak tepat rasanya'''
-  name: '&ePeluru Berpandu Lanjutan GtG AC'
+  name: 'Peluru Berpandu Lanjutan GtG AC'
   stats:
   - '&8⇨ &7Julat: &e2000 Blok'
   - '&8⇨ &7Kuasa: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Peluru Berpandu Lanjutan GtG'
   - '&7Varian Biasa'
   - '&7''Dikuasakan oleh AI (secara teknikalnya)'''
-  name: '&ePeluru Berpandu Lanjutan GtG'
+  name: 'Peluru Berpandu Lanjutan GtG'
   stats:
   - '&8⇨ &7Julat: &e2000 Blok'
   - '&8⇨ &7Kuasa: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Peluru Berpandu Penembus Zirah GtG'
   - '&7AP Peringkat 1'
   - '&7''Bilik bawah tanah anda tidak selamat lama lagi!'''
-  name: '&ePeluru Berpandu GtG AP'
+  name: 'Peluru Berpandu GtG AP I'
   stats:
   - '&8⇨ &7Menembusi 1 blok sebelum meletup'
   - '&8⇨ &7Tidak menembusi obsidian'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Peluru Berpandu Penembus Zirah GtG'
   - '&7AP Peringkat 3'
   - '&7''Kubu anda pasti tidak selamat lama lagi!'''
-  name: '&ePeluru Berpandu GtG AP'
+  name: 'Peluru Berpandu GtG AP III'
   stats:
   - '&8⇨ &7Menembusi 2 blok sebelum meletup'
   - '&8⇨ &775% peluang menembusi obsidian'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Peluru Berpandu Penembus Zirah GtG'
   - '&7AP Peringkat 2'
   - '&7''Kubu anda tidak selamat lama lagi!'''
-  name: '&ePeluru Berpandu GtG AP'
+  name: 'Peluru Berpandu GtG AP II'
   stats:
   - '&8⇨ &7Menembusi 1 blok sebelum meletup'
   - '&8⇨ &750% peluang menembusi obsidian'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Badan peluru berpandu yang mengandungi komputer penerbangan'
-  name: '&eBadan Peluru Berpandu'
+  name: 'Badan Peluru Berpandu'
   type:
   - '&7&oKomponen'
 MISSILECLUSTER:
   description:
   - '&7Peluru Berpandu Kelompok, melepaskan banyak peluru berpandu sebelum mengenai sasaran'
   - '&7''Melenyapkan kampung lebih pantas daripada anda menjerit!'''
-  name: '&cPeluru Berpandu Kelompok'
+  name: 'Peluru Berpandu Kelompok'
   stats:
   - '&8⇨ &7Julat: &e1600 Blok'
   - '&8⇨ &7Kuasa: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Mempunyai jejari letupan besar tetapi kerosakan kecil'
   - '&7Digunakan untuk perlombongan'
   - '&7''Lebih baik daripada 100 Beliung!'''
-  name: '&cPeluru Berpandu Korekan'
+  name: 'Peluru Berpandu Korekan'
   stats:
   - '&8⇨ &7Julat: &e100 Blok'
   - '&8⇨ &7Kuasa: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Mampu mengarahkan peluru berpandu dengan lebih baik'
-  name: '&eSirip Peluru Berpandu'
+  name: 'Sirip Peluru Berpandu'
   type:
   - '&7&oKomponen'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Peluru Berpandu Pembersih'
   - '&7Melepaskan gas beracun apabila mengenai sasaran'
   - '&7''Lakukan Timmysid.'''
-  name: '&cPeluru Berpandu Gas'
+  name: 'Peluru Berpandu Gas'
   stats:
   - '&8⇨ &7Julat: &e1600 Blok'
   - '&8⇨ &7Kuasa: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Peluru Berpandu GtG'
   - '&7Varian Letupan Tinggi'
   - '&7''Peluru berpandu jiran anda yang kurang mesra'''
-  name: '&ePeluru Berpandu GtG HE'
+  name: 'Peluru Berpandu GtG HE'
   stats:
   - '&8⇨ &7Julat: &e1000 Blok'
   - '&8⇨ &7Kuasa: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Peluru Berpandu Lanjutan GtG'
   - '&7Varian Letupan Tinggi'
   - '&7''Sangat bahaya, jangan sentuhh'''
-  name: '&ePeluru Berpandu Lanjutan GtG HE'
+  name: 'Peluru Berpandu Lanjutan GtG HE'
   stats:
   - '&8⇨ &7Julat: &e2000 Blok'
   - '&8⇨ &7Kuasa: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Peluru Berpandu Julat Jauh'
   - '&7Peluru Berpandu Balistik Antara Benua'
   - '&7''Tiada tempat yang selamat.'''
-  name: '&cPeluru Berpandu ICBM'
+  name: 'Peluru Berpandu ICBM'
   stats:
   - '&8⇨ &7Julat: &e7000 Blok'
   - '&8⇨ &7Kuasa: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Peluru Berpandu GtG'
   - '&7Varian Julat Jauh'
   - '&7''Peluru berpandu bandar mesra anda'''
-  name: '&ePeluru Berpandu GtG LR'
+  name: 'Peluru Berpandu GtG LR'
   stats:
   - '&8⇨ &7Julat: &e1500 Blok'
   - '&8⇨ &7Kuasa: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Peluru Berpandu Lanjutan GtG'
   - '&7Varian Julat Jauh'
   - '&7''Saya kehabisan idea lore'''
-  name: '&ePeluru Berpandu Lanjutan GtG LR'
+  name: 'Peluru Berpandu Lanjutan GtG LR'
   stats:
   - '&8⇨ &7Julat: &e2500 Blok'
   - '&8⇨ &7Kuasa: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Peluru Berpandu Api'
   - '&7Peluru Berpandu Napalm, melontarkan api ke merata tempat apabila mengenai sasaran.'
   - '&7''Penghapus Tadika! Telah dicuba dan diuji™'''
-  name: '&cPeluru Berpandu Napalm'
+  name: 'Peluru Berpandu Napalm'
   stats:
   - '&8⇨ &7Julat: &e1600 Blok'
   - '&8⇨ &7Kuasa: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Memancarkan isyarat batu merah apabila peluru berpandu berada dalam 700 blok'
-  name: '&eRadar Peluru Berpandu'
+  name: 'Radar Peluru Berpandu'
   type:
   - '&7&oMesin'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Peluru Berpandu Perangkap'
   - '&7Letupan kecil yang melepaskan sarang labah-labah'
   - '&7''Jangan tanya ia diperbuat daripada apa.'''
-  name: '&cPeluru Berpandu Melekit'
+  name: 'Peluru Berpandu Melekit'
   stats:
   - '&8⇨ &7Julat: &e1600 Blok'
   - '&8⇨ &7Kuasa: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ID INI ADALAH GLOBAL'
   - '&7SESIAPA SAHAJA BOLEH MENYUNTINGNYA JIKA'
   - '&7MEREKA MEMPUNYAI ID ITU'
-  name: '&6Senarai Pemain'
+  name: 'Senarai Pemain'
   type:
   - '&7&oPelbagai'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Digunakan untuk menjejak peluru berpandu atau pemain sasaran'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponen'
 ROCKETFUEL:
   description:
   - '&7Membakar dengan kuasa 1000 arang batu...'
-  name: '&eBahan Api Roket'
+  name: 'Bahan Api Roket'
   type:
   - '&7&oSumber'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Komputer ringkas yang mampu memandu peluru berpandu'
-  name: '&eKomputer Penerbangan Ringkas'
+  name: 'Komputer Penerbangan Ringkas'
   type:
   - '&7&oKomponen'
 SMALLBODY:
   description:
   - '&7Digunakan dalam penciptaan peluru berpandu'
   - '&7''Jangan sampai kemek benda itu'''
-  name: '&eFiuslaj Peluru Berpandu Kecil'
+  name: 'Fiuslaj Peluru Berpandu Kecil'
   type:
   - '&7&oKomponen'
 SMALLFIN:
   description:
   - '&7Digunakan dalam penciptaan peluru berpandu'
-  name: '&eSirip Peluru Berpandu Kecil'
+  name: 'Sirip Peluru Berpandu Kecil'
   type:
   - '&7&oKomponen'
 SMALLMISSILE:
   description:
   - '&7Peluru Berpandu Darat ke Darat Kecil'
   - '&7Varian Biasa'
-  name: '&ePeluru Berpandu GtG Kecil'
+  name: 'Peluru Berpandu GtG Kecil'
   stats:
   - '&8⇨ &7Julat: &e750 Blok'
   - '&8⇨ &7Kuasa: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Peluru Berpandu Darat ke Darat Kecil'
   - '&7Varian Tepat'
   - '&7''Timmy Kecil pun tiada peluang'''
-  name: '&ePeluru Berpandu GtG Kecil AC'
+  name: 'Peluru Berpandu GtG Kecil AC'
   stats:
   - '&8⇨ &7Julat: &e700 Blok'
   - '&8⇨ &7Kuasa: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Peluru Berpandu Darat ke Darat Kecil'
   - '&7Varian Letupan Tinggi'
-  name: '&ePeluru Berpandu GtG Kecil HE'
+  name: 'Peluru Berpandu GtG Kecil HE'
   stats:
   - '&8⇨ &7Julat: &e600 Blok'
   - '&8⇨ &7Kuasa: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Peluru Berpandu Darat ke Darat Kecil'
   - '&7Varian Julat Jauh'
   - '&7''Timmy yang jauh di sana pun tiada peluang'''
-  name: '&ePeluru Berpandu GtG Kecil LR'
+  name: 'Peluru Berpandu GtG Kecil LR'
   stats:
   - '&8⇨ &7Julat: &e900 Blok'
   - '&8⇨ &7Kuasa: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Digunakan dalam penciptaan peluru berpandu.'
   - '&7''Jangan sentuh bahagian merah itu'''
-  name: '&eKepala Peledak Kecil'
+  name: 'Kepala Peledak Kecil'
   type:
   - '&7&oKomponen'
 SUGARFUEL:
   description:
   - '&7Murah, bertenaga tinggi, sesuai untuk peluru berpandu kecil.'
-  name: '&eBahan Api Gula'
+  name: 'Bahan Api Gula'
   type:
   - '&7&oSumber'
 ULTRALITE_INGOT:
   description:
   - '&7Jongkong super ringan untuk peluru berpandu'
-  name: '&eJongkong UltraLite'
+  name: 'Jongkong UltraLite'
   type:
   - '&7&oKomponen'
 ULTRALITE_PLATE:
   description:
   - '&7Plat super ringan untuk peluru berpandu'
-  name: '&ePlat UltraLite'
+  name: 'Plat UltraLite'
   type:
   - '&7&oKomponen'
 WARHEAD:
   description:
   - '&7Digunakan dalam penciptaan peluru berpandu.'
   - '&7''Nyah-kentang'''
-  name: '&eKepala Peledak Peluru Berpandu'
+  name: 'Kepala Peledak Peluru Berpandu'
   type:
   - '&7&oKomponen'
 WARHEADAP:
   description:
   - '&7Digunakan untuk mencipta Peluru Berpandu AP'
   - '&7''Nyah-kubu'''
-  name: '&eKepala Peledak Diperkukuh'
+  name: 'Kepala Peledak Diperkukuh'
   type:
   - '&7&oKomponen'

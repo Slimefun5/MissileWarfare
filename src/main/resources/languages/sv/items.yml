@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7En uppgraderad version av missilkroppen'
-  name: '&eAvancerad missilkropp'
+  name: 'Avancerad missilkropp'
   type:
   - '&7&oKomponent'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Antimissil / Antielytra'
   - '&7Antimissilvariant'
   - '&7''Timmys fyrverkerier är inställda'''
-  name: '&eAntimissilmissil'
+  name: 'Antimissilmissil'
   stats:
   - '&8⇨ &7Räckvidd: &e600 block'
   - '&8⇨ &7Sprängkraft: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7som använder en elytra'
   - '&7Förutom de som har det'
   - '&7ID som tilldelats denna'
-  name: '&6Antielytraramp'
+  name: 'Antielytraramp'
   type:
   - '&7&oMaskin'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Antimissil / Antielytra'
   - '&7Antimissilvariant'
   - '&7''Timmys fyrverkerier är inställda'''
-  name: '&eAntielytramissil'
+  name: 'Antielytramissil'
   stats:
   - '&8⇨ &7Räckvidd: &e700 block'
   - '&8⇨ &7Sprängkraft: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Siktar på och skjuter ner andra missiler i området.'
-  name: '&6Antimissilramp'
+  name: 'Antimissilramp'
   type:
   - '&7&oMaskin'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Giftigt'
   - '&7Orsakar en långsam och smärtsam död!'
-  name: '&eKlor'
+  name: 'Klor'
   type:
   - '&7&oRåmaterial'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7En pellet av klor'
-  name: '&eKlorpellet'
+  name: 'Klorpellet'
   type:
   - '&7&oRåmaterial'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Så hårt komprimerat att det blev fast'
-  name: '&eKomprimerat explosivt pulver'
+  name: 'Komprimerat explosivt pulver'
   type:
   - '&7&oRåmaterial'
 EXPLOSIVEPOWDER:
   description:
   - '&7Hanteras varsamt!'
-  name: '&eExplosivt pulver'
+  name: 'Explosivt pulver'
   type:
   - '&7&oRåmaterial'
 GROUNDLAUNCHER:
   description:
   - '&7Skjuter mot ett angivet område på marken.'
-  name: '&6GtG-missilramp'
+  name: 'GtG-missilramp'
   stats:
   - '&8⇨ &7Standardmarschhöjd: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Den Kommer Att Vägleda Dig?!?'
-  name: '&eGuidebok'
+  name: 'Guidebok'
   type:
   - '&7&oDiverse'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7En stridsspets fullpackad med tunga sprängmedel'
-  name: '&eTung stridsspets'
+  name: 'Tung stridsspets'
   type:
   - '&7&oKomponent'
 ICBMMISSILEBODY:
   description:
   - '&7Konstruerad till perfektion, slimmad, dödlig.'
   - '&7Kroppen till ICBM-missilen'
-  name: '&eICBM-kropp'
+  name: 'ICBM-kropp'
   type:
   - '&7&oKomponent'
 MANPAD:
   description:
   - '&7Handhållen antimissilanordning'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oVapen'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Fungerar den mot stridsvagnar?'
-  name: '&cMina'
+  name: 'Mina'
   stats:
   - '&8⇨ &7Sprängkraft: &e8'
   - '&8⇨ &7Slumpmässig skada: &eUpp till 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG-missil'
   - '&7Normal variant'
   - '&7''Din vänliga grannskapsmissil'''
-  name: '&eGtG-missil'
+  name: 'GtG-missil'
   stats:
   - '&8⇨ &7Räckvidd: &e1000 block'
   - '&8⇨ &7Sprängkraft: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG-missil'
   - '&7Precis variant'
   - '&7''Din vänliga rumsrensande missil'''
-  name: '&eGtG-missil AC'
+  name: 'GtG-missil AC'
   stats:
   - '&8⇨ &7Räckvidd: &e1250 block'
   - '&8⇨ &7Sprängkraft: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG avancerade missiler'
   - '&7Precis variant'
   - '&7''Ganska precis antar jag'''
-  name: '&eGtG avancerad missil AC'
+  name: 'GtG avancerad missil AC'
   stats:
   - '&8⇨ &7Räckvidd: &e2000 block'
   - '&8⇨ &7Sprängkraft: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG avancerade missiler'
   - '&7Normal variant'
   - '&7''Driven av AI (tekniskt sett)'''
-  name: '&eGtG avancerad missil'
+  name: 'GtG avancerad missil'
   stats:
   - '&8⇨ &7Räckvidd: &e2000 block'
   - '&8⇨ &7Sprängkraft: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG pansarbrytande missil'
   - '&7Nivå 1 AP'
   - '&7''Din källare är inte säker länge till!'''
-  name: '&eGtG-missil AP'
+  name: 'GtG-missil AP I'
   stats:
   - '&8⇨ &7Tränger igenom 1 block innan den exploderar'
   - '&8⇨ &7Går inte igenom obsidian'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG pansarbrytande missil'
   - '&7Nivå 3 AP'
   - '&7''Din bunker är definitivt inte säker länge till!'''
-  name: '&eGtG-missil AP'
+  name: 'GtG-missil AP III'
   stats:
   - '&8⇨ &7Tränger igenom 2 block innan den exploderar'
   - '&8⇨ &775% chans att gå igenom obsidian'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG pansarbrytande missil'
   - '&7Nivå 2 AP'
   - '&7''Din bunker är inte säker länge till!'''
-  name: '&eGtG-missil AP'
+  name: 'GtG-missil AP II'
   stats:
   - '&8⇨ &7Tränger igenom 1 block innan den exploderar'
   - '&8⇨ &750% chans att gå igenom obsidian'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Missilkropp som innehåller en flygdator'
-  name: '&eMissilkropp'
+  name: 'Missilkropp'
   type:
   - '&7&oKomponent'
 MISSILECLUSTER:
   description:
   - '&7Klustermissil, sprider många missiler före träffen'
   - '&7''Tar bort byar snabbare än du hinner skrika!'''
-  name: '&cKlustermissil'
+  name: 'Klustermissil'
   stats:
   - '&8⇨ &7Räckvidd: &e1600 block'
   - '&8⇨ &7Sprängkraft: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Har stor sprängradie men liten skada'
   - '&7Används för brytning'
   - '&7''Bättre än 100 hackor!'''
-  name: '&cSchaktmissil'
+  name: 'Schaktmissil'
   stats:
   - '&8⇨ &7Räckvidd: &e100 block'
   - '&8⇨ &7Sprängkraft: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Kan styra missilen bättre'
-  name: '&eMissilfenor'
+  name: 'Missilfenor'
   type:
   - '&7&oKomponent'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Rensningsmissil'
   - '&7Sprider giftig gas när den träffar ett mål'
   - '&7''Begå timmycid.'''
-  name: '&cGasmissil'
+  name: 'Gasmissil'
   stats:
   - '&8⇨ &7Räckvidd: &e1600 block'
   - '&8⇨ &7Sprängkraft: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG-missil'
   - '&7Högexplosiv variant'
   - '&7''Din inte så vänliga grannskapsmissil'''
-  name: '&eGtG-missil HE'
+  name: 'GtG-missil HE'
   stats:
   - '&8⇨ &7Räckvidd: &e1000 block'
   - '&8⇨ &7Sprängkraft: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG avancerade missiler'
   - '&7Högexplosiv variant'
   - '&7''Mycket farlig, rör ej'''
-  name: '&eGtG avancerad missil HE'
+  name: 'GtG avancerad missil HE'
   stats:
   - '&8⇨ &7Räckvidd: &e2000 block'
   - '&8⇨ &7Sprängkraft: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Långdistansmissil'
   - '&7Interkontinental ballistisk missil'
   - '&7''Ingenstans är säkert.'''
-  name: '&cICBM-missil'
+  name: 'ICBM-missil'
   stats:
   - '&8⇨ &7Räckvidd: &e7000 block'
   - '&8⇨ &7Sprängkraft: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG-missil'
   - '&7Långdistansvariant'
   - '&7''Din vänliga stadsmissil'''
-  name: '&eGtG-missil LR'
+  name: 'GtG-missil LR'
   stats:
   - '&8⇨ &7Räckvidd: &e1500 block'
   - '&8⇨ &7Sprängkraft: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG avancerade missiler'
   - '&7Långdistansvariant'
   - '&7''Jag börjar få slut på lore-idéer'''
-  name: '&eGtG avancerad missil LR'
+  name: 'GtG avancerad missil LR'
   stats:
   - '&8⇨ &7Räckvidd: &e2500 block'
   - '&8⇨ &7Sprängkraft: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Eldmissil'
   - '&7Napalmmissil, kastar eld överallt vid träff.'
   - '&7''Dagisborttagare! Beprövad och testad™'''
-  name: '&cNapalmmissil'
+  name: 'Napalmmissil'
   stats:
   - '&8⇨ &7Räckvidd: &e1600 block'
   - '&8⇨ &7Sprängkraft: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Avger en rödstenssignal när en missil är inom 700 block'
-  name: '&eMissilradar'
+  name: 'Missilradar'
   type:
   - '&7&oMaskin'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Fällmissil'
   - '&7En liten explosion som släpper ut spindelväv'
   - '&7''Fråga inte vad den är gjord av.'''
-  name: '&cKlibbig missil'
+  name: 'Klibbig missil'
   stats:
   - '&8⇨ &7Räckvidd: &e1600 block'
   - '&8⇨ &7Sprängkraft: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7DESSA ID:N ÄR GLOBALA'
   - '&7VEM SOM HELST KAN ÄNDRA DEM OM'
   - '&7DE HAR ID:T'
-  name: '&6Spellista'
+  name: 'Spellista'
   type:
   - '&7&oDiverse'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Används för att spåra missiler eller spelare att träffa'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponent'
 ROCKETFUEL:
   description:
   - '&7Brinner med kraften av 1000 kol...'
-  name: '&eRaketbränsle'
+  name: 'Raketbränsle'
   type:
   - '&7&oRåmaterial'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7En enkel dator som kan styra en missil'
-  name: '&eEnkel flygdator'
+  name: 'Enkel flygdator'
   type:
   - '&7&oKomponent'
 SMALLBODY:
   description:
   - '&7Används vid tillverkningen av en missil'
   - '&7''Du får inte buckla den'''
-  name: '&eLiten missilkropp'
+  name: 'Liten missilkropp'
   type:
   - '&7&oKomponent'
 SMALLFIN:
   description:
   - '&7Används vid tillverkningen av en missil'
-  name: '&eSmå missilfenor'
+  name: 'Små missilfenor'
   type:
   - '&7&oKomponent'
 SMALLMISSILE:
   description:
   - '&7Liten mark-till-mark-missil'
   - '&7Normal variant'
-  name: '&eLiten GtG-missil'
+  name: 'Liten GtG-missil'
   stats:
   - '&8⇨ &7Räckvidd: &e750 block'
   - '&8⇨ &7Sprängkraft: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Liten mark-till-mark-missil'
   - '&7Precis variant'
   - '&7''Lille Timmy hade aldrig en chans'''
-  name: '&eLiten GtG-missil AC'
+  name: 'Liten GtG-missil AC'
   stats:
   - '&8⇨ &7Räckvidd: &e700 block'
   - '&8⇨ &7Sprängkraft: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Liten mark-till-mark-missil'
   - '&7Högexplosiv variant'
-  name: '&eLiten GtG-missil HE'
+  name: 'Liten GtG-missil HE'
   stats:
   - '&8⇨ &7Räckvidd: &e600 block'
   - '&8⇨ &7Sprängkraft: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Liten mark-till-mark-missil'
   - '&7Långdistansvariant'
   - '&7''Timmy där långt borta hade aldrig en chans'''
-  name: '&eLiten GtG-missil LR'
+  name: 'Liten GtG-missil LR'
   stats:
   - '&8⇨ &7Räckvidd: &e900 block'
   - '&8⇨ &7Sprängkraft: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Används vid tillverkning av en missil.'
   - '&7''Rör inte den röda biten'''
-  name: '&eLiten stridsspets'
+  name: 'Liten stridsspets'
   type:
   - '&7&oKomponent'
 SUGARFUEL:
   description:
   - '&7Billigt, energirikt, perfekt för små missiler.'
-  name: '&eSockerbränsle'
+  name: 'Sockerbränsle'
   type:
   - '&7&oRåmaterial'
 ULTRALITE_INGOT:
   description:
   - '&7Superlätt tacka som används till missiler'
-  name: '&eUltraLite-tacka'
+  name: 'UltraLite-tacka'
   type:
   - '&7&oKomponent'
 ULTRALITE_PLATE:
   description:
   - '&7En superlätt platta för missiler'
-  name: '&eUltraLite-platta'
+  name: 'UltraLite-platta'
   type:
   - '&7&oKomponent'
 WARHEAD:
   description:
   - '&7Används vid tillverkning av en missil.'
   - '&7''Potatis-försvinn'''
-  name: '&eMissilstridsspets'
+  name: 'Missilstridsspets'
   type:
   - '&7&oKomponent'
 WARHEADAP:
   description:
   - '&7Används för att skapa AP-missiler'
   - '&7''Bunker-försvinn'''
-  name: '&eFörstärkt stridsspets'
+  name: 'Förstärkt stridsspets'
   type:
   - '&7&oKomponent'

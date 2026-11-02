@@ -1,14 +1,14 @@
 # English item name + lore blocks for MissileWarfare. Key = Slimefun item ID.
 
 SUGARFUEL:
-  name: "&eSugar Fuel"
+  name: 'Sugar Fuel'
   type:
     - "&7&oResource"
   description:
     - "&7Cheap, high energy, perfect for small missiles."
 
 GUIDEBOOK:
-  name: "&eGuide Book"
+  name: 'Guide Book'
   type:
     - "&7&oMisc"
   description:
@@ -17,56 +17,56 @@ GUIDEBOOK:
     - "&eRight Click&7 to open the guide"
 
 EXPLOSIVEPOWDER:
-  name: "&eExplosive Powder"
+  name: 'Explosive Powder'
   type:
     - "&7&oResource"
   description:
     - "&7Handle with care!"
 
 COMPRESSEDEXPLOSIVES:
-  name: "&eCompressed Explosive Powder"
+  name: 'Compressed Explosive Powder'
   type:
     - "&7&oResource"
   description:
     - "&7Compressed so hard it became a solid"
 
 ULTRALITE_INGOT:
-  name: "&eUltraLite Ingot"
+  name: 'UltraLite Ingot'
   type:
     - "&7&oComponent"
   description:
     - "&7Super Lightweight ingot used for missiles"
 
 ULTRALITE_PLATE:
-  name: "&eUltraLite Plate"
+  name: 'UltraLite Plate'
   type:
     - "&7&oComponent"
   description:
     - "&7A super lightweight plate for missiles"
 
 SIMPLEFLIGHTCOMPUTER:
-  name: "&eSimple Flight Computer"
+  name: 'Simple Flight Computer'
   type:
     - "&7&oComponent"
   description:
     - "&7A simple computer capable of guiding a missile"
 
 RADAR:
-  name: "&eRadar"
+  name: 'Radar'
   type:
     - "&7&oComponent"
   description:
     - "&7Used to track missiles or players to hit"
 
 ROCKETFUEL:
-  name: "&eRocket Fuel"
+  name: 'Rocket Fuel'
   type:
     - "&7&oResource"
   description:
     - "&7Burns with the power of 1000 coal..."
 
 SMALLWARHEAD:
-  name: "&eSmall Warhead"
+  name: 'Small Warhead'
   type:
     - "&7&oComponent"
   description:
@@ -74,7 +74,7 @@ SMALLWARHEAD:
     - "&7'Dont touch the red bit'"
 
 SMALLBODY:
-  name: "&eSmall Missile Fuselage"
+  name: 'Small Missile Fuselage'
   type:
     - "&7&oComponent"
   description:
@@ -82,28 +82,28 @@ SMALLBODY:
     - "&7'You better not dent that'"
 
 SMALLFIN:
-  name: "&eSmall Missile Fins"
+  name: 'Small Missile Fins'
   type:
     - "&7&oComponent"
   description:
     - "&7Used in the creation of a missile"
 
 MISSILEBODY:
-  name: "&eMissile Body"
+  name: 'Missile Body'
   type:
     - "&7&oComponent"
   description:
     - "&7Missile body containing a flight computer"
 
 MISSILEFINS:
-  name: "&eMissile Fins"
+  name: 'Missile Fins'
   type:
     - "&7&oComponent"
   description:
     - "&7Able to direct the missile better"
 
 WARHEAD:
-  name: "&eMissile Warhead"
+  name: 'Missile Warhead'
   type:
     - "&7&oComponent"
   description:
@@ -111,7 +111,7 @@ WARHEAD:
     - "&7'Potato-be-gone'"
 
 WARHEADAP:
-  name: "&eReinforced Warhead"
+  name: 'Reinforced Warhead'
   type:
     - "&7&oComponent"
   description:
@@ -119,7 +119,7 @@ WARHEADAP:
     - "&7'Bunker-be-Gone'"
 
 CHLORINE:
-  name: "&eChlorine"
+  name: 'Chlorine'
   type:
     - "&7&oResource"
   description:
@@ -129,28 +129,28 @@ CHLORINE:
     - "&eRight Click&7 to apply a Wither effect"
 
 CHLORINEPELLET:
-  name: "&eChlorine Pellet"
+  name: 'Chlorine Pellet'
   type:
     - "&7&oResource"
   description:
     - "&7A pellet of Chlorine"
 
 ADVANCEDMISSILEBODY:
-  name: "&eAdvanced Missile Body"
+  name: 'Advanced Missile Body'
   type:
     - "&7&oComponent"
   description:
     - "&7An upgraded version ofthe missile body"
 
 HEAVYWARHEAD:
-  name: "&eHeavy Warhead"
+  name: 'Heavy Warhead'
   type:
     - "&7&oComponent"
   description:
     - "&7A warhead packed with heavy explosives"
 
 ICBMMISSILEBODY:
-  name: "&eICBM Body"
+  name: 'ICBM Body'
   type:
     - "&7&oComponent"
   description:
@@ -158,7 +158,7 @@ ICBMMISSILEBODY:
     - "&7The body of the ICBM missile"
 
 MINE:
-  name: "&cMine"
+  name: 'Mine'
   type:
     - "&7&oGadget"
   description:
@@ -170,7 +170,7 @@ MINE:
     - "&ePlace&7 against a block to disguise it as that block"
 
 SMALLMISSILE:
-  name: "&eSmall GtG Missile"
+  name: 'Small GtG Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -183,7 +183,7 @@ SMALLMISSILE:
     - "&8⇨ &7Accuracy: &eWithin 100 Blocks"
 
 SMALLMISSILEHE:
-  name: "&eSmall GtG Missile HE"
+  name: 'Small GtG Missile HE'
   type:
     - "&7&oWeapon"
   description:
@@ -196,7 +196,7 @@ SMALLMISSILEHE:
     - "&8⇨ &7Accuracy: &eWithin 120 Blocks"
 
 SMALLMISSILELR:
-  name: "&eSmall GtG Missile LR"
+  name: 'Small GtG Missile LR'
   type:
     - "&7&oWeapon"
   description:
@@ -210,7 +210,7 @@ SMALLMISSILELR:
     - "&8⇨ &7Accuracy: &eWithin 100 Blocks"
 
 SMALLMISSILEAC:
-  name: "&eSmall GtG Missile AC"
+  name: 'Small GtG Missile AC'
   type:
     - "&7&oWeapon"
   description:
@@ -224,7 +224,7 @@ SMALLMISSILEAC:
     - "&8⇨ &7Accuracy: &eWithin 60 Blocks"
 
 ANTIAIRMISSILE:
-  name: "&eAnti-Missile Missile"
+  name: 'Anti-Missile Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -238,7 +238,7 @@ ANTIAIRMISSILE:
     - "&8⇨ &7Accuracy: &eWithin 0 Blocks"
 
 ANTIELYTRAMISSILE:
-  name: "&eAnti-Elytra Missile"
+  name: 'Anti-Elytra Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -252,7 +252,7 @@ ANTIELYTRAMISSILE:
     - "&8⇨ &7Accuracy: &eWithin 0 Blocks"
 
 MISSILE:
-  name: "&eGtG Missile"
+  name: 'GtG Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -266,7 +266,7 @@ MISSILE:
     - "&8⇨ &7Accuracy: &eWithin 80 Blocks"
 
 MISSILEHE:
-  name: "&eGtG Missile HE"
+  name: 'GtG Missile HE'
   type:
     - "&7&oWeapon"
   description:
@@ -280,7 +280,7 @@ MISSILEHE:
     - "&8⇨ &7Accuracy: &eWithin 100 Blocks"
 
 MISSILELR:
-  name: "&eGtG Missile LR"
+  name: 'GtG Missile LR'
   type:
     - "&7&oWeapon"
   description:
@@ -294,7 +294,7 @@ MISSILELR:
     - "&8⇨ &7Accuracy: &eWithin 80 Blocks"
 
 MISSILEAC:
-  name: "&eGtG Missile AC"
+  name: 'GtG Missile AC'
   type:
     - "&7&oWeapon"
   description:
@@ -308,7 +308,7 @@ MISSILEAC:
     - "&8⇨ &7Accuracy: &eWithin 16 Blocks"
 
 MISSILEAPONE:
-  name: "&eGtG Missile AP"
+  name: 'GtG Missile AP I'
   type:
     - "&7&oWeapon"
   description:
@@ -324,7 +324,7 @@ MISSILEAPONE:
     - "&8⇨ &7Accuracy: &eWithin 40 Blocks"
 
 MISSILEAPTWO:
-  name: "&eGtG Missile AP"
+  name: 'GtG Missile AP II'
   type:
     - "&7&oWeapon"
   description:
@@ -341,7 +341,7 @@ MISSILEAPTWO:
     - "&8⇨ &7Accuracy: &eWithin 20 Blocks"
 
 MISSILEAPTHR:
-  name: "&eGtG Missile AP"
+  name: 'GtG Missile AP III'
   type:
     - "&7&oWeapon"
   description:
@@ -358,7 +358,7 @@ MISSILEAPTHR:
     - "&8⇨ &7Accuracy: &eWithin 10 Blocks"
 
 MISSILEADV:
-  name: "&eGtG Advanced Missile"
+  name: 'GtG Advanced Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -372,7 +372,7 @@ MISSILEADV:
     - "&8⇨ &7Accuracy: &eWithin 40 Blocks"
 
 MISSILEHEADV:
-  name: "&eGtG Advanced Missile HE"
+  name: 'GtG Advanced Missile HE'
   type:
     - "&7&oWeapon"
   description:
@@ -386,7 +386,7 @@ MISSILEHEADV:
     - "&8⇨ &7Accuracy: &eWithin 35 Blocks"
 
 MISSILELRADV:
-  name: "&eGtG Advanced Missile LR"
+  name: 'GtG Advanced Missile LR'
   type:
     - "&7&oWeapon"
   description:
@@ -400,7 +400,7 @@ MISSILELRADV:
     - "&8⇨ &7Accuracy: &eWithin 40 Blocks"
 
 MISSILEACADV:
-  name: "&eGtG Advanced Missile AC"
+  name: 'GtG Advanced Missile AC'
   type:
     - "&7&oWeapon"
   description:
@@ -414,7 +414,7 @@ MISSILEACADV:
     - "&8⇨ &7Accuracy: &eWithin 20 Blocks"
 
 MISSILEGAS:
-  name: "&cGas Missile"
+  name: 'Gas Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -428,7 +428,7 @@ MISSILEGAS:
     - "&8⇨ &7Accuracy: &eWithin 80 Blocks"
 
 MISSILEEXCAV:
-  name: "&cExcavation Missile"
+  name: 'Excavation Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -443,7 +443,7 @@ MISSILEEXCAV:
     - "&8⇨ &7Accuracy: &eWithin 50 Blocks"
 
 MISSILESTICK:
-  name: "&cSticky Missile"
+  name: 'Sticky Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -457,7 +457,7 @@ MISSILESTICK:
     - "&8⇨ &7Accuracy: &eWithin 70 Blocks"
 
 MISSILEICBM:
-  name: "&cICBM Missile"
+  name: 'ICBM Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -471,7 +471,7 @@ MISSILEICBM:
     - "&8⇨ &7Accuracy: &eWithin 50 Blocks"
 
 MISSILECLUSTER:
-  name: "&cCluster Missile"
+  name: 'Cluster Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -484,7 +484,7 @@ MISSILECLUSTER:
     - "&8⇨ &7Accuracy: &eWithin 90 Blocks"
 
 MISSILENAPALM:
-  name: "&cNapalm Missile"
+  name: 'Napalm Missile'
   type:
     - "&7&oWeapon"
   description:
@@ -498,7 +498,7 @@ MISSILENAPALM:
     - "&8⇨ &7Accuracy: &eWithin 80 Blocks"
 
 GROUNDLAUNCHER:
-  name: "&6GtG Missile Launcher"
+  name: 'GtG Missile Launcher'
   type:
     - "&7&oMachine"
   description:
@@ -512,7 +512,7 @@ GROUNDLAUNCHER:
     - "&7Needs to be built on 1 green concrete block."
 
 ANTIMISSILELAUNCHER:
-  name: "&6Anti Missile Launcher"
+  name: 'Anti Missile Launcher'
   type:
     - "&7&oMachine"
   description:
@@ -523,7 +523,7 @@ ANTIMISSILELAUNCHER:
     - "&7Needs Anti-Missile Missiles"
 
 ANTIELYTRA:
-  name: "&6Anti Elytra Launcher"
+  name: 'Anti Elytra Launcher'
   type:
     - "&7&oMachine"
   description:
@@ -536,7 +536,7 @@ ANTIELYTRA:
     - "&7Needs Anti-Elytra Missiles"
 
 MISSILERADAR:
-  name: "&eMissile Radar"
+  name: 'Missile Radar'
   type:
     - "&7&oMachine"
   description:
@@ -546,7 +546,7 @@ MISSILERADAR:
     - "&7A repeater is required to get the one tick pulse"
 
 MANPAD:
-  name: "&6Manpad"
+  name: 'Manpad'
   type:
     - "&7&oWeapon"
   description:
@@ -556,7 +556,7 @@ MANPAD:
     - "&eRelease Shift&7 to fire"
 
 PLAYERLIST:
-  name: "&6Player List"
+  name: 'Player List'
   type:
     - "&7&oMisc"
   description:

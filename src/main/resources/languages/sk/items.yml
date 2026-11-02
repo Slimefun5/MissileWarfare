@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Vylepšená verzia tela strely'
-  name: '&ePokročilé telo strely'
+  name: 'Pokročilé telo strely'
   type:
   - '&7&oKomponent'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Protistrelová / protielytrová'
   - '&7Protistrelový variant'
   - '&7''Timmyho ohňostroj bol zrušený'''
-  name: '&eProtistrelová strela'
+  name: 'Protistrelová strela'
   stats:
   - '&8⇨ &7Dosah: &e600 blokov'
   - '&8⇨ &7Sila: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7ktorí používajú elytru'
   - '&7Okrem tých, ktorí majú'
   - '&7ID priradené tomuto'
-  name: '&6Protielytrový odpaľovač'
+  name: 'Protielytrový odpaľovač'
   type:
   - '&7&oStroj'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Protistrelová / protielytrová'
   - '&7Protistrelový variant'
   - '&7''Timmyho ohňostroj bol zrušený'''
-  name: '&eProtielytrová strela'
+  name: 'Protielytrová strela'
   stats:
   - '&8⇨ &7Dosah: &e700 blokov'
   - '&8⇨ &7Sila: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Zameriava a zostreľuje ostatné strely v oblasti.'
-  name: '&6Protistrelový odpaľovač'
+  name: 'Protistrelový odpaľovač'
   type:
   - '&7&oStroj'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Jedovatý'
   - '&7Spôsobuje pomalú a bolestivú smrť!'
-  name: '&eChlór'
+  name: 'Chlór'
   type:
   - '&7&oSurovina'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Guľôčka chlóru'
-  name: '&eChlórová guľôčka'
+  name: 'Chlórová guľôčka'
   type:
   - '&7&oSurovina'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Stlačený tak silno, že stuhol'
-  name: '&eStlačený výbušný prach'
+  name: 'Stlačený výbušný prach'
   type:
   - '&7&oSurovina'
 EXPLOSIVEPOWDER:
   description:
   - '&7Zaobchádzaj opatrne!'
-  name: '&eVýbušný prach'
+  name: 'Výbušný prach'
   type:
   - '&7&oSurovina'
 GROUNDLAUNCHER:
   description:
   - '&7Strieľa na určenú oblasť na zemi.'
-  name: '&6GtG odpaľovač striel'
+  name: 'GtG odpaľovač striel'
   stats:
   - '&8⇨ &7Predvolená letová výška: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Povedie ťa?!?'
-  name: '&ePríručka'
+  name: 'Príručka'
   type:
   - '&7&oRôzne'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Hlavica napchatá ťažkými výbušninami'
-  name: '&eŤažká hlavica'
+  name: 'Ťažká hlavica'
   type:
   - '&7&oKomponent'
 ICBMMISSILEBODY:
   description:
   - '&7Vyladené k dokonalosti, elegantné, smrtiace.'
   - '&7Telo strely ICBM'
-  name: '&eTelo ICBM'
+  name: 'Telo ICBM'
   type:
   - '&7&oKomponent'
 MANPAD:
   description:
   - '&7Príručné protistrelové zariadenie'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oZbraň'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Zaberie aj na tanky?'
-  name: '&cMína'
+  name: 'Mína'
   stats:
   - '&8⇨ &7Sila výbuchu: &e8'
   - '&8⇨ &7Náhodné poškodenie: &eAž 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG strela'
   - '&7Bežný variant'
   - '&7''Tvoja priateľská strela zo susedstva'''
-  name: '&eGtG strela'
+  name: 'GtG strela'
   stats:
   - '&8⇨ &7Dosah: &e1000 blokov'
   - '&8⇨ &7Sila: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG strela'
   - '&7Presný variant'
   - '&7''Tvoja priateľská strela na vypratanie miestnosti'''
-  name: '&eGtG strela AC'
+  name: 'GtG strela AC'
   stats:
   - '&8⇨ &7Dosah: &e1250 blokov'
   - '&8⇨ &7Sila: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG pokročilé strely'
   - '&7Presný variant'
   - '&7''Asi celkom presná'''
-  name: '&eGtG pokročilá strela AC'
+  name: 'GtG pokročilá strela AC'
   stats:
   - '&8⇨ &7Dosah: &e2000 blokov'
   - '&8⇨ &7Sila: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG pokročilé strely'
   - '&7Bežný variant'
   - '&7''Poháňané umelou inteligenciou (technicky vzaté)'''
-  name: '&eGtG pokročilá strela'
+  name: 'GtG pokročilá strela'
   stats:
   - '&8⇨ &7Dosah: &e2000 blokov'
   - '&8⇨ &7Sila: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG strela prebíjajúca brnenie'
   - '&7AP stupňa 1'
   - '&7''Tvoja pivnica už dlho bezpečná nebude!'''
-  name: '&eGtG strela AP'
+  name: 'GtG strela AP I'
   stats:
   - '&8⇨ &7Prenikne 1 blok do hĺbky, než vybuchne'
   - '&8⇨ &7Cez obsidián neprejde'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG strela prebíjajúca brnenie'
   - '&7AP stupňa 3'
   - '&7''Tvoj bunker rozhodne už dlho bezpečný nebude!'''
-  name: '&eGtG strela AP'
+  name: 'GtG strela AP III'
   stats:
   - '&8⇨ &7Prenikne 2 bloky do hĺbky, než vybuchne'
   - '&8⇨ &775% šanca prejsť cez obsidián'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG strela prebíjajúca brnenie'
   - '&7AP stupňa 2'
   - '&7''Tvoj bunker už dlho bezpečný nebude!'''
-  name: '&eGtG strela AP'
+  name: 'GtG strela AP II'
   stats:
   - '&8⇨ &7Prenikne 1 blok do hĺbky, než vybuchne'
   - '&8⇨ &750% šanca prejsť cez obsidián'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Telo strely s letovým počítačom'
-  name: '&eTelo strely'
+  name: 'Telo strely'
   type:
   - '&7&oKomponent'
 MISSILECLUSTER:
   description:
   - '&7Kazetová strela, pred dopadom vypustí mnoho striel'
   - '&7''Odstráni dediny rýchlejšie, než stihneš vykríknuť!'''
-  name: '&cKazetová strela'
+  name: 'Kazetová strela'
   stats:
   - '&8⇨ &7Dosah: &e1600 blokov'
   - '&8⇨ &7Sila: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Má veľký polomer výbuchu, ale malé poškodenie'
   - '&7Používa sa na vŕtanie'
   - '&7''Lepšia než 100 krompáčov!'''
-  name: '&cVýkopová strela'
+  name: 'Výkopová strela'
   stats:
   - '&8⇨ &7Dosah: &e100 blokov'
   - '&8⇨ &7Sila: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Dokážu strelu navádzať s väčšou presnosťou'
-  name: '&eKrídelká strely'
+  name: 'Krídelká strely'
   type:
   - '&7&oKomponent'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Čistiaca strela'
   - '&7Po zásahu cieľa vypustí jedovatý plyn'
   - '&7''Spáchaj timmycídu.'''
-  name: '&cPlynová strela'
+  name: 'Plynová strela'
   stats:
   - '&8⇨ &7Dosah: &e1600 blokov'
   - '&8⇨ &7Sila: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG strela'
   - '&7Vysoko výbušný variant'
   - '&7''Tvoja nie až taká priateľská strela zo susedstva'''
-  name: '&eGtG strela HE'
+  name: 'GtG strela HE'
   stats:
   - '&8⇨ &7Dosah: &e1000 blokov'
   - '&8⇨ &7Sila: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG pokročilé strely'
   - '&7Vysoko výbušný variant'
   - '&7''Veľmi nebezpečné, nedotýkaj sa'''
-  name: '&eGtG pokročilá strela HE'
+  name: 'GtG pokročilá strela HE'
   stats:
   - '&8⇨ &7Dosah: &e2000 blokov'
   - '&8⇨ &7Sila: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Strela s dlhým dosahom'
   - '&7Medzikontinentálna balistická strela'
   - '&7''Nikde nie je bezpečne.'''
-  name: '&cStrela ICBM'
+  name: 'Strela ICBM'
   stats:
   - '&8⇨ &7Dosah: &e7000 blokov'
   - '&8⇨ &7Sila: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG strela'
   - '&7Variant s dlhým dosahom'
   - '&7''Tvoja priateľská mestská strela'''
-  name: '&eGtG strela LR'
+  name: 'GtG strela LR'
   stats:
   - '&8⇨ &7Dosah: &e1500 blokov'
   - '&8⇨ &7Sila: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG pokročilé strely'
   - '&7Variant s dlhým dosahom'
   - '&7''Dochádzajú mi nápady na popisky'''
-  name: '&eGtG pokročilá strela LR'
+  name: 'GtG pokročilá strela LR'
   stats:
   - '&8⇨ &7Dosah: &e2500 blokov'
   - '&8⇨ &7Sila: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Ohnivá strela'
   - '&7Napalmová strela, po zásahu rozhádže oheň všade.'
   - '&7''Odstraňovač škôlok! Overené a vyskúšané™'''
-  name: '&cNapalmová strela'
+  name: 'Napalmová strela'
   stats:
   - '&8⇨ &7Dosah: &e1600 blokov'
   - '&8⇨ &7Sila: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Vyšle redstone signál, keď je strela v okruhu 700 blokov'
-  name: '&eRadar striel'
+  name: 'Radar striel'
   type:
   - '&7&oStroj'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Pascová strela'
   - '&7Malý výbuch, ktorý uvoľní pavučiny'
   - '&7''Nepýtaj sa, z čoho je.'''
-  name: '&cLepkavá strela'
+  name: 'Lepkavá strela'
   stats:
   - '&8⇨ &7Dosah: &e1600 blokov'
   - '&8⇨ &7Sila: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7TIETO ID SÚ GLOBÁLNE'
   - '&7KTOKOĽVEK ICH MÔŽE UPRAVIŤ,'
   - '&7AK MÁ DANÉ ID'
-  name: '&6Zoznam hráčov'
+  name: 'Zoznam hráčov'
   type:
   - '&7&oRôzne'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Slúži na sledovanie striel alebo hráčov na zásah'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponent'
 ROCKETFUEL:
   description:
   - '&7Horí silou 1000 uhlia...'
-  name: '&eRaketové palivo'
+  name: 'Raketové palivo'
   type:
   - '&7&oSurovina'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Jednoduchý počítač schopný navádzať strelu'
-  name: '&eJednoduchý letový počítač'
+  name: 'Jednoduchý letový počítač'
   type:
   - '&7&oKomponent'
 SMALLBODY:
   description:
   - '&7Používa sa pri výrobe strely'
   - '&7''Radšej to nepoškoď'''
-  name: '&eMalý trup strely'
+  name: 'Malý trup strely'
   type:
   - '&7&oKomponent'
 SMALLFIN:
   description:
   - '&7Používa sa pri výrobe strely'
-  name: '&eMalé krídelká strely'
+  name: 'Malé krídelká strely'
   type:
   - '&7&oKomponent'
 SMALLMISSILE:
   description:
   - '&7Malá strela zem-zem'
   - '&7Bežný variant'
-  name: '&eMalá GtG strela'
+  name: 'Malá GtG strela'
   stats:
   - '&8⇨ &7Dosah: &e750 blokov'
   - '&8⇨ &7Sila: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Malá strela zem-zem'
   - '&7Presný variant'
   - '&7''Malý Timmy nemal šancu'''
-  name: '&eMalá GtG strela AC'
+  name: 'Malá GtG strela AC'
   stats:
   - '&8⇨ &7Dosah: &e700 blokov'
   - '&8⇨ &7Sila: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Malá strela zem-zem'
   - '&7Vysoko výbušný variant'
-  name: '&eMalá GtG strela HE'
+  name: 'Malá GtG strela HE'
   stats:
   - '&8⇨ &7Dosah: &e600 blokov'
   - '&8⇨ &7Sila: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Malá strela zem-zem'
   - '&7Variant s dlhým dosahom'
   - '&7''Timmy kdesi ďaleko nemal šancu'''
-  name: '&eMalá GtG strela LR'
+  name: 'Malá GtG strela LR'
   stats:
   - '&8⇨ &7Dosah: &e900 blokov'
   - '&8⇨ &7Sila: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Používa sa pri výrobe strely.'
   - '&7''Nedotýkaj sa tej červenej časti'''
-  name: '&eMalá hlavica'
+  name: 'Malá hlavica'
   type:
   - '&7&oKomponent'
 SUGARFUEL:
   description:
   - '&7Lacné, energeticky bohaté, ideálne pre malé strely.'
-  name: '&eCukrové palivo'
+  name: 'Cukrové palivo'
   type:
   - '&7&oSurovina'
 ULTRALITE_INGOT:
   description:
   - '&7Super ľahký ingot používaný na strely'
-  name: '&eUltraLite ingot'
+  name: 'UltraLite ingot'
   type:
   - '&7&oKomponent'
 ULTRALITE_PLATE:
   description:
   - '&7Super ľahká doska na strely'
-  name: '&eUltraLite doska'
+  name: 'UltraLite doska'
   type:
   - '&7&oKomponent'
 WARHEAD:
   description:
   - '&7Používa sa pri výrobe strely.'
   - '&7''Zemiak-preč'''
-  name: '&eHlavica strely'
+  name: 'Hlavica strely'
   type:
   - '&7&oKomponent'
 WARHEADAP:
   description:
   - '&7Slúži na výrobu striel AP'
   - '&7''Bunker-preč'''
-  name: '&eVystužená hlavica'
+  name: 'Vystužená hlavica'
   type:
   - '&7&oKomponent'

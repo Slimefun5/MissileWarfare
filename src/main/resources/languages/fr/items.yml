@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Une version améliorée du corps de missile'
-  name: '&eCorps de missile avancé'
+  name: 'Corps de missile avancé'
   type:
   - '&7&oComposant'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Anti-missile / Anti-élytres'
   - '&7Variante anti-missile'
   - '&7''Les feux d''artifice de Timmy sont annulés'''
-  name: '&eMissile antimissile'
+  name: 'Missile antimissile'
   stats:
   - '&8⇨ &7Portée : &e600 blocs'
   - '&8⇨ &7Puissance : &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7qui utilisent une paire d''élytres'
   - '&7À l''exception de ceux qui ont'
   - '&7l''ID attribué à celui-ci'
-  name: '&6Lanceur anti-élytre'
+  name: 'Lanceur anti-élytre'
   type:
   - '&7&oMachine'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Anti-missile / Anti-élytres'
   - '&7Variante anti-missile'
   - '&7''Les feux d''artifice de Timmy sont annulés'''
-  name: '&eMissile anti-élytre'
+  name: 'Missile anti-élytre'
   stats:
   - '&8⇨ &7Portée : &e700 blocs'
   - '&8⇨ &7Puissance : &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Cible et abat les autres missiles dans la zone.'
-  name: '&6Lanceur antimissile'
+  name: 'Lanceur antimissile'
   type:
   - '&7&oMachine'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Toxique'
   - '&7Provoque une mort lente et douloureuse !'
-  name: '&eChlore'
+  name: 'Chlore'
   type:
   - '&7&oRessource'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Une pastille de Chlore'
-  name: '&ePastille de chlore'
+  name: 'Pastille de chlore'
   type:
   - '&7&oRessource'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Compressé si fort que c''en est devenu un solide'
-  name: '&ePoudre explosive compressée'
+  name: 'Poudre explosive compressée'
   type:
   - '&7&oRessource'
 EXPLOSIVEPOWDER:
   description:
   - '&7À manipuler avec précaution !'
-  name: '&ePoudre explosive'
+  name: 'Poudre explosive'
   type:
   - '&7&oRessource'
 GROUNDLAUNCHER:
   description:
   - '&7Tire sur une zone précise au sol.'
-  name: '&6Lanceur de missiles sol-sol'
+  name: 'Lanceur de missiles sol-sol'
   stats:
   - '&8⇨ &7Altitude de croisière par défaut : &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Il vous guidera ?!?'
-  name: '&eGuide'
+  name: 'Guide'
   type:
   - '&7&oDivers'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Une ogive bourrée d''explosifs lourds'
-  name: '&eOgive lourde'
+  name: 'Ogive lourde'
   type:
   - '&7&oComposant'
 ICBMMISSILEBODY:
   description:
   - '&7Conçu à la perfection, élégant, mortel.'
   - '&7Le corps du missile ICBM'
-  name: '&eCorps d''ICBM'
+  name: 'Corps d''ICBM'
   type:
   - '&7&oComposant'
 MANPAD:
   description:
   - '&7Dispositif anti-missile portatif'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oArme'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Est-ce que ça marche sur les chars ?'
-  name: '&cMine'
+  name: 'Mine'
   stats:
   - '&8⇨ &7Puissance d''explosion : &e8'
   - '&8⇨ &7Dégâts aléatoires : &eJusqu''à 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Missile GtG'
   - '&7Variante normale'
   - '&7''Votre gentil missile du quartier'''
-  name: '&eMissile sol-sol'
+  name: 'Missile sol-sol'
   stats:
   - '&8⇨ &7Portée : &e1000 blocs'
   - '&8⇨ &7Puissance : &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Missile GtG'
   - '&7Variante de précision'
   - '&7''Votre gentil missile videur de pièces'''
-  name: '&eMissile sol-sol AC'
+  name: 'Missile sol-sol AC'
   stats:
   - '&8⇨ &7Portée : &e1250 blocs'
   - '&8⇨ &7Puissance : &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Missiles GtG avancés'
   - '&7Variante de précision'
   - '&7''Plutôt précis je suppose'''
-  name: '&eMissile sol-sol avancé AC'
+  name: 'Missile sol-sol avancé AC'
   stats:
   - '&8⇨ &7Portée : &e2000 blocs'
   - '&8⇨ &7Puissance : &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Missiles GtG avancés'
   - '&7Variante normale'
   - '&7''Propulsé par l''IA (techniquement)'''
-  name: '&eMissile sol-sol avancé'
+  name: 'Missile sol-sol avancé'
   stats:
   - '&8⇨ &7Portée : &e2000 blocs'
   - '&8⇨ &7Puissance : &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Missile perforant GtG'
   - '&7AP palier 1'
   - '&7''Votre sous-sol ne sera pas sûr longtemps !'''
-  name: '&eMissile sol-sol AP'
+  name: 'Missile sol-sol AP I'
   stats:
   - '&8⇨ &7Pénètre 1 bloc avant d''exploser'
   - '&8⇨ &7Ne traverse pas l''obsidienne'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Missile perforant GtG'
   - '&7AP palier 3'
   - '&7''Votre bunker ne sera vraiment pas sûr longtemps !'''
-  name: '&eMissile sol-sol AP'
+  name: 'Missile sol-sol AP III'
   stats:
   - '&8⇨ &7Pénètre 2 blocs avant d''exploser'
   - '&8⇨ &775% de chance de traverser l''obsidienne'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Missile perforant GtG'
   - '&7AP palier 2'
   - '&7''Votre bunker ne sera pas sûr longtemps !'''
-  name: '&eMissile sol-sol AP'
+  name: 'Missile sol-sol AP II'
   stats:
   - '&8⇨ &7Pénètre 1 bloc avant d''exploser'
   - '&8⇨ &750% de chance de traverser l''obsidienne'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Corps de missile contenant un ordinateur de vol'
-  name: '&eCorps de missile'
+  name: 'Corps de missile'
   type:
   - '&7&oComposant'
 MISSILECLUSTER:
   description:
   - '&7Missile à sous-munitions, déploie de nombreux missiles avant l''impact'
   - '&7''Supprime les villages plus vite que vous ne pouvez crier !'''
-  name: '&cMissile à fragmentation'
+  name: 'Missile à fragmentation'
   stats:
   - '&8⇨ &7Portée : &e1600 blocs'
   - '&8⇨ &7Puissance : &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Possède un grand rayon d''explosion mais peu de dégâts'
   - '&7Utilisé pour miner'
   - '&7''Mieux que 100 Pioches !'''
-  name: '&cMissile d''excavation'
+  name: 'Missile d''excavation'
   stats:
   - '&8⇨ &7Portée : &e100 blocs'
   - '&8⇨ &7Puissance : &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Capable de mieux diriger le missile'
-  name: '&eAilerons de missile'
+  name: 'Ailerons de missile'
   type:
   - '&7&oComposant'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Missile nettoyeur'
   - '&7Libère un gaz toxique en touchant une cible'
   - '&7''Commettez un Timmycide.'''
-  name: '&cMissile à gaz'
+  name: 'Missile à gaz'
   stats:
   - '&8⇨ &7Portée : &e1600 blocs'
   - '&8⇨ &7Puissance : &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Missile GtG'
   - '&7Variante à haut explosif'
   - '&7''Votre pas si gentil missile du quartier'''
-  name: '&eMissile sol-sol HE'
+  name: 'Missile sol-sol HE'
   stats:
   - '&8⇨ &7Portée : &e1000 blocs'
   - '&8⇨ &7Puissance : &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Missiles GtG avancés'
   - '&7Variante à haut explosif'
   - '&7''Très dangereux, ne pas toucher'''
-  name: '&eMissile sol-sol avancé HE'
+  name: 'Missile sol-sol avancé HE'
   stats:
   - '&8⇨ &7Portée : &e2000 blocs'
   - '&8⇨ &7Puissance : &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Missile longue portée'
   - '&7Missile balistique intercontinental'
   - '&7''Nulle part n''est sûr.'''
-  name: '&cMissile ICBM'
+  name: 'Missile ICBM'
   stats:
   - '&8⇨ &7Portée : &e7000 blocs'
   - '&8⇨ &7Puissance : &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Missile GtG'
   - '&7Variante longue portée'
   - '&7''Votre gentil missile de ville'''
-  name: '&eMissile sol-sol LR'
+  name: 'Missile sol-sol LR'
   stats:
   - '&8⇨ &7Portée : &e1500 blocs'
   - '&8⇨ &7Puissance : &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Missiles GtG avancés'
   - '&7Variante longue portée'
   - '&7''Je suis à court d''idées de lore'''
-  name: '&eMissile sol-sol avancé LR'
+  name: 'Missile sol-sol avancé LR'
   stats:
   - '&8⇨ &7Portée : &e2500 blocs'
   - '&8⇨ &7Puissance : &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Missile incendiaire'
   - '&7Missile au napalm, projette du feu partout à l''impact.'
   - '&7''Supprimeur de maternelle ! Éprouvé et approuvé™'''
-  name: '&cMissile au napalm'
+  name: 'Missile au napalm'
   stats:
   - '&8⇨ &7Portée : &e1600 blocs'
   - '&8⇨ &7Puissance : &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Émet un signal de redstone quand un missile est à moins de 700 blocs'
-  name: '&eRadar à missiles'
+  name: 'Radar à missiles'
   type:
   - '&7&oMachine'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Missile piège'
   - '&7Une petite explosion qui libère des toiles d''araignée'
   - '&7''Ne demandez pas de quoi c''est fait.'''
-  name: '&cMissile collant'
+  name: 'Missile collant'
   stats:
   - '&8⇨ &7Portée : &e1600 blocs'
   - '&8⇨ &7Puissance : &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7CES ID SONT GLOBAUX'
   - '&7N''IMPORTE QUI PEUT LES MODIFIER'
   - '&7S''IL POSSÈDE L''ID'
-  name: '&6Liste de joueurs'
+  name: 'Liste de joueurs'
   type:
   - '&7&oDivers'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Utilisé pour repérer les missiles ou les joueurs à frapper'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oComposant'
 ROCKETFUEL:
   description:
   - '&7Brûle avec la puissance de 1000 charbons...'
-  name: '&eCarburant pour fusée'
+  name: 'Carburant pour fusée'
   type:
   - '&7&oRessource'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Un ordinateur simple capable de guider un missile'
-  name: '&eOrdinateur de vol simple'
+  name: 'Ordinateur de vol simple'
   type:
   - '&7&oComposant'
 SMALLBODY:
   description:
   - '&7Utilisé dans la création d''un missile'
   - '&7''Tu as intérêt à ne pas le cabosser'''
-  name: '&ePetit fuselage de missile'
+  name: 'Petit fuselage de missile'
   type:
   - '&7&oComposant'
 SMALLFIN:
   description:
   - '&7Utilisé dans la création d''un missile'
-  name: '&ePetits ailerons de missile'
+  name: 'Petits ailerons de missile'
   type:
   - '&7&oComposant'
 SMALLMISSILE:
   description:
   - '&7Petit missile sol-sol'
   - '&7Variante normale'
-  name: '&ePetit missile sol-sol'
+  name: 'Petit missile sol-sol'
   stats:
   - '&8⇨ &7Portée : &e750 blocs'
   - '&8⇨ &7Puissance : &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Petit missile sol-sol'
   - '&7Variante de précision'
   - '&7''Le petit Timmy n''avait aucune chance'''
-  name: '&ePetit missile sol-sol AC'
+  name: 'Petit missile sol-sol AC'
   stats:
   - '&8⇨ &7Portée : &e700 blocs'
   - '&8⇨ &7Puissance : &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Petit missile sol-sol'
   - '&7Variante à haut explosif'
-  name: '&ePetit missile sol-sol HE'
+  name: 'Petit missile sol-sol HE'
   stats:
   - '&8⇨ &7Portée : &e600 blocs'
   - '&8⇨ &7Puissance : &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Petit missile sol-sol'
   - '&7Variante longue portée'
   - '&7''Timmy, tout là-bas, n''avait aucune chance'''
-  name: '&ePetit missile sol-sol LR'
+  name: 'Petit missile sol-sol LR'
   stats:
   - '&8⇨ &7Portée : &e900 blocs'
   - '&8⇨ &7Puissance : &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Utilisé dans la création d''un missile.'
   - '&7''Ne touchez pas au bout rouge'''
-  name: '&ePetite ogive'
+  name: 'Petite ogive'
   type:
   - '&7&oComposant'
 SUGARFUEL:
   description:
   - '&7Bon marché, très énergétique, parfait pour les petits missiles.'
-  name: '&eCarburant au sucre'
+  name: 'Carburant au sucre'
   type:
   - '&7&oRessource'
 ULTRALITE_INGOT:
   description:
   - '&7Lingot super léger utilisé pour les missiles'
-  name: '&eLingot UltraLite'
+  name: 'Lingot UltraLite'
   type:
   - '&7&oComposant'
 ULTRALITE_PLATE:
   description:
   - '&7Une plaque super légère pour les missiles'
-  name: '&ePlaque UltraLite'
+  name: 'Plaque UltraLite'
   type:
   - '&7&oComposant'
 WARHEAD:
   description:
   - '&7Utilisé dans la création d''un missile.'
   - '&7''Adieu les patates'''
-  name: '&eOgive de missile'
+  name: 'Ogive de missile'
   type:
   - '&7&oComposant'
 WARHEADAP:
   description:
   - '&7Utilisé pour créer des Missiles AP'
   - '&7''Adieu les bunkers'''
-  name: '&eOgive renforcée'
+  name: 'Ogive renforcée'
   type:
   - '&7&oComposant'

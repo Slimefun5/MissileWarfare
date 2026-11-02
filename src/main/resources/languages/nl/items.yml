@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Een verbeterde versie van de raketromp'
-  name: '&eGeavanceerde raketromp'
+  name: 'Geavanceerde raketromp'
   type:
   - '&7&oOnderdeel'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Antiraket / anti-elytra'
   - '&7Antiraketvariant'
   - '&7''Timmy''s vuurwerk is afgelast'''
-  name: '&eAntiraketraket'
+  name: 'Antiraketraket'
   stats:
   - '&8⇨ &7Bereik: &e600 blokken'
   - '&8⇨ &7Kracht: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7die een elytra gebruiken'
   - '&7Behalve degenen met de'
   - '&7ID die hieraan is toegewezen'
-  name: '&6Anti-elytralanceerinrichting'
+  name: 'Anti-elytralanceerinrichting'
   type:
   - '&7&oMachine'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Antiraket / anti-elytra'
   - '&7Antiraketvariant'
   - '&7''Timmy''s vuurwerk is afgelast'''
-  name: '&eAnti-elytraraket'
+  name: 'Anti-elytraraket'
   stats:
   - '&8⇨ &7Bereik: &e700 blokken'
   - '&8⇨ &7Kracht: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Richt op andere raketten in het gebied en schiet ze neer.'
-  name: '&6Antiraketlanceerinrichting'
+  name: 'Antiraketlanceerinrichting'
   type:
   - '&7&oMachine'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Giftig'
   - '&7Veroorzaakt een langzame en pijnlijke dood!'
-  name: '&eChloor'
+  name: 'Chloor'
   type:
   - '&7&oGrondstof'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Een korrel chloor'
-  name: '&eChloortablet'
+  name: 'Chloortablet'
   type:
   - '&7&oGrondstof'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Zo hard samengeperst dat het vast werd'
-  name: '&eSamengeperst explosief poeder'
+  name: 'Samengeperst explosief poeder'
   type:
   - '&7&oGrondstof'
 EXPLOSIVEPOWDER:
   description:
   - '&7Voorzichtig mee omgaan!'
-  name: '&eExplosief poeder'
+  name: 'Explosief poeder'
   type:
   - '&7&oGrondstof'
 GROUNDLAUNCHER:
   description:
   - '&7Beschiet een opgegeven gebied op de grond.'
-  name: '&6Grond-grondraketlanceerinrichting'
+  name: 'Grond-grondraketlanceerinrichting'
   stats:
   - '&8⇨ &7Standaard kruishoogte: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Het zal je leiden?!?'
-  name: '&eHandboek'
+  name: 'Handboek'
   type:
   - '&7&oOverig'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Een kernkop volgepakt met zware explosieven'
-  name: '&eZware kernkop'
+  name: 'Zware kernkop'
   type:
   - '&7&oOnderdeel'
 ICBMMISSILEBODY:
   description:
   - '&7Tot in de perfectie ontworpen. Strak. Dodelijk.'
   - '&7De romp van de ICBM-raket'
-  name: '&eICBM-romp'
+  name: 'ICBM-romp'
   type:
   - '&7&oOnderdeel'
 MANPAD:
   description:
   - '&7Handzaam antiraketapparaat'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oWapen'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Zou het op tanks werken?'
-  name: '&cMijn'
+  name: 'Mijn'
   stats:
   - '&8⇨ &7Explosiekracht: &e8'
   - '&8⇨ &7Willekeurige schade: &eTot 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG-raket'
   - '&7Normale variant'
   - '&7''Je vriendelijke buurtraket'''
-  name: '&eGrond-grondraket'
+  name: 'Grond-grondraket'
   stats:
   - '&8⇨ &7Bereik: &e1000 blokken'
   - '&8⇨ &7Kracht: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG-raket'
   - '&7Nauwkeurige variant'
   - '&7''Je vriendelijke kameropruimende raket'''
-  name: '&eGrond-grondraket AC'
+  name: 'Grond-grondraket AC'
   stats:
   - '&8⇨ &7Bereik: &e1250 blokken'
   - '&8⇨ &7Kracht: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG geavanceerde raketten'
   - '&7Nauwkeurige variant'
   - '&7''Best nauwkeurig denk ik'''
-  name: '&eGeavanceerde grond-grondraket AC'
+  name: 'Geavanceerde grond-grondraket AC'
   stats:
   - '&8⇨ &7Bereik: &e2000 blokken'
   - '&8⇨ &7Kracht: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG geavanceerde raketten'
   - '&7Normale variant'
   - '&7''Aangedreven door AI (technisch gezien)'''
-  name: '&eGeavanceerde grond-grondraket'
+  name: 'Geavanceerde grond-grondraket'
   stats:
   - '&8⇨ &7Bereik: &e2000 blokken'
   - '&8⇨ &7Kracht: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG pantserdoorborende raket'
   - '&7Rang 1 AP'
   - '&7''Je kelder is niet lang meer veilig!'''
-  name: '&eGrond-grondraket AP'
+  name: 'Grond-grondraket AP I'
   stats:
   - '&8⇨ &7Dringt 1 blok binnen voordat hij ontploft'
   - '&8⇨ &7Gaat niet door obsidiaan'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG pantserdoorborende raket'
   - '&7Rang 3 AP'
   - '&7''Je bunker is echt niet lang meer veilig!'''
-  name: '&eGrond-grondraket AP'
+  name: 'Grond-grondraket AP III'
   stats:
   - '&8⇨ &7Dringt 2 blokken binnen voordat hij ontploft'
   - '&8⇨ &775% kans om door obsidiaan te gaan'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG pantserdoorborende raket'
   - '&7Rang 2 AP'
   - '&7''Je bunker is niet lang meer veilig!'''
-  name: '&eGrond-grondraket AP'
+  name: 'Grond-grondraket AP II'
   stats:
   - '&8⇨ &7Dringt 1 blok binnen voordat hij ontploft'
   - '&8⇨ &750% kans om door obsidiaan te gaan'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Raketromp met een vluchtcomputer erin'
-  name: '&eRaketromp'
+  name: 'Raketromp'
   type:
   - '&7&oOnderdeel'
 MISSILECLUSTER:
   description:
   - '&7Clusterraket, laat vlak voor de inslag vele raketten los'
   - '&7''Ruimt dorpen sneller op dan jij kunt schreeuwen!'''
-  name: '&cClusterraket'
+  name: 'Clusterraket'
   stats:
   - '&8⇨ &7Bereik: &e1600 blokken'
   - '&8⇨ &7Kracht: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Heeft een grote explosiestraal maar weinig schade'
   - '&7Gebruikt om te mijnen'
   - '&7''Beter dan 100 houwelen!'''
-  name: '&cGraafraket'
+  name: 'Graafraket'
   stats:
   - '&8⇨ &7Bereik: &e100 blokken'
   - '&8⇨ &7Kracht: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Kan de raket beter sturen'
-  name: '&eRaketvinnen'
+  name: 'Raketvinnen'
   type:
   - '&7&oOnderdeel'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Schoonmaakraket'
   - '&7Laat giftig gas vrij bij het raken van een doel'
   - '&7''Pleeg Timmycide.'''
-  name: '&cGasraket'
+  name: 'Gasraket'
   stats:
   - '&8⇨ &7Bereik: &e1600 blokken'
   - '&8⇨ &7Kracht: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG-raket'
   - '&7Brisante variant'
   - '&7''Je niet zo vriendelijke buurtraket'''
-  name: '&eGrond-grondraket HE'
+  name: 'Grond-grondraket HE'
   stats:
   - '&8⇨ &7Bereik: &e1000 blokken'
   - '&8⇨ &7Kracht: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG geavanceerde raketten'
   - '&7Brisante variant'
   - '&7''Zeer gevaarlijk, niet aanrake'''
-  name: '&eGeavanceerde grond-grondraket HE'
+  name: 'Geavanceerde grond-grondraket HE'
   stats:
   - '&8⇨ &7Bereik: &e2000 blokken'
   - '&8⇨ &7Kracht: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Langeafstandsraket'
   - '&7Intercontinentale ballistische raket'
   - '&7''Nergens is veilig.'''
-  name: '&cICBM-raket'
+  name: 'ICBM-raket'
   stats:
   - '&8⇨ &7Bereik: &e7000 blokken'
   - '&8⇨ &7Kracht: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG-raket'
   - '&7Langeafstandsvariant'
   - '&7''Je vriendelijke stadsraket'''
-  name: '&eGrond-grondraket LR'
+  name: 'Grond-grondraket LR'
   stats:
   - '&8⇨ &7Bereik: &e1500 blokken'
   - '&8⇨ &7Kracht: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG geavanceerde raketten'
   - '&7Langeafstandsvariant'
   - '&7''Ik raak door mijn ideeën voor beschrijvingen heen'''
-  name: '&eGeavanceerde grond-grondraket LR'
+  name: 'Geavanceerde grond-grondraket LR'
   stats:
   - '&8⇨ &7Bereik: &e2500 blokken'
   - '&8⇨ &7Kracht: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Vuurraket'
   - '&7Napalmraket, werpt bij inslag overal vuur.'
   - '&7''Kleuterschoolverwijderaar! Beproefd en getest™'''
-  name: '&cNapalmraket'
+  name: 'Napalmraket'
   stats:
   - '&8⇨ &7Bereik: &e1600 blokken'
   - '&8⇨ &7Kracht: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Zendt een redstonesignaal uit als een raket binnen 700 blokken is'
-  name: '&eRaketradar'
+  name: 'Raketradar'
   type:
   - '&7&oMachine'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Valstrikraket'
   - '&7Een kleine explosie die spinnenwebben verspreidt'
   - '&7''Vraag niet waar hij van gemaakt is.'''
-  name: '&cPlakkerige raket'
+  name: 'Plakkerige raket'
   stats:
   - '&8⇨ &7Bereik: &e1600 blokken'
   - '&8⇨ &7Kracht: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7DEZE ID''S ZIJN GLOBAAL'
   - '&7IEDEREEN KAN ZE BEWERKEN ALS'
   - '&7ZE DE ID HEBBEN'
-  name: '&6Spelerslijst'
+  name: 'Spelerslijst'
   type:
   - '&7&oOverig'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Gebruikt om raketten of te raken spelers te volgen'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oOnderdeel'
 ROCKETFUEL:
   description:
   - '&7Brandt met de kracht van 1000 steenkool...'
-  name: '&eRaketbrandstof'
+  name: 'Raketbrandstof'
   type:
   - '&7&oGrondstof'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Een eenvoudige computer die een raket kan sturen'
-  name: '&eEenvoudige vluchtcomputer'
+  name: 'Eenvoudige vluchtcomputer'
   type:
   - '&7&oOnderdeel'
 SMALLBODY:
   description:
   - '&7Gebruikt bij het maken van een raket'
   - '&7''Waag het niet daar een deuk in te maken'''
-  name: '&eKleine raketromp'
+  name: 'Kleine raketromp'
   type:
   - '&7&oOnderdeel'
 SMALLFIN:
   description:
   - '&7Gebruikt bij het maken van een raket'
-  name: '&eKleine raketvinnen'
+  name: 'Kleine raketvinnen'
   type:
   - '&7&oOnderdeel'
 SMALLMISSILE:
   description:
   - '&7Kleine grond-grondraket'
   - '&7Normale variant'
-  name: '&eKleine grond-grondraket'
+  name: 'Kleine grond-grondraket'
   stats:
   - '&8⇨ &7Bereik: &e750 blokken'
   - '&8⇨ &7Kracht: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Kleine grond-grondraket'
   - '&7Nauwkeurige variant'
   - '&7''Kleine Timmy maakte geen schijn van kans'''
-  name: '&eKleine grond-grondraket AC'
+  name: 'Kleine grond-grondraket AC'
   stats:
   - '&8⇨ &7Bereik: &e700 blokken'
   - '&8⇨ &7Kracht: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Kleine grond-grondraket'
   - '&7Brisante variant'
-  name: '&eKleine grond-grondraket HE'
+  name: 'Kleine grond-grondraket HE'
   stats:
   - '&8⇨ &7Bereik: &e600 blokken'
   - '&8⇨ &7Kracht: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Kleine grond-grondraket'
   - '&7Langeafstandsvariant'
   - '&7''Timmy daar in de verte maakte geen schijn van kans'''
-  name: '&eKleine grond-grondraket LR'
+  name: 'Kleine grond-grondraket LR'
   stats:
   - '&8⇨ &7Bereik: &e900 blokken'
   - '&8⇨ &7Kracht: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Gebruikt bij het maken van een raket.'
   - '&7''Niet aan het rode stukje komen'''
-  name: '&eKleine kernkop'
+  name: 'Kleine kernkop'
   type:
   - '&7&oOnderdeel'
 SUGARFUEL:
   description:
   - '&7Goedkoop, veel energie, perfect voor kleine raketten.'
-  name: '&eSuikerbrandstof'
+  name: 'Suikerbrandstof'
   type:
   - '&7&oGrondstof'
 ULTRALITE_INGOT:
   description:
   - '&7Superlichte staaf voor raketten'
-  name: '&eUltraLite-staaf'
+  name: 'UltraLite-staaf'
   type:
   - '&7&oOnderdeel'
 ULTRALITE_PLATE:
   description:
   - '&7Een superlichte plaat voor raketten'
-  name: '&eUltraLite-plaat'
+  name: 'UltraLite-plaat'
   type:
   - '&7&oOnderdeel'
 WARHEAD:
   description:
   - '&7Gebruikt bij het maken van een raket.'
   - '&7''Aardappel-weg-ermee'''
-  name: '&eRaketkernkop'
+  name: 'Raketkernkop'
   type:
   - '&7&oOnderdeel'
 WARHEADAP:
   description:
   - '&7Gebruikt om AP-raketten te maken'
   - '&7''Bunker-weg-ermee'''
-  name: '&eVersterkte kernkop'
+  name: 'Versterkte kernkop'
   type:
   - '&7&oOnderdeel'

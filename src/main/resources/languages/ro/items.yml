@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7O versiune îmbunătățită a corpului de rachetă'
-  name: '&eCorp de Rachetă Avansat'
+  name: 'Corp de Rachetă Avansat'
   type:
   - '&7&oComponentă'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Anti-Rachetă / Anti-Elytra'
   - '&7Variantă Anti-Rachetă'
   - '&7''Artificiile lui Timmy au fost anulate'''
-  name: '&eRachetă Anti-Rachetă'
+  name: 'Rachetă Anti-Rachetă'
   stats:
   - '&8⇨ &7Rază: &e600 Blocuri'
   - '&8⇨ &7Putere: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7care folosesc o elytra'
   - '&7Exceptându-i pe cei cu'
   - '&7ID-ul atribuit acestuia'
-  name: '&6Lansator Anti-Elytra'
+  name: 'Lansator Anti-Elytra'
   type:
   - '&7&oMașină'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Anti-Rachetă / Anti-Elytra'
   - '&7Variantă Anti-Rachetă'
   - '&7''Artificiile lui Timmy au fost anulate'''
-  name: '&eRachetă Anti-Elytra'
+  name: 'Rachetă Anti-Elytra'
   stats:
   - '&8⇨ &7Rază: &e700 Blocuri'
   - '&8⇨ &7Putere: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Țintește și doboară alte rachete din zonă.'
-  name: '&6Lansator Anti-Rachetă'
+  name: 'Lansator Anti-Rachetă'
   type:
   - '&7&oMașină'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Otrăvitor'
   - '&7Provoacă o moarte lentă și dureroasă!'
-  name: '&eClor'
+  name: 'Clor'
   type:
   - '&7&oResursă'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7O granulă de Clor'
-  name: '&eGranulă de Clor'
+  name: 'Granulă de Clor'
   type:
   - '&7&oResursă'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Comprimată atât de tare că a devenit solidă'
-  name: '&ePulbere Explozivă Comprimată'
+  name: 'Pulbere Explozivă Comprimată'
   type:
   - '&7&oResursă'
 EXPLOSIVEPOWDER:
   description:
   - '&7Manipulează cu grijă!'
-  name: '&ePulbere Explozivă'
+  name: 'Pulbere Explozivă'
   type:
   - '&7&oResursă'
 GROUNDLAUNCHER:
   description:
   - '&7Trage asupra unei zone specificate de la sol.'
-  name: '&6Lansator de Rachete GtG'
+  name: 'Lansator de Rachete GtG'
   stats:
   - '&8⇨ &7Altitudine de Croazieră Implicită: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Te Va Ghida?!?'
-  name: '&eCarte Ghid'
+  name: 'Carte Ghid'
   type:
   - '&7&oDiverse'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7O ogivă încărcată cu explozivi grei'
-  name: '&eOgivă Grea'
+  name: 'Ogivă Grea'
   type:
   - '&7&oComponentă'
 ICBMMISSILEBODY:
   description:
   - '&7Proiectat la perfecțiune, elegant, mortal.'
   - '&7Corpul rachetei ICBM'
-  name: '&eCorp ICBM'
+  name: 'Corp ICBM'
   type:
   - '&7&oComponentă'
 MANPAD:
   description:
   - '&7Dispozitiv anti-rachetă de mână'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oArmă'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Oare va funcționa pe tancuri?'
-  name: '&cMină'
+  name: 'Mină'
   stats:
   - '&8⇨ &7Putere de Explozie: &e8'
   - '&8⇨ &7Daune Aleatorii: &ePână la 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Rachetă GtG'
   - '&7Variantă Normală'
   - '&7''Racheta ta prietenoasă din cartier'''
-  name: '&eRachetă GtG'
+  name: 'Rachetă GtG'
   stats:
   - '&8⇨ &7Rază: &e1000 Blocuri'
   - '&8⇨ &7Putere: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Rachetă GtG'
   - '&7Variantă Precisă'
   - '&7''Racheta ta prietenoasă care golește camere'''
-  name: '&eRachetă GtG AC'
+  name: 'Rachetă GtG AC'
   stats:
   - '&8⇨ &7Rază: &e1250 Blocuri'
   - '&8⇨ &7Putere: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Rachete GtG Avansate'
   - '&7Variantă Precisă'
   - '&7''Destul de precisă, cred'''
-  name: '&eRachetă GtG Avansată AC'
+  name: 'Rachetă GtG Avansată AC'
   stats:
   - '&8⇨ &7Rază: &e2000 Blocuri'
   - '&8⇨ &7Putere: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Rachete GtG Avansate'
   - '&7Variantă Normală'
   - '&7''Alimentată de AI (tehnic vorbind)'''
-  name: '&eRachetă GtG Avansată'
+  name: 'Rachetă GtG Avansată'
   stats:
   - '&8⇨ &7Rază: &e2000 Blocuri'
   - '&8⇨ &7Putere: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Rachetă GtG Perforantă'
   - '&7AP Nivel 1'
   - '&7''Pivnița ta nu mai e sigură pentru mult timp!'''
-  name: '&eRachetă GtG AP'
+  name: 'Rachetă GtG AP I'
   stats:
   - '&8⇨ &7Penetrează 1 bloc înainte de a exploda'
   - '&8⇨ &7Nu trece prin obsidian'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Rachetă GtG Perforantă'
   - '&7AP Nivel 3'
   - '&7''Buncărul tău chiar nu mai e sigur pentru mult timp!'''
-  name: '&eRachetă GtG AP'
+  name: 'Rachetă GtG AP III'
   stats:
   - '&8⇨ &7Penetrează 2 blocuri înainte de a exploda'
   - '&8⇨ &775% Șansă să treacă prin obsidian'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Rachetă GtG Perforantă'
   - '&7AP Nivel 2'
   - '&7''Buncărul tău nu mai e sigur pentru mult timp!'''
-  name: '&eRachetă GtG AP'
+  name: 'Rachetă GtG AP II'
   stats:
   - '&8⇨ &7Penetrează 1 bloc înainte de a exploda'
   - '&8⇨ &750% Șansă să treacă prin obsidian'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Corp de rachetă care conține un computer de zbor'
-  name: '&eCorp de Rachetă'
+  name: 'Corp de Rachetă'
   type:
   - '&7&oComponentă'
 MISSILECLUSTER:
   description:
   - '&7Rachetă cu dispersie, eliberează multe rachete înainte de impact'
   - '&7''Șterge sate mai repede decât poți țipa!'''
-  name: '&cRachetă cu Dispersie'
+  name: 'Rachetă cu Dispersie'
   stats:
   - '&8⇨ &7Rază: &e1600 Blocuri'
   - '&8⇨ &7Putere: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Are o rază mare de explozie, dar daune mici'
   - '&7Folosită pentru minerit'
   - '&7''Mai bună decât 100 de Târnăcoape!'''
-  name: '&cRachetă de Excavare'
+  name: 'Rachetă de Excavare'
   stats:
   - '&8⇨ &7Rază: &e100 Blocuri'
   - '&8⇨ &7Putere: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Capabile să direcționeze racheta mai bine'
-  name: '&eAripioare de Rachetă'
+  name: 'Aripioare de Rachetă'
   type:
   - '&7&oComponentă'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Rachetă de Curățare'
   - '&7Eliberează gaz otrăvitor la lovirea unei ținte'
   - '&7''Comite timmycid.'''
-  name: '&cRachetă cu Gaz'
+  name: 'Rachetă cu Gaz'
   stats:
   - '&8⇨ &7Rază: &e1600 Blocuri'
   - '&8⇨ &7Putere: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Rachetă GtG'
   - '&7Variantă cu Exploziv Puternic'
   - '&7''Racheta ta nu-chiar-prietenoasă din cartier'''
-  name: '&eRachetă GtG HE'
+  name: 'Rachetă GtG HE'
   stats:
   - '&8⇨ &7Rază: &e1000 Blocuri'
   - '&8⇨ &7Putere: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Rachete GtG Avansate'
   - '&7Variantă cu Exploziv Puternic'
   - '&7''Foarte periculoasă, a nu se atinge'''
-  name: '&eRachetă GtG Avansată HE'
+  name: 'Rachetă GtG Avansată HE'
   stats:
   - '&8⇨ &7Rază: &e2000 Blocuri'
   - '&8⇨ &7Putere: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Rachetă cu Rază Lungă'
   - '&7Rachetă Balistică Intercontinentală'
   - '&7''Niciun loc nu e sigur.'''
-  name: '&cRachetă ICBM'
+  name: 'Rachetă ICBM'
   stats:
   - '&8⇨ &7Rază: &e7000 Blocuri'
   - '&8⇨ &7Putere: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Rachetă GtG'
   - '&7Variantă cu Rază Lungă'
   - '&7''Racheta ta prietenoasă de oraș'''
-  name: '&eRachetă GtG LR'
+  name: 'Rachetă GtG LR'
   stats:
   - '&8⇨ &7Rază: &e1500 Blocuri'
   - '&8⇨ &7Putere: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Rachete GtG Avansate'
   - '&7Variantă cu Rază Lungă'
   - '&7''Mi se termină ideile de descrieri'''
-  name: '&eRachetă GtG Avansată LR'
+  name: 'Rachetă GtG Avansată LR'
   stats:
   - '&8⇨ &7Rază: &e2500 Blocuri'
   - '&8⇨ &7Putere: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Rachetă Incendiară'
   - '&7Rachetă cu napalm, împrăștie foc peste tot la impact.'
   - '&7''Eliminator de grădinițe! Testat și verificat™'''
-  name: '&cRachetă cu Napalm'
+  name: 'Rachetă cu Napalm'
   stats:
   - '&8⇨ &7Rază: &e1600 Blocuri'
   - '&8⇨ &7Putere: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Emite un semnal redstone când o rachetă e în 700 blocuri'
-  name: '&eRadar de Rachete'
+  name: 'Radar de Rachete'
   type:
   - '&7&oMașină'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Rachetă-Capcană'
   - '&7O explozie mică ce eliberează pânze de păianjen'
   - '&7''Nu întreba din ce e făcută.'''
-  name: '&cRachetă Lipicioasă'
+  name: 'Rachetă Lipicioasă'
   stats:
   - '&8⇨ &7Rază: &e1600 Blocuri'
   - '&8⇨ &7Putere: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ACESTE ID-URI SUNT GLOBALE'
   - '&7ORICINE LE POATE EDITA DACĂ'
   - '&7ARE ID-UL'
-  name: '&6Listă de Jucători'
+  name: 'Listă de Jucători'
   type:
   - '&7&oDiverse'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Folosit pentru a urmări rachete sau jucători de lovit'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oComponentă'
 ROCKETFUEL:
   description:
   - '&7Arde cu puterea a 1000 de cărbuni...'
-  name: '&eCombustibil de Rachetă'
+  name: 'Combustibil de Rachetă'
   type:
   - '&7&oResursă'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Un computer simplu capabil să ghideze o rachetă'
-  name: '&eComputer de Zbor Simplu'
+  name: 'Computer de Zbor Simplu'
   type:
   - '&7&oComponentă'
 SMALLBODY:
   description:
   - '&7Folosit la crearea unei rachete'
   - '&7''Să nu îl îndoi'''
-  name: '&eFuzelaj de Rachetă Mică'
+  name: 'Fuzelaj de Rachetă Mică'
   type:
   - '&7&oComponentă'
 SMALLFIN:
   description:
   - '&7Folosit la crearea unei rachete'
-  name: '&eAripioare de Rachetă Mică'
+  name: 'Aripioare de Rachetă Mică'
   type:
   - '&7&oComponentă'
 SMALLMISSILE:
   description:
   - '&7Rachetă Mică Sol-Sol'
   - '&7Variantă Normală'
-  name: '&eRachetă GtG Mică'
+  name: 'Rachetă GtG Mică'
   stats:
   - '&8⇨ &7Rază: &e750 Blocuri'
   - '&8⇨ &7Putere: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Rachetă Mică Sol-Sol'
   - '&7Variantă Precisă'
   - '&7''Micul Timmy n-a avut nicio șansă'''
-  name: '&eRachetă GtG Mică AC'
+  name: 'Rachetă GtG Mică AC'
   stats:
   - '&8⇨ &7Rază: &e700 Blocuri'
   - '&8⇨ &7Putere: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Rachetă Mică Sol-Sol'
   - '&7Variantă cu Exploziv Puternic'
-  name: '&eRachetă GtG Mică HE'
+  name: 'Rachetă GtG Mică HE'
   stats:
   - '&8⇨ &7Rază: &e600 Blocuri'
   - '&8⇨ &7Putere: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Rachetă Mică Sol-Sol'
   - '&7Variantă cu Rază Lungă'
   - '&7''Timmy de foarte departe n-a avut nicio șansă'''
-  name: '&eRachetă GtG Mică LR'
+  name: 'Rachetă GtG Mică LR'
   stats:
   - '&8⇨ &7Rază: &e900 Blocuri'
   - '&8⇨ &7Putere: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Folosită la crearea unei rachete.'
   - '&7''Nu atinge partea roșie'''
-  name: '&eOgivă Mică'
+  name: 'Ogivă Mică'
   type:
   - '&7&oComponentă'
 SUGARFUEL:
   description:
   - '&7Ieftin, energie mare, perfect pentru rachete mici.'
-  name: '&eCombustibil din Zahăr'
+  name: 'Combustibil din Zahăr'
   type:
   - '&7&oResursă'
 ULTRALITE_INGOT:
   description:
   - '&7Lingou super ușor folosit pentru rachete'
-  name: '&eLingou UltraLite'
+  name: 'Lingou UltraLite'
   type:
   - '&7&oComponentă'
 ULTRALITE_PLATE:
   description:
   - '&7O placă super ușoară pentru rachete'
-  name: '&ePlacă UltraLite'
+  name: 'Placă UltraLite'
   type:
   - '&7&oComponentă'
 WARHEAD:
   description:
   - '&7Folosită la crearea unei rachete.'
   - '&7''Adio-cartofi'''
-  name: '&eOgivă de Rachetă'
+  name: 'Ogivă de Rachetă'
   type:
   - '&7&oComponentă'
 WARHEADAP:
   description:
   - '&7Folosită pentru a crea Rachete AP'
   - '&7''Adio-buncăr'''
-  name: '&eOgivă Întărită'
+  name: 'Ogivă Întărită'
   type:
   - '&7&oComponentă'

@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Päivitetty versio ohjuksen rungosta'
-  name: '&eKehittynyt ohjuksen runko'
+  name: 'Kehittynyt ohjuksen runko'
   type:
   - '&7&oKomponentti'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Ohjuksentorjunta / Elytrantorjunta'
   - '&7Ohjuksentorjuntavariantti'
   - '&7''Timmyn ilotulitteet on peruttu'''
-  name: '&eOhjuksentorjuntaohjus'
+  name: 'Ohjuksentorjuntaohjus'
   stats:
   - '&8⇨ &7Kantama: &e600 palikkaa'
   - '&8⇨ &7Voima: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7jotka käyttävät elytraa'
   - '&7Lukuun ottamatta niitä, joilla on'
   - '&7tälle määritetty tunnus'
-  name: '&6Elytrantorjuntalaukaisin'
+  name: 'Elytrantorjuntalaukaisin'
   type:
   - '&7&oKone'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Ohjuksentorjunta / Elytrantorjunta'
   - '&7Ohjuksentorjuntavariantti'
   - '&7''Timmyn ilotulitteet on peruttu'''
-  name: '&eElytrantorjuntaohjus'
+  name: 'Elytrantorjuntaohjus'
   stats:
   - '&8⇨ &7Kantama: &e700 palikkaa'
   - '&8⇨ &7Voima: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Kohdistaa ja ampuu alas muita ohjuksia alueella.'
-  name: '&6Ohjuksentorjuntalaukaisin'
+  name: 'Ohjuksentorjuntalaukaisin'
   type:
   - '&7&oKone'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Myrkyllistä'
   - '&7Aiheuttaa hitaan ja tuskallisen kuoleman!'
-  name: '&eKloori'
+  name: 'Kloori'
   type:
   - '&7&oResurssi'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Kloorista tehty pelletti'
-  name: '&eKlooripelletti'
+  name: 'Klooripelletti'
   type:
   - '&7&oResurssi'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Puristettu niin lujaa, että siitä tuli kiinteää'
-  name: '&ePuristettu räjähtävä jauhe'
+  name: 'Puristettu räjähtävä jauhe'
   type:
   - '&7&oResurssi'
 EXPLOSIVEPOWDER:
   description:
   - '&7Käsittele varoen!'
-  name: '&eRäjähtävä jauhe'
+  name: 'Räjähtävä jauhe'
   type:
   - '&7&oResurssi'
 GROUNDLAUNCHER:
   description:
   - '&7Ampuu määritettyyn kohtaan maassa.'
-  name: '&6GtG-ohjuksen laukaisin'
+  name: 'GtG-ohjuksen laukaisin'
   stats:
   - '&8⇨ &7Oletuslentokorkeus: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Se opastaa sinua?!?'
-  name: '&eOpaskirja'
+  name: 'Opaskirja'
   type:
   - '&7&oSekalainen'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Taistelukärki täynnä raskaita räjähteitä'
-  name: '&eRaskas taistelukärki'
+  name: 'Raskas taistelukärki'
   type:
   - '&7&oKomponentti'
 ICBMMISSILEBODY:
   description:
   - '&7Suunniteltu täydelliseksi, virtaviivainen, tappava.'
   - '&7ICBM-ohjuksen runko'
-  name: '&eICBM-runko'
+  name: 'ICBM-runko'
   type:
   - '&7&oKomponentti'
 MANPAD:
   description:
   - '&7Kädessä pidettävä ohjuksentorjuntalaite'
-  name: '&6Olkalaukaisin'
+  name: 'Olkalaukaisin'
   type:
   - '&7&oAse'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Toimiiko se panssarivaunuihin?'
-  name: '&cMiina'
+  name: 'Miina'
   stats:
   - '&8⇨ &7Räjähdysvoima: &e8'
   - '&8⇨ &7Satunnainen vahinko: &eEnintään 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG-ohjus'
   - '&7Normaali variantti'
   - '&7''Ystävällinen naapuruston ohjuksesi'''
-  name: '&eGtG-ohjus'
+  name: 'GtG-ohjus'
   stats:
   - '&8⇨ &7Kantama: &e1000 palikkaa'
   - '&8⇨ &7Voima: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG-ohjus'
   - '&7Tarkka variantti'
   - '&7''Ystävällinen huoneentyhjentäjäohjuksesi'''
-  name: '&eGtG-ohjus AC'
+  name: 'GtG-ohjus AC'
   stats:
   - '&8⇨ &7Kantama: &e1250 palikkaa'
   - '&8⇨ &7Voima: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG kehittyneet ohjukset'
   - '&7Tarkka variantti'
   - '&7''Kohtalaisen tarkka kaiketi'''
-  name: '&eGtG kehittynyt ohjus AC'
+  name: 'GtG kehittynyt ohjus AC'
   stats:
   - '&8⇨ &7Kantama: &e2000 palikkaa'
   - '&8⇨ &7Voima: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG kehittyneet ohjukset'
   - '&7Normaali variantti'
   - '&7''Tekoälyn voimalla (teknisesti)'''
-  name: '&eGtG kehittynyt ohjus'
+  name: 'GtG kehittynyt ohjus'
   stats:
   - '&8⇨ &7Kantama: &e2000 palikkaa'
   - '&8⇨ &7Voima: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG-panssarinläpäisyohjus'
   - '&7Taso 1 AP'
   - '&7''Kellarisi ei ole kauan turvassa!'''
-  name: '&eGtG-ohjus AP'
+  name: 'GtG-ohjus AP I'
   stats:
   - '&8⇨ &7Läpäisee 1 palikan ennen räjähtämistä'
   - '&8⇨ &7Ei läpäise obsidiaania'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG-panssarinläpäisyohjus'
   - '&7Taso 3 AP'
   - '&7''Bunkkerisi ei todellakaan ole kauan turvassa!'''
-  name: '&eGtG-ohjus AP'
+  name: 'GtG-ohjus AP III'
   stats:
   - '&8⇨ &7Läpäisee 2 palikkaa ennen räjähtämistä'
   - '&8⇨ &775% mahdollisuus läpäistä obsidiaani'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG-panssarinläpäisyohjus'
   - '&7Taso 2 AP'
   - '&7''Bunkkerisi ei ole kauan turvassa!'''
-  name: '&eGtG-ohjus AP'
+  name: 'GtG-ohjus AP II'
   stats:
   - '&8⇨ &7Läpäisee 1 palikan ennen räjähtämistä'
   - '&8⇨ &750% mahdollisuus läpäistä obsidiaani'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Ohjuksen runko, jossa on lentotietokone'
-  name: '&eOhjuksen runko'
+  name: 'Ohjuksen runko'
   type:
   - '&7&oKomponentti'
 MISSILECLUSTER:
   description:
   - '&7Rypäleohjus, vapauttaa monta ohjusta ennen osumaa'
   - '&7''Poistaa kyliä nopeammin kuin ehdit huutaa!'''
-  name: '&cRypäleohjus'
+  name: 'Rypäleohjus'
   stats:
   - '&8⇨ &7Kantama: &e1600 palikkaa'
   - '&8⇨ &7Voima: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Suuri räjähdyssäde mutta vähän vahinkoa'
   - '&7Käytetään louhintaan'
   - '&7''Parempi kuin 100 hakkua!'''
-  name: '&cKaivuuohjus'
+  name: 'Kaivuuohjus'
   stats:
   - '&8⇨ &7Kantama: &e100 palikkaa'
   - '&8⇨ &7Voima: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Ohjaa ohjusta paremmin'
-  name: '&eOhjuksen siivekkeet'
+  name: 'Ohjuksen siivekkeet'
   type:
   - '&7&oKomponentti'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Siivousohjus'
   - '&7Levittää myrkyllistä kaasua osuessaan kohteeseen'
   - '&7''Tee timmymurha.'''
-  name: '&cKaasuohjus'
+  name: 'Kaasuohjus'
   stats:
   - '&8⇨ &7Kantama: &e1600 palikkaa'
   - '&8⇨ &7Voima: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG-ohjus'
   - '&7Voimakkaasti räjähtävä variantti'
   - '&7''Ei niin ystävällinen naapuruston ohjuksesi'''
-  name: '&eGtG-ohjus HE'
+  name: 'GtG-ohjus HE'
   stats:
   - '&8⇨ &7Kantama: &e1000 palikkaa'
   - '&8⇨ &7Voima: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG kehittyneet ohjukset'
   - '&7Voimakkaasti räjähtävä variantti'
   - '&7''Erittäin vaarallinen, älä koske'''
-  name: '&eGtG kehittynyt ohjus HE'
+  name: 'GtG kehittynyt ohjus HE'
   stats:
   - '&8⇨ &7Kantama: &e2000 palikkaa'
   - '&8⇨ &7Voima: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Pitkän kantaman ohjus'
   - '&7Mannertenvälinen ballistinen ohjus'
   - '&7''Missään ei ole turvallista.'''
-  name: '&cICBM-ohjus'
+  name: 'ICBM-ohjus'
   stats:
   - '&8⇨ &7Kantama: &e7000 palikkaa'
   - '&8⇨ &7Voima: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG-ohjus'
   - '&7Pitkän kantaman variantti'
   - '&7''Ystävällinen kaupunkiohjuksesi'''
-  name: '&eGtG-ohjus LR'
+  name: 'GtG-ohjus LR'
   stats:
   - '&8⇨ &7Kantama: &e1500 palikkaa'
   - '&8⇨ &7Voima: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG kehittyneet ohjukset'
   - '&7Pitkän kantaman variantti'
   - '&7''Tarinaideat alkavat loppua'''
-  name: '&eGtG kehittynyt ohjus LR'
+  name: 'GtG kehittynyt ohjus LR'
   stats:
   - '&8⇨ &7Kantama: &e2500 palikkaa'
   - '&8⇨ &7Voima: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Tuliohjus'
   - '&7Napalmiohjus, heittää tulta kaikkialle osuessaan.'
   - '&7''Päiväkotien poistaja! Testattu ja todettu™'''
-  name: '&cNapalmiohjus'
+  name: 'Napalmiohjus'
   stats:
   - '&8⇨ &7Kantama: &e1600 palikkaa'
   - '&8⇨ &7Voima: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Lähettää punakivisignaalin, kun ohjus on 700 palikan sisällä'
-  name: '&eOhjustutka'
+  name: 'Ohjustutka'
   type:
   - '&7&oKone'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Ansaohjus'
   - '&7Pieni räjähdys, joka vapauttaa hämähäkinseittejä'
   - '&7''Älä kysy, mistä se on tehty.'''
-  name: '&cTarttuva ohjus'
+  name: 'Tarttuva ohjus'
   stats:
   - '&8⇨ &7Kantama: &e1600 palikkaa'
   - '&8⇨ &7Voima: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7NÄMÄ TUNNUKSET OVAT GLOBAALEJA'
   - '&7KUKA TAHANSA VOI MUOKATA NIITÄ,'
   - '&7JOS HÄNELLÄ ON TUNNUS'
-  name: '&6Pelaajalista'
+  name: 'Pelaajalista'
   type:
   - '&7&oSekalainen'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Käytetään ohjusten tai kohdepelaajien jäljittämiseen'
-  name: '&eTutka'
+  name: 'Tutka'
   type:
   - '&7&oKomponentti'
 ROCKETFUEL:
   description:
   - '&7Palaa 1000 kivihiilen voimalla...'
-  name: '&eRakettipolttoaine'
+  name: 'Rakettipolttoaine'
   type:
   - '&7&oResurssi'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Yksinkertainen tietokone, joka osaa ohjata ohjusta'
-  name: '&eYksinkertainen lentotietokone'
+  name: 'Yksinkertainen lentotietokone'
   type:
   - '&7&oKomponentti'
 SMALLBODY:
   description:
   - '&7Käytetään ohjuksen rakentamisessa'
   - '&7''Parasta olla kolhimatta sitä'''
-  name: '&ePienen ohjuksen runko'
+  name: 'Pienen ohjuksen runko'
   type:
   - '&7&oKomponentti'
 SMALLFIN:
   description:
   - '&7Käytetään ohjuksen rakentamisessa'
-  name: '&ePienen ohjuksen siivekkeet'
+  name: 'Pienen ohjuksen siivekkeet'
   type:
   - '&7&oKomponentti'
 SMALLMISSILE:
   description:
   - '&7Pieni maasta maahan -ohjus'
   - '&7Normaali variantti'
-  name: '&ePieni GtG-ohjus'
+  name: 'Pieni GtG-ohjus'
   stats:
   - '&8⇨ &7Kantama: &e750 palikkaa'
   - '&8⇨ &7Voima: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Pieni maasta maahan -ohjus'
   - '&7Tarkka variantti'
   - '&7''Pikku Timmyllä ei ollut mahdollisuuksia'''
-  name: '&ePieni GtG-ohjus AC'
+  name: 'Pieni GtG-ohjus AC'
   stats:
   - '&8⇨ &7Kantama: &e700 palikkaa'
   - '&8⇨ &7Voima: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Pieni maasta maahan -ohjus'
   - '&7Voimakkaasti räjähtävä variantti'
-  name: '&ePieni GtG-ohjus HE'
+  name: 'Pieni GtG-ohjus HE'
   stats:
   - '&8⇨ &7Kantama: &e600 palikkaa'
   - '&8⇨ &7Voima: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Pieni maasta maahan -ohjus'
   - '&7Pitkän kantaman variantti'
   - '&7''Kaukana asuvalla timmyllä ei ollut mahdollisuuksia'''
-  name: '&ePieni GtG-ohjus LR'
+  name: 'Pieni GtG-ohjus LR'
   stats:
   - '&8⇨ &7Kantama: &e900 palikkaa'
   - '&8⇨ &7Voima: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Käytetään ohjuksen valmistuksessa.'
   - '&7''Älä koske punaiseen osaan'''
-  name: '&ePieni taistelukärki'
+  name: 'Pieni taistelukärki'
   type:
   - '&7&oKomponentti'
 SUGARFUEL:
   description:
   - '&7Halpaa, korkeaenergistä, täydellistä pienille ohjuksille.'
-  name: '&eSokeripolttoaine'
+  name: 'Sokeripolttoaine'
   type:
   - '&7&oResurssi'
 ULTRALITE_INGOT:
   description:
   - '&7Superkevyt harkko ohjuksiin'
-  name: '&eUltraLite-harkko'
+  name: 'UltraLite-harkko'
   type:
   - '&7&oKomponentti'
 ULTRALITE_PLATE:
   description:
   - '&7Superkevyt levy ohjuksiin'
-  name: '&eUltraLite-levy'
+  name: 'UltraLite-levy'
   type:
   - '&7&oKomponentti'
 WARHEAD:
   description:
   - '&7Käytetään ohjuksen valmistuksessa.'
   - '&7''Perunat pois'''
-  name: '&eOhjuksen taistelukärki'
+  name: 'Ohjuksen taistelukärki'
   type:
   - '&7&oKomponentti'
 WARHEADAP:
   description:
   - '&7Käytetään AP-ohjusten valmistukseen'
   - '&7''Bunkkerit pois'''
-  name: '&eVahvistettu taistelukärki'
+  name: 'Vahvistettu taistelukärki'
   type:
   - '&7&oKomponentti'

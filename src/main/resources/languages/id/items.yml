@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Versi tingkatan dari badan rudal'
-  name: '&eBadan Rudal Canggih'
+  name: 'Badan Rudal Canggih'
   type:
   - '&7&oKomponen'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Anti-Rudal / Anti-Elytra'
   - '&7Varian Anti-Rudal'
   - '&7''Kembang api Timmy telah dibatalkan'''
-  name: '&eRudal Anti-Rudal'
+  name: 'Rudal Anti-Rudal'
   stats:
   - '&8⇨ &7Jangkauan: &e600 Blok'
   - '&8⇨ &7Daya: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7yang sedang memakai elytra'
   - '&7Kecuali mereka yang memiliki'
   - '&7ID yang ditetapkan pada ini'
-  name: '&6Peluncur Anti Elytra'
+  name: 'Peluncur Anti Elytra'
   type:
   - '&7&oMesin'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Anti-Rudal / Anti-Elytra'
   - '&7Varian Anti-Rudal'
   - '&7''Kembang api Timmy telah dibatalkan'''
-  name: '&eRudal Anti-Elytra'
+  name: 'Rudal Anti-Elytra'
   stats:
   - '&8⇨ &7Jangkauan: &e700 Blok'
   - '&8⇨ &7Daya: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Membidik dan menjatuhkan rudal lain di area tersebut.'
-  name: '&6Peluncur Anti Rudal'
+  name: 'Peluncur Anti Rudal'
   type:
   - '&7&oMesin'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Beracun'
   - '&7Menyebabkan kematian yang lambat dan menyakitkan!'
-  name: '&eKlorin'
+  name: 'Klorin'
   type:
   - '&7&oSumber Daya'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Sebutir pelet Klorin'
-  name: '&ePelet Klorin'
+  name: 'Pelet Klorin'
   type:
   - '&7&oSumber Daya'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Dikompresi begitu keras hingga menjadi padat'
-  name: '&eSerbuk Peledak Terkompresi'
+  name: 'Serbuk Peledak Terkompresi'
   type:
   - '&7&oSumber Daya'
 EXPLOSIVEPOWDER:
   description:
   - '&7Tangani dengan hati-hati!'
-  name: '&eSerbuk Peledak'
+  name: 'Serbuk Peledak'
   type:
   - '&7&oSumber Daya'
 GROUNDLAUNCHER:
   description:
   - '&7Menembak area tertentu di permukaan tanah.'
-  name: '&6Peluncur Rudal GtG'
+  name: 'Peluncur Rudal GtG'
   stats:
   - '&8⇨ &7Ketinggian Jelajah Bawaan: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Ia Akan Memandu Anda?!?'
-  name: '&eBuku Panduan'
+  name: 'Buku Panduan'
   type:
   - '&7&oLainnya'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Hulu ledak yang dijejali peledak berat'
-  name: '&eHulu Ledak Berat'
+  name: 'Hulu Ledak Berat'
   type:
   - '&7&oKomponen'
 ICBMMISSILEBODY:
   description:
   - '&7Dirancang sempurna, Ramping, Mematikan.'
   - '&7Badan dari rudal ICBM'
-  name: '&eBadan ICBM'
+  name: 'Badan ICBM'
   type:
   - '&7&oKomponen'
 MANPAD:
   description:
   - '&7Perangkat anti-rudal genggam'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oSenjata'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Apakah akan mempan pada tank?'
-  name: '&cRanjau'
+  name: 'Ranjau'
   stats:
   - '&8⇨ &7Daya Ledak: &e8'
   - '&8⇨ &7Kerusakan Acak: &eHingga 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Rudal GtG'
   - '&7Varian Normal'
   - '&7''Rudal tetangga ramah Anda'''
-  name: '&eRudal GtG'
+  name: 'Rudal GtG'
   stats:
   - '&8⇨ &7Jangkauan: &e1000 Blok'
   - '&8⇨ &7Daya: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Rudal GtG'
   - '&7Varian Akurat'
   - '&7''Rudal ramah pembersih ruangan Anda'''
-  name: '&eRudal GtG AC'
+  name: 'Rudal GtG AC'
   stats:
   - '&8⇨ &7Jangkauan: &e1250 Blok'
   - '&8⇨ &7Daya: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Rudal GtG Canggih'
   - '&7Varian Akurat'
   - '&7''Cukup akurat kurasa'''
-  name: '&eRudal GtG Canggih AC'
+  name: 'Rudal GtG Canggih AC'
   stats:
   - '&8⇨ &7Jangkauan: &e2000 Blok'
   - '&8⇨ &7Daya: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Rudal GtG Canggih'
   - '&7Varian Normal'
   - '&7''Ditenagai AI (secara teknis)'''
-  name: '&eRudal GtG Canggih'
+  name: 'Rudal GtG Canggih'
   stats:
   - '&8⇨ &7Jangkauan: &e2000 Blok'
   - '&8⇨ &7Daya: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Rudal Penembus Zirah GtG'
   - '&7AP Tingkat 1'
   - '&7''Ruang bawah tanahmu tak akan aman lama!'''
-  name: '&eRudal GtG AP'
+  name: 'Rudal GtG AP I'
   stats:
   - '&8⇨ &7Menembus 1 blok sebelum meledak'
   - '&8⇨ &7Tidak menembus obsidian'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Rudal Penembus Zirah GtG'
   - '&7AP Tingkat 3'
   - '&7''Bunkermu pasti tak akan aman lama!'''
-  name: '&eRudal GtG AP'
+  name: 'Rudal GtG AP III'
   stats:
   - '&8⇨ &7Menembus 2 blok sebelum meledak'
   - '&8⇨ &7Peluang 75% menembus obsidian'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Rudal Penembus Zirah GtG'
   - '&7AP Tingkat 2'
   - '&7''Bunkermu tak akan aman lama!'''
-  name: '&eRudal GtG AP'
+  name: 'Rudal GtG AP II'
   stats:
   - '&8⇨ &7Menembus 1 blok sebelum meledak'
   - '&8⇨ &7Peluang 50% menembus obsidian'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Badan rudal yang berisi komputer penerbangan'
-  name: '&eBadan Rudal'
+  name: 'Badan Rudal'
   type:
   - '&7&oKomponen'
 MISSILECLUSTER:
   description:
   - '&7Rudal Curah, menyebarkan banyak rudal sebelum menghantam'
   - '&7''Melenyapkan desa lebih cepat dari teriakanmu!'''
-  name: '&cRudal Curah'
+  name: 'Rudal Curah'
   stats:
   - '&8⇨ &7Jangkauan: &e1600 Blok'
   - '&8⇨ &7Daya: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Memiliki radius ledakan besar tetapi kerusakan kecil'
   - '&7Digunakan untuk menambang'
   - '&7''Lebih baik daripada 100 Beliung!'''
-  name: '&cRudal Penggalian'
+  name: 'Rudal Penggalian'
   stats:
   - '&8⇨ &7Jangkauan: &e100 Blok'
   - '&8⇨ &7Daya: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Mampu mengarahkan rudal lebih baik'
-  name: '&eSirip Rudal'
+  name: 'Sirip Rudal'
   type:
   - '&7&oKomponen'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Rudal Pembersih'
   - '&7Menyebarkan gas beracun saat mengenai sasaran'
   - '&7''Lakukan Timmysida.'''
-  name: '&cRudal Gas'
+  name: 'Rudal Gas'
   stats:
   - '&8⇨ &7Jangkauan: &e1600 Blok'
   - '&8⇨ &7Daya: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Rudal GtG'
   - '&7Varian Daya Ledak Tinggi'
   - '&7''Rudal tetangga Anda yang tak begitu ramah'''
-  name: '&eRudal GtG HE'
+  name: 'Rudal GtG HE'
   stats:
   - '&8⇨ &7Jangkauan: &e1000 Blok'
   - '&8⇨ &7Daya: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Rudal GtG Canggih'
   - '&7Varian Daya Ledak Tinggi'
   - '&7''Sangat berbahaya, jangan disentuh'''
-  name: '&eRudal GtG Canggih HE'
+  name: 'Rudal GtG Canggih HE'
   stats:
   - '&8⇨ &7Jangkauan: &e2000 Blok'
   - '&8⇨ &7Daya: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Rudal Jarak Jauh'
   - '&7Rudal Balistik Antarbenua'
   - '&7''Tak ada tempat yang aman.'''
-  name: '&cRudal ICBM'
+  name: 'Rudal ICBM'
   stats:
   - '&8⇨ &7Jangkauan: &e7000 Blok'
   - '&8⇨ &7Daya: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Rudal GtG'
   - '&7Varian Jangkauan Jauh'
   - '&7''Rudal kota ramah Anda'''
-  name: '&eRudal GtG LR'
+  name: 'Rudal GtG LR'
   stats:
   - '&8⇨ &7Jangkauan: &e1500 Blok'
   - '&8⇨ &7Daya: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Rudal GtG Canggih'
   - '&7Varian Jangkauan Jauh'
   - '&7''Aku kehabisan ide cerita'''
-  name: '&eRudal GtG Canggih LR'
+  name: 'Rudal GtG Canggih LR'
   stats:
   - '&8⇨ &7Jangkauan: &e2500 Blok'
   - '&8⇨ &7Daya: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Rudal Api'
   - '&7Rudal Napalm, menebar api ke mana-mana saat menghantam.'
   - '&7''Penghapus Taman Kanak-Kanak! Teruji dan terbukti™'''
-  name: '&cRudal Napalm'
+  name: 'Rudal Napalm'
   stats:
   - '&8⇨ &7Jangkauan: &e1600 Blok'
   - '&8⇨ &7Daya: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Memancarkan sinyal redstone saat rudal berada dalam 700 blok'
-  name: '&eRadar Rudal'
+  name: 'Radar Rudal'
   type:
   - '&7&oMesin'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Rudal Jebakan'
   - '&7Ledakan kecil yang melepaskan sarang laba-laba'
   - '&7''Jangan tanya terbuat dari apa.'''
-  name: '&cRudal Lengket'
+  name: 'Rudal Lengket'
   stats:
   - '&8⇨ &7Jangkauan: &e1600 Blok'
   - '&8⇨ &7Daya: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ID INI BERSIFAT GLOBAL'
   - '&7SIAPA PUN DAPAT MENGUBAHNYA JIKA'
   - '&7MEREKA MEMILIKI ID-NYA'
-  name: '&6Daftar Pemain'
+  name: 'Daftar Pemain'
   type:
   - '&7&oLainnya'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Digunakan melacak rudal atau pemain yang akan dihantam'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponen'
 ROCKETFUEL:
   description:
   - '&7Membara dengan daya 1000 batu bara...'
-  name: '&eBahan Bakar Roket'
+  name: 'Bahan Bakar Roket'
   type:
   - '&7&oSumber Daya'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Komputer sederhana yang mampu memandu rudal'
-  name: '&eKomputer Penerbangan Sederhana'
+  name: 'Komputer Penerbangan Sederhana'
   type:
   - '&7&oKomponen'
 SMALLBODY:
   description:
   - '&7Digunakan dalam pembuatan rudal'
   - '&7''Sebaiknya jangan kau penyokkan itu'''
-  name: '&eRangka Rudal Kecil'
+  name: 'Rangka Rudal Kecil'
   type:
   - '&7&oKomponen'
 SMALLFIN:
   description:
   - '&7Digunakan dalam pembuatan rudal'
-  name: '&eSirip Rudal Kecil'
+  name: 'Sirip Rudal Kecil'
   type:
   - '&7&oKomponen'
 SMALLMISSILE:
   description:
   - '&7Rudal Darat-ke-Darat Kecil'
   - '&7Varian Normal'
-  name: '&eRudal GtG Kecil'
+  name: 'Rudal GtG Kecil'
   stats:
   - '&8⇨ &7Jangkauan: &e750 Blok'
   - '&8⇨ &7Daya: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Rudal Darat-ke-Darat Kecil'
   - '&7Varian Akurat'
   - '&7''Timmy si mungil tak punya kesempatan'''
-  name: '&eRudal GtG Kecil AC'
+  name: 'Rudal GtG Kecil AC'
   stats:
   - '&8⇨ &7Jangkauan: &e700 Blok'
   - '&8⇨ &7Daya: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Rudal Darat-ke-Darat Kecil'
   - '&7Varian Daya Ledak Tinggi'
-  name: '&eRudal GtG Kecil HE'
+  name: 'Rudal GtG Kecil HE'
   stats:
   - '&8⇨ &7Jangkauan: &e600 Blok'
   - '&8⇨ &7Daya: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Rudal Darat-ke-Darat Kecil'
   - '&7Varian Jangkauan Jauh'
   - '&7''Timmy nun jauh di sana tak punya kesempatan'''
-  name: '&eRudal GtG Kecil LR'
+  name: 'Rudal GtG Kecil LR'
   stats:
   - '&8⇨ &7Jangkauan: &e900 Blok'
   - '&8⇨ &7Daya: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Digunakan dalam pembuatan rudal.'
   - '&7''Jangan sentuh bagian merahnya'''
-  name: '&eHulu Ledak Kecil'
+  name: 'Hulu Ledak Kecil'
   type:
   - '&7&oKomponen'
 SUGARFUEL:
   description:
   - '&7Murah, energi tinggi, sempurna untuk rudal kecil.'
-  name: '&eBahan Bakar Gula'
+  name: 'Bahan Bakar Gula'
   type:
   - '&7&oSumber Daya'
 ULTRALITE_INGOT:
   description:
   - '&7Batangan super ringan untuk rudal'
-  name: '&eBatangan UltraLite'
+  name: 'Batangan UltraLite'
   type:
   - '&7&oKomponen'
 ULTRALITE_PLATE:
   description:
   - '&7Pelat super ringan untuk rudal'
-  name: '&ePelat UltraLite'
+  name: 'Pelat UltraLite'
   type:
   - '&7&oKomponen'
 WARHEAD:
   description:
   - '&7Digunakan dalam pembuatan rudal.'
   - '&7''Kentang-lenyap-lah'''
-  name: '&eHulu Ledak Rudal'
+  name: 'Hulu Ledak Rudal'
   type:
   - '&7&oKomponen'
 WARHEADAP:
   description:
   - '&7Digunakan untuk membuat Rudal AP'
   - '&7''Bunker-lenyap-lah'''
-  name: '&eHulu Ledak Diperkuat'
+  name: 'Hulu Ledak Diperkuat'
   type:
   - '&7&oKomponen'

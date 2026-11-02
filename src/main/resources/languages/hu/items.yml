@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7A rakétatest fejlesztett változata'
-  name: '&eFejlett Rakétatest'
+  name: 'Fejlett Rakétatest'
   type:
   - '&7&oAlkatrész'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Rakétaelhárító / Elytraelhárító'
   - '&7Rakétaelhárító Változat'
   - '&7''Timi tűzijátéka el lett törölve'''
-  name: '&eRakétaelhárító Rakéta'
+  name: 'Rakétaelhárító Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e600 Blokk'
   - '&8⇨ &7Erő: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7akik elytrát használnak'
   - '&7Kivéve azokat, akik az ehhez'
   - '&7rendelt ID-n vannak'
-  name: '&6Elytraelhárító Kilövő'
+  name: 'Elytraelhárító Kilövő'
   type:
   - '&7&oGép'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Rakétaelhárító / Elytraelhárító'
   - '&7Rakétaelhárító Változat'
   - '&7''Timi tűzijátéka el lett törölve'''
-  name: '&eElytraelhárító Rakéta'
+  name: 'Elytraelhárító Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e700 Blokk'
   - '&8⇨ &7Erő: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Bemér és lelő más rakétákat a területen.'
-  name: '&6Rakétaelhárító Kilövő'
+  name: 'Rakétaelhárító Kilövő'
   type:
   - '&7&oGép'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Mérgező'
   - '&7Lassú és fájdalmas halált okoz!'
-  name: '&eKlór'
+  name: 'Klór'
   type:
   - '&7&oNyersanyag'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Egy pellet klór'
-  name: '&eKlór Pellet'
+  name: 'Klór Pellet'
   type:
   - '&7&oNyersanyag'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Annyira tömörítve, hogy szilárddá vált'
-  name: '&eTömörített Robbanó Por'
+  name: 'Tömörített Robbanó Por'
   type:
   - '&7&oNyersanyag'
 EXPLOSIVEPOWDER:
   description:
   - '&7Óvatosan vele!'
-  name: '&eRobbanó Por'
+  name: 'Robbanó Por'
   type:
   - '&7&oNyersanyag'
 GROUNDLAUNCHER:
   description:
   - '&7Egy megadott földi területre tüzel.'
-  name: '&6GtG Rakétakilövő'
+  name: 'GtG Rakétakilövő'
   stats:
   - '&8⇨ &7Alapértelmezett utazómagasság: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Útba Fog Igazítani?!?'
-  name: '&eÚtmutató Könyv'
+  name: 'Útmutató Könyv'
   type:
   - '&7&oEgyéb'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Nehéz robbanóanyaggal töltött robbanófej'
-  name: '&eNehéz Robbanófej'
+  name: 'Nehéz Robbanófej'
   type:
   - '&7&oAlkatrész'
 ICBMMISSILEBODY:
   description:
   - '&7Tökéletesre tervezve, áramvonalas, halálos.'
   - '&7Az ICBM rakéta teste'
-  name: '&eICBM Test'
+  name: 'ICBM Test'
   type:
   - '&7&oAlkatrész'
 MANPAD:
   description:
   - '&7Kézi rakétaelhárító eszköz'
-  name: '&6Kézi Rakétaelhárító'
+  name: 'Kézi Rakétaelhárító'
   type:
   - '&7&oFegyver'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Vajon működik tankokon is?'
-  name: '&cAkna'
+  name: 'Akna'
   stats:
   - '&8⇨ &7Robbanóerő: &e8'
   - '&8⇨ &7Véletlen sebzés: &eLegfeljebb 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG Rakéta'
   - '&7Normál Változat'
   - '&7''A kedves szomszéd rakétád'''
-  name: '&eGtG Rakéta'
+  name: 'GtG Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e1000 Blokk'
   - '&8⇨ &7Erő: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG Rakéta'
   - '&7Pontos Változat'
   - '&7''A kedves szobatakarító rakétád'''
-  name: '&eGtG Rakéta AC'
+  name: 'GtG Rakéta AC'
   stats:
   - '&8⇨ &7Hatótávolság: &e1250 Blokk'
   - '&8⇨ &7Erő: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG Fejlett Rakéták'
   - '&7Pontos Változat'
   - '&7''Elég pontos, azt hiszem'''
-  name: '&eGtG Fejlett Rakéta AC'
+  name: 'GtG Fejlett Rakéta AC'
   stats:
   - '&8⇨ &7Hatótávolság: &e2000 Blokk'
   - '&8⇨ &7Erő: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG Fejlett Rakéták'
   - '&7Normál Változat'
   - '&7''AI hajtja (technikailag)'''
-  name: '&eGtG Fejlett Rakéta'
+  name: 'GtG Fejlett Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e2000 Blokk'
   - '&8⇨ &7Erő: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG Páncéltörő Rakéta'
   - '&71. szintű AP'
   - '&7''A pincéd sem marad sokáig biztonságos!'''
-  name: '&eGtG Rakéta AP'
+  name: 'GtG Rakéta AP I'
   stats:
   - '&8⇨ &7Felrobbanás előtt 1 blokkot átüt'
   - '&8⇨ &7Obszidiánon nem megy át'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG Páncéltörő Rakéta'
   - '&73. szintű AP'
   - '&7''A bunkered biztosan nem marad sokáig biztonságos!'''
-  name: '&eGtG Rakéta AP'
+  name: 'GtG Rakéta AP III'
   stats:
   - '&8⇨ &7Felrobbanás előtt 2 blokkot átüt'
   - '&8⇨ &775% esély, hogy átmegy az obszidiánon'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG Páncéltörő Rakéta'
   - '&72. szintű AP'
   - '&7''A bunkered sem marad sokáig biztonságos!'''
-  name: '&eGtG Rakéta AP'
+  name: 'GtG Rakéta AP II'
   stats:
   - '&8⇨ &7Felrobbanás előtt 1 blokkot átüt'
   - '&8⇨ &750% esély, hogy átmegy az obszidiánon'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Rakétatest fedélzeti számítógéppel'
-  name: '&eRakétatest'
+  name: 'Rakétatest'
   type:
   - '&7&oAlkatrész'
 MISSILECLUSTER:
   description:
   - '&7Kazettás rakéta, találat előtt sok rakétát bocsát ki'
   - '&7''Falvakat töröl el, mielőtt felkiálthatnál!'''
-  name: '&cKazettás Rakéta'
+  name: 'Kazettás Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e1600 Blokk'
   - '&8⇨ &7Erő: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Nagy robbanási sugara van, de kevés sebzése'
   - '&7Bányászatra használatos'
   - '&7''Jobb, mint 100 Csákány!'''
-  name: '&cKotró Rakéta'
+  name: 'Kotró Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e100 Blokk'
   - '&8⇨ &7Erő: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Jobban képes irányítani a rakétát'
-  name: '&eRakétaszárnyak'
+  name: 'Rakétaszárnyak'
   type:
   - '&7&oAlkatrész'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Tisztító Rakéta'
   - '&7Mérgező gázt bocsát ki a célba találáskor'
   - '&7''Kövess el Timigyilkosságot.'''
-  name: '&cGázrakéta'
+  name: 'Gázrakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e1600 Blokk'
   - '&8⇨ &7Erő: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG Rakéta'
   - '&7Nagy Robbanóerejű Változat'
   - '&7''A nem is olyan kedves szomszéd rakétád'''
-  name: '&eGtG Rakéta HE'
+  name: 'GtG Rakéta HE'
   stats:
   - '&8⇨ &7Hatótávolság: &e1000 Blokk'
   - '&8⇨ &7Erő: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG Fejlett Rakéták'
   - '&7Nagy Robbanóerejű Változat'
   - '&7''Nagyon veszélyes, nem hozzáérni'''
-  name: '&eGtG Fejlett Rakéta HE'
+  name: 'GtG Fejlett Rakéta HE'
   stats:
   - '&8⇨ &7Hatótávolság: &e2000 Blokk'
   - '&8⇨ &7Erő: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Nagy Hatótávolságú Rakéta'
   - '&7Interkontinentális Ballisztikus Rakéta'
   - '&7''Sehol sem vagy biztonságban.'''
-  name: '&cICBM Rakéta'
+  name: 'ICBM Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e7000 Blokk'
   - '&8⇨ &7Erő: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG Rakéta'
   - '&7Nagy Hatótávolságú Változat'
   - '&7''A kedves városi rakétád'''
-  name: '&eGtG Rakéta LR'
+  name: 'GtG Rakéta LR'
   stats:
   - '&8⇨ &7Hatótávolság: &e1500 Blokk'
   - '&8⇨ &7Erő: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG Fejlett Rakéták'
   - '&7Nagy Hatótávolságú Változat'
   - '&7''Kifogyok a leírásötletekből'''
-  name: '&eGtG Fejlett Rakéta LR'
+  name: 'GtG Fejlett Rakéta LR'
   stats:
   - '&8⇨ &7Hatótávolság: &e2500 Blokk'
   - '&8⇨ &7Erő: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Tűzrakéta'
   - '&7Napalmrakéta, találatkor mindenhová tüzet szór.'
   - '&7''Óvoda-eltávolító! Kipróbált és bevált™'''
-  name: '&cNapalmrakéta'
+  name: 'Napalmrakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e1600 Blokk'
   - '&8⇨ &7Erő: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Redstone jelet ad, ha egy rakéta 700 blokkon belül van'
-  name: '&eRakétaradar'
+  name: 'Rakétaradar'
   type:
   - '&7&oGép'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Csapdarakéta'
   - '&7Kis robbanás, amely pókhálót szór szét'
   - '&7''Ne kérdezd, miből van.'''
-  name: '&cTapadó Rakéta'
+  name: 'Tapadó Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e1600 Blokk'
   - '&8⇨ &7Erő: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7EZEK AZ ID-K GLOBÁLISAK'
   - '&7BÁRKI MÓDOSÍTHATJA ŐKET,'
   - '&7AKINEK MEGVAN AZ ID'
-  name: '&6Játékoslista'
+  name: 'Játékoslista'
   type:
   - '&7&oEgyéb'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Rakéták vagy eltalálandó játékosok követésére'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oAlkatrész'
 ROCKETFUEL:
   description:
   - '&71000 szén erejével ég...'
-  name: '&eRakéta Üzemanyag'
+  name: 'Rakéta Üzemanyag'
   type:
   - '&7&oNyersanyag'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Egyszerű számítógép, amely rakétát tud vezetni'
-  name: '&eEgyszerű Fedélzeti Számítógép'
+  name: 'Egyszerű Fedélzeti Számítógép'
   type:
   - '&7&oAlkatrész'
 SMALLBODY:
   description:
   - '&7Rakéta készítése során használatos'
   - '&7''Jobb, ha nem horpasztod be'''
-  name: '&eKis Rakétatörzs'
+  name: 'Kis Rakétatörzs'
   type:
   - '&7&oAlkatrész'
 SMALLFIN:
   description:
   - '&7Rakéta készítése során használatos'
-  name: '&eKis Rakétaszárnyak'
+  name: 'Kis Rakétaszárnyak'
   type:
   - '&7&oAlkatrész'
 SMALLMISSILE:
   description:
   - '&7Kis föld-föld rakéta'
   - '&7Normál Változat'
-  name: '&eKis GtG Rakéta'
+  name: 'Kis GtG Rakéta'
   stats:
   - '&8⇨ &7Hatótávolság: &e750 Blokk'
   - '&8⇨ &7Erő: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Kis föld-föld rakéta'
   - '&7Pontos Változat'
   - '&7''Pici Timinek semmi esélye nem volt'''
-  name: '&eKis GtG Rakéta AC'
+  name: 'Kis GtG Rakéta AC'
   stats:
   - '&8⇨ &7Hatótávolság: &e700 Blokk'
   - '&8⇨ &7Erő: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Kis föld-föld rakéta'
   - '&7Nagy Robbanóerejű Változat'
-  name: '&eKis GtG Rakéta HE'
+  name: 'Kis GtG Rakéta HE'
   stats:
   - '&8⇨ &7Hatótávolság: &e600 Blokk'
   - '&8⇨ &7Erő: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Kis föld-föld rakéta'
   - '&7Nagy Hatótávolságú Változat'
   - '&7''A messzi Timinek semmi esélye nem volt'''
-  name: '&eKis GtG Rakéta LR'
+  name: 'Kis GtG Rakéta LR'
   stats:
   - '&8⇨ &7Hatótávolság: &e900 Blokk'
   - '&8⇨ &7Erő: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Rakéta készítéséhez használatos.'
   - '&7''Ne érj a piros részhez'''
-  name: '&eKis Robbanófej'
+  name: 'Kis Robbanófej'
   type:
   - '&7&oAlkatrész'
 SUGARFUEL:
   description:
   - '&7Olcsó, nagy energiájú, kis rakétákhoz ideális.'
-  name: '&eCukor Üzemanyag'
+  name: 'Cukor Üzemanyag'
   type:
   - '&7&oNyersanyag'
 ULTRALITE_INGOT:
   description:
   - '&7Szuper könnyű rúd rakétákhoz'
-  name: '&eUltraLite Rúd'
+  name: 'UltraLite Rúd'
   type:
   - '&7&oAlkatrész'
 ULTRALITE_PLATE:
   description:
   - '&7Szuper könnyű lemez rakétákhoz'
-  name: '&eUltraLite Lemez'
+  name: 'UltraLite Lemez'
   type:
   - '&7&oAlkatrész'
 WARHEAD:
   description:
   - '&7Rakéta készítéséhez használatos.'
   - '&7''Krumpli-eltűnő'''
-  name: '&eRakéta Robbanófej'
+  name: 'Rakéta Robbanófej'
   type:
   - '&7&oAlkatrész'
 WARHEADAP:
   description:
   - '&7AP Rakéták készítéséhez használatos'
   - '&7''Bunker-eltűnő'''
-  name: '&eMegerősített Robbanófej'
+  name: 'Megerősített Robbanófej'
   type:
   - '&7&oAlkatrész'

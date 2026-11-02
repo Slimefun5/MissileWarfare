@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Patobulinta raketos korpuso versija'
-  name: '&ePažangus raketos korpusas'
+  name: 'Pažangus raketos korpusas'
   type:
   - '&7&oKomponentas'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Prieš raketas / prieš elitrus'
   - '&7Priešraketinis variantas'
   - '&7''Timmy fejerverkai atšaukti'''
-  name: '&ePriešraketinė raketa'
+  name: 'Priešraketinė raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e600 blokų'
   - '&8⇨ &7Galia: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7kurie naudoja elitrus'
   - '&7Išskyrus tuos, kurie yra'
   - '&7šiam priskirtame ID'
-  name: '&6Paleidiklis prieš elitrus'
+  name: 'Paleidiklis prieš elitrus'
   type:
   - '&7&oMašina'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Prieš raketas / prieš elitrus'
   - '&7Priešraketinis variantas'
   - '&7''Timmy fejerverkai atšaukti'''
-  name: '&eRaketa prieš elitrus'
+  name: 'Raketa prieš elitrus'
   stats:
   - '&8⇨ &7Nuotolis: &e700 blokų'
   - '&8⇨ &7Galia: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Aptinka ir numuša kitas raketas zonoje.'
-  name: '&6Priešraketinis paleidiklis'
+  name: 'Priešraketinis paleidiklis'
   type:
   - '&7&oMašina'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Nuodingas'
   - '&7Sukelia lėtą ir skausmingą mirtį!'
-  name: '&eChloras'
+  name: 'Chloras'
   type:
   - '&7&oIšteklius'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Chloro granulė'
-  name: '&eChloro granulė'
+  name: 'Chloro granulė'
   type:
   - '&7&oIšteklius'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Suspausti taip stipriai, kad tapo kietu kūnu'
-  name: '&eSuspausti sprogstamieji milteliai'
+  name: 'Suspausti sprogstamieji milteliai'
   type:
   - '&7&oIšteklius'
 EXPLOSIVEPOWDER:
   description:
   - '&7Elkitės atsargiai!'
-  name: '&eSprogstamieji milteliai'
+  name: 'Sprogstamieji milteliai'
   type:
   - '&7&oIšteklius'
 GROUNDLAUNCHER:
   description:
   - '&7Šauna į nurodytą vietą ant žemės.'
-  name: '&6GtG raketų paleidiklis'
+  name: 'GtG raketų paleidiklis'
   stats:
   - '&8⇨ &7Numatytasis kreiserinis aukštis: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Ji tave nukreips?!?'
-  name: '&eVadovo knyga'
+  name: 'Vadovo knyga'
   type:
   - '&7&oĮvairūs'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Kovinė galvutė, prikimšta sunkiųjų sprogmenų'
-  name: '&eSunki kovinė galvutė'
+  name: 'Sunki kovinė galvutė'
   type:
   - '&7&oKomponentas'
 ICBMMISSILEBODY:
   description:
   - '&7Suprojektuota tobulai. Elegantiška. Mirtina.'
   - '&7ICBM raketos korpusas'
-  name: '&eICBM korpusas'
+  name: 'ICBM korpusas'
   type:
   - '&7&oKomponentas'
 MANPAD:
   description:
   - '&7Rankinis priešraketinis įrenginys'
-  name: '&6Nešiojamasis paleidiklis'
+  name: 'Nešiojamasis paleidiklis'
   type:
   - '&7&oGinklas'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Ar ji veiks prieš tankus?'
-  name: '&cMina'
+  name: 'Mina'
   stats:
   - '&8⇨ &7Sprogimo galia: &e8'
   - '&8⇨ &7Atsitiktinė žala: &eiki 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG raketa'
   - '&7Įprastas variantas'
   - '&7''Jūsų draugiška kaimynystės raketa'''
-  name: '&eGtG raketa'
+  name: 'GtG raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e1000 blokų'
   - '&8⇨ &7Galia: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG raketa'
   - '&7Tikslus variantas'
   - '&7''Jūsų draugiška kambarius valanti raketa'''
-  name: '&eGtG raketa AC'
+  name: 'GtG raketa AC'
   stats:
   - '&8⇨ &7Nuotolis: &e1250 blokų'
   - '&8⇨ &7Galia: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG pažangios raketos'
   - '&7Tikslus variantas'
   - '&7''Gana tiksli, manau'''
-  name: '&eGtG pažangi raketa AC'
+  name: 'GtG pažangi raketa AC'
   stats:
   - '&8⇨ &7Nuotolis: &e2000 blokų'
   - '&8⇨ &7Galia: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG pažangios raketos'
   - '&7Įprastas variantas'
   - '&7''Varoma DI (techniškai)'''
-  name: '&eGtG pažangi raketa'
+  name: 'GtG pažangi raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e2000 blokų'
   - '&8⇨ &7Galia: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG šarvus pramušanti raketa'
   - '&71 pakopos AP'
   - '&7''Jūsų rūsys neilgai bus saugus!'''
-  name: '&eGtG raketa AP'
+  name: 'GtG raketa AP I'
   stats:
   - '&8⇨ &7Prasiskverbia pro 1 bloką prieš sprogdama'
   - '&8⇨ &7Pro obsidianą nepraeis'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG šarvus pramušanti raketa'
   - '&73 pakopos AP'
   - '&7''Jūsų bunkeris tikrai neilgai bus saugus!'''
-  name: '&eGtG raketa AP'
+  name: 'GtG raketa AP III'
   stats:
   - '&8⇨ &7Prasiskverbia pro 2 blokus prieš sprogdama'
   - '&8⇨ &775% tikimybė prasiskverbti pro obsidianą'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG šarvus pramušanti raketa'
   - '&72 pakopos AP'
   - '&7''Jūsų bunkeris neilgai bus saugus!'''
-  name: '&eGtG raketa AP'
+  name: 'GtG raketa AP II'
   stats:
   - '&8⇨ &7Prasiskverbia pro 1 bloką prieš sprogdama'
   - '&8⇨ &750% tikimybė prasiskverbti pro obsidianą'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Raketos korpusas su skrydžio kompiuteriu'
-  name: '&eRaketos korpusas'
+  name: 'Raketos korpusas'
   type:
   - '&7&oKomponentas'
 MISSILECLUSTER:
   description:
   - '&7Kasetinė raketa. Prieš pataikydama paleidžia daug raketų'
   - '&7''Naikina kaimus greičiau, nei spėsite surikti!'''
-  name: '&cKasetinė raketa'
+  name: 'Kasetinė raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e1600 blokų'
   - '&8⇨ &7Galia: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Turi didelį sprogimo spindulį, bet mažą žalą'
   - '&7Naudojama kasybai'
   - '&7''Geriau nei 100 kirtiklių!'''
-  name: '&cKasimo raketa'
+  name: 'Kasimo raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e100 blokų'
   - '&8⇨ &7Galia: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Geba geriau nukreipti raketą'
-  name: '&eRaketos sparneliai'
+  name: 'Raketos sparneliai'
   type:
   - '&7&oKomponentas'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Valymo raketa'
   - '&7Pataikiusi į taikinį paleidžia nuodingas dujas'
   - '&7''Įvykdyk Timmycidą.'''
-  name: '&cDujų raketa'
+  name: 'Dujų raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e1600 blokų'
   - '&8⇨ &7Galia: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG raketa'
   - '&7Didelio sprogstamumo variantas'
   - '&7''Jūsų ne tokia draugiška kaimynystės raketa'''
-  name: '&eGtG raketa HE'
+  name: 'GtG raketa HE'
   stats:
   - '&8⇨ &7Nuotolis: &e1000 blokų'
   - '&8⇨ &7Galia: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG pažangios raketos'
   - '&7Didelio sprogstamumo variantas'
   - '&7''Labai pavojinga, nelieskit'''
-  name: '&eGtG pažangi raketa HE'
+  name: 'GtG pažangi raketa HE'
   stats:
   - '&8⇨ &7Nuotolis: &e2000 blokų'
   - '&8⇨ &7Galia: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Tolimojo nuotolio raketa'
   - '&7Tarpžemyninė balistinė raketa'
   - '&7''Niekur nėra saugu.'''
-  name: '&cICBM raketa'
+  name: 'ICBM raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e7000 blokų'
   - '&8⇨ &7Galia: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG raketa'
   - '&7Tolimojo nuotolio variantas'
   - '&7''Jūsų draugiška miesto raketa'''
-  name: '&eGtG raketa LR'
+  name: 'GtG raketa LR'
   stats:
   - '&8⇨ &7Nuotolis: &e1500 blokų'
   - '&8⇨ &7Galia: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG pažangios raketos'
   - '&7Tolimojo nuotolio variantas'
   - '&7''Man baigiasi idėjos aprašymams'''
-  name: '&eGtG pažangi raketa LR'
+  name: 'GtG pažangi raketa LR'
   stats:
   - '&8⇨ &7Nuotolis: &e2500 blokų'
   - '&8⇨ &7Galia: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Ugnies raketa'
   - '&7Napalmo raketa. Pataikiusi svaido ugnį visur.'
   - '&7''Darželių naikintojas! Išbandyta ir patikrinta™'''
-  name: '&cNapalmo raketa'
+  name: 'Napalmo raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e1600 blokų'
   - '&8⇨ &7Galia: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Siunčia raudonakmenio signalą, kai raketa yra 700 blokų atstumu'
-  name: '&eRaketų radaras'
+  name: 'Raketų radaras'
   type:
   - '&7&oMašina'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Spąstų raketa'
   - '&7Mažas sprogimas, paleidžiantis voratinklius'
   - '&7''Neklauskite, iš ko ji padaryta.'''
-  name: '&cLipni raketa'
+  name: 'Lipni raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e1600 blokų'
   - '&8⇨ &7Galia: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ŠIE ID YRA GLOBALŪS'
   - '&7BET KAS GALI JUOS KEISTI,'
   - '&7JEI TURI ID'
-  name: '&6Žaidėjų sąrašas'
+  name: 'Žaidėjų sąrašas'
   type:
   - '&7&oĮvairūs'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Naudojamas sekti raketas ar taikinius - žaidėjus'
-  name: '&eRadaras'
+  name: 'Radaras'
   type:
   - '&7&oKomponentas'
 ROCKETFUEL:
   description:
   - '&7Dega 1000 anglių galia...'
-  name: '&eRaketinis kuras'
+  name: 'Raketinis kuras'
   type:
   - '&7&oIšteklius'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Paprastas kompiuteris, gebantis nukreipti raketą'
-  name: '&ePaprastas skrydžio kompiuteris'
+  name: 'Paprastas skrydžio kompiuteris'
   type:
   - '&7&oKomponentas'
 SMALLBODY:
   description:
   - '&7Naudojama kuriant raketą'
   - '&7''Geriau jo neįlenkite'''
-  name: '&eMažos raketos korpusas'
+  name: 'Mažos raketos korpusas'
   type:
   - '&7&oKomponentas'
 SMALLFIN:
   description:
   - '&7Naudojama kuriant raketą'
-  name: '&eMažos raketos sparneliai'
+  name: 'Mažos raketos sparneliai'
   type:
   - '&7&oKomponentas'
 SMALLMISSILE:
   description:
   - '&7Maža žemė-žemė raketa'
   - '&7Įprastas variantas'
-  name: '&eMaža GtG raketa'
+  name: 'Maža GtG raketa'
   stats:
   - '&8⇨ &7Nuotolis: &e750 blokų'
   - '&8⇨ &7Galia: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Maža žemė-žemė raketa'
   - '&7Tikslus variantas'
   - '&7''Mažasis Timmy neturėjo jokių šansų'''
-  name: '&eMaža GtG raketa AC'
+  name: 'Maža GtG raketa AC'
   stats:
   - '&8⇨ &7Nuotolis: &e700 blokų'
   - '&8⇨ &7Galia: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Maža žemė-žemė raketa'
   - '&7Didelio sprogstamumo variantas'
-  name: '&eMaža GtG raketa HE'
+  name: 'Maža GtG raketa HE'
   stats:
   - '&8⇨ &7Nuotolis: &e600 blokų'
   - '&8⇨ &7Galia: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Maža žemė-žemė raketa'
   - '&7Tolimojo nuotolio variantas'
   - '&7''Labai toli buvęs Timmy neturėjo jokių šansų'''
-  name: '&eMaža GtG raketa LR'
+  name: 'Maža GtG raketa LR'
   stats:
   - '&8⇨ &7Nuotolis: &e900 blokų'
   - '&8⇨ &7Galia: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Naudojama raketai sukurti.'
   - '&7''Nelieskite raudonos dalies'''
-  name: '&eMaža kovinė galvutė'
+  name: 'Maža kovinė galvutė'
   type:
   - '&7&oKomponentas'
 SUGARFUEL:
   description:
   - '&7Pigus, didelės energijos, tobulas mažoms raketoms.'
-  name: '&eCukraus kuras'
+  name: 'Cukraus kuras'
   type:
   - '&7&oIšteklius'
 ULTRALITE_INGOT:
   description:
   - '&7Itin lengvas luitas, naudojamas raketoms'
-  name: '&eUltraLite luitas'
+  name: 'UltraLite luitas'
   type:
   - '&7&oKomponentas'
 ULTRALITE_PLATE:
   description:
   - '&7Itin lengva plokštė raketoms'
-  name: '&eUltraLite plokštė'
+  name: 'UltraLite plokštė'
   type:
   - '&7&oKomponentas'
 WARHEAD:
   description:
   - '&7Naudojama raketai sukurti.'
   - '&7''Bulvių nebelieka'''
-  name: '&eRaketos kovinė galvutė'
+  name: 'Raketos kovinė galvutė'
   type:
   - '&7&oKomponentas'
 WARHEADAP:
   description:
   - '&7Naudojama AP raketoms kurti'
   - '&7''Bunkerių nebelieka'''
-  name: '&eSustiprinta kovinė galvutė'
+  name: 'Sustiprinta kovinė galvutė'
   type:
   - '&7&oKomponentas'

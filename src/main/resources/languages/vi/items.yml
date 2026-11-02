@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Một phiên bản nâng cấp của thân tên lửa'
-  name: '&eThân Tên lửa Nâng cao'
+  name: 'Thân Tên lửa Nâng cao'
   type:
   - '&7&oThành Phần'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Chống Tên lửa / Chống Elytra'
   - '&7Biến thể Chống Tên lửa'
   - '&7''Màn pháo hoa của Timmy đã bị hủy'''
-  name: '&eTên lửa Chống Tên lửa'
+  name: 'Tên lửa Chống Tên lửa'
   stats:
   - '&8⇨ &7Phạm vi: &e600 Khối'
   - '&8⇨ &7Sức nổ: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7đang dùng elytra'
   - '&7Trừ những người thuộc'
   - '&7ID được gán cho cái này'
-  name: '&6Bệ phóng Chống Elytra'
+  name: 'Bệ phóng Chống Elytra'
   type:
   - '&7&oMáy Móc'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Chống Tên lửa / Chống Elytra'
   - '&7Biến thể Chống Tên lửa'
   - '&7''Màn pháo hoa của Timmy đã bị hủy'''
-  name: '&eTên lửa Chống Elytra'
+  name: 'Tên lửa Chống Elytra'
   stats:
   - '&8⇨ &7Phạm vi: &e700 Khối'
   - '&8⇨ &7Sức nổ: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Nhắm và bắn hạ các tên lửa khác trong khu vực.'
-  name: '&6Bệ phóng Chống Tên lửa'
+  name: 'Bệ phóng Chống Tên lửa'
   type:
   - '&7&oMáy Móc'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Độc hại'
   - '&7Gây ra cái chết chậm và đau đớn!'
-  name: '&eClo'
+  name: 'Clo'
   type:
   - '&7&oTài Nguyên'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Một viên Clo'
-  name: '&eViên Clo'
+  name: 'Viên Clo'
   type:
   - '&7&oTài Nguyên'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Nén mạnh đến mức trở thành chất rắn'
-  name: '&eBột Nổ Nén'
+  name: 'Bột Nổ Nén'
   type:
   - '&7&oTài Nguyên'
 EXPLOSIVEPOWDER:
   description:
   - '&7Hãy cẩn thận khi cầm!'
-  name: '&eBột Nổ'
+  name: 'Bột Nổ'
   type:
   - '&7&oTài Nguyên'
 GROUNDLAUNCHER:
   description:
   - '&7Bắn vào một khu vực xác định trên mặt đất.'
-  name: '&6Bệ phóng Tên lửa GtG'
+  name: 'Bệ phóng Tên lửa GtG'
   stats:
   - '&8⇨ &7Độ cao Bay Mặc định: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Nó sẽ hướng dẫn bạn?!?'
-  name: '&eSách Hướng dẫn'
+  name: 'Sách Hướng dẫn'
   type:
   - '&7&oLinh Tinh'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Một đầu đạn nhồi đầy thuốc nổ hạng nặng'
-  name: '&eĐầu đạn Hạng nặng'
+  name: 'Đầu đạn Hạng nặng'
   type:
   - '&7&oThành Phần'
 ICBMMISSILEBODY:
   description:
   - '&7Được chế tạo hoàn hảo, Thanh thoát, Chết người.'
   - '&7Thân của tên lửa ICBM'
-  name: '&eThân ICBM'
+  name: 'Thân ICBM'
   type:
   - '&7&oThành Phần'
 MANPAD:
   description:
   - '&7Thiết bị chống tên lửa cầm tay'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oVũ Khí'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Nó có hiệu quả với xe tăng không?'
-  name: '&cMìn'
+  name: 'Mìn'
   stats:
   - '&8⇨ &7Sức nổ: &e8'
   - '&8⇨ &7Sát thương Ngẫu nhiên: &eTối đa 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Tên lửa GtG'
   - '&7Biến thể Thường'
   - '&7''Tên lửa láng giềng thân thiện của bạn'''
-  name: '&eTên lửa GtG'
+  name: 'Tên lửa GtG'
   stats:
   - '&8⇨ &7Phạm vi: &e1000 Khối'
   - '&8⇨ &7Sức nổ: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Tên lửa GtG'
   - '&7Biến thể Chính xác'
   - '&7''Tên lửa thân thiện dọn sạch cả phòng của bạn'''
-  name: '&eTên lửa GtG AC'
+  name: 'Tên lửa GtG AC'
   stats:
   - '&8⇨ &7Phạm vi: &e1250 Khối'
   - '&8⇨ &7Sức nổ: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Tên lửa Nâng cao GtG'
   - '&7Biến thể Chính xác'
   - '&7''Khá chính xác tôi nghĩ vậy'''
-  name: '&eTên lửa Nâng cao GtG AC'
+  name: 'Tên lửa Nâng cao GtG AC'
   stats:
   - '&8⇨ &7Phạm vi: &e2000 Khối'
   - '&8⇨ &7Sức nổ: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Tên lửa Nâng cao GtG'
   - '&7Biến thể Thường'
   - '&7''Vận hành bởi AI (về mặt kỹ thuật)'''
-  name: '&eTên lửa Nâng cao GtG'
+  name: 'Tên lửa Nâng cao GtG'
   stats:
   - '&8⇨ &7Phạm vi: &e2000 Khối'
   - '&8⇨ &7Sức nổ: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Tên lửa Xuyên giáp GtG'
   - '&7Xuyên giáp Bậc 1'
   - '&7''Tầng hầm của bạn sẽ không an toàn được lâu!'''
-  name: '&eTên lửa GtG Xuyên giáp'
+  name: 'Tên lửa GtG Xuyên giáp I'
   stats:
   - '&8⇨ &7Xuyên qua 1 khối trước khi phát nổ'
   - '&8⇨ &7Không xuyên được obsidian'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Tên lửa Xuyên giáp GtG'
   - '&7Xuyên giáp Bậc 3'
   - '&7''Hầm trú của bạn chắc chắn không an toàn được lâu!'''
-  name: '&eTên lửa GtG Xuyên giáp'
+  name: 'Tên lửa GtG Xuyên giáp III'
   stats:
   - '&8⇨ &7Xuyên qua 2 khối trước khi phát nổ'
   - '&8⇨ &775% cơ hội xuyên qua obsidian'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Tên lửa Xuyên giáp GtG'
   - '&7Xuyên giáp Bậc 2'
   - '&7''Hầm trú của bạn sẽ không an toàn được lâu!'''
-  name: '&eTên lửa GtG Xuyên giáp'
+  name: 'Tên lửa GtG Xuyên giáp II'
   stats:
   - '&8⇨ &7Xuyên qua 1 khối trước khi phát nổ'
   - '&8⇨ &750% cơ hội xuyên qua obsidian'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Thân tên lửa chứa một máy tính bay'
-  name: '&eThân Tên lửa'
+  name: 'Thân Tên lửa'
   type:
   - '&7&oThành Phần'
 MISSILECLUSTER:
   description:
   - '&7Tên lửa Chùm, phun ra nhiều tên lửa trước khi trúng đích'
   - '&7''Xóa sổ làng mạc nhanh hơn cả tiếng bạn gào lên!'''
-  name: '&cTên lửa Chùm'
+  name: 'Tên lửa Chùm'
   stats:
   - '&8⇨ &7Phạm vi: &e1600 Khối'
   - '&8⇨ &7Sức nổ: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Có bán kính nổ lớn nhưng ít sát thương'
   - '&7Dùng để khai thác'
   - '&7''Tốt hơn cả 100 cái Cúp!'''
-  name: '&cTên lửa Đào đất'
+  name: 'Tên lửa Đào đất'
   stats:
   - '&8⇨ &7Phạm vi: &e100 Khối'
   - '&8⇨ &7Sức nổ: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Có thể dẫn hướng tên lửa tốt hơn'
-  name: '&eCánh Tên lửa'
+  name: 'Cánh Tên lửa'
   type:
   - '&7&oThành Phần'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Tên lửa Dọn dẹp'
   - '&7Phun khí độc khi trúng mục tiêu'
   - '&7''Hạ sát Timmy.'''
-  name: '&cTên lửa Khí'
+  name: 'Tên lửa Khí'
   stats:
   - '&8⇨ &7Phạm vi: &e1600 Khối'
   - '&8⇨ &7Sức nổ: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Tên lửa GtG'
   - '&7Biến thể Nổ Mạnh'
   - '&7''Tên lửa láng giềng không-mấy-thân-thiện của bạn'''
-  name: '&eTên lửa GtG HE'
+  name: 'Tên lửa GtG HE'
   stats:
   - '&8⇨ &7Phạm vi: &e1000 Khối'
   - '&8⇨ &7Sức nổ: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Tên lửa Nâng cao GtG'
   - '&7Biến thể Nổ Mạnh'
   - '&7''Rất nguy hiểm, đừng có chạm vào'''
-  name: '&eTên lửa Nâng cao GtG HE'
+  name: 'Tên lửa Nâng cao GtG HE'
   stats:
   - '&8⇨ &7Phạm vi: &e2000 Khối'
   - '&8⇨ &7Sức nổ: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Tên lửa Tầm xa'
   - '&7Tên lửa Đạn đạo Liên lục địa'
   - '&7''Không nơi nào an toàn.'''
-  name: '&cTên lửa ICBM'
+  name: 'Tên lửa ICBM'
   stats:
   - '&8⇨ &7Phạm vi: &e7000 Khối'
   - '&8⇨ &7Sức nổ: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Tên lửa GtG'
   - '&7Biến thể Tầm xa'
   - '&7''Tên lửa thân thiện dành cho thành phố của bạn'''
-  name: '&eTên lửa GtG LR'
+  name: 'Tên lửa GtG LR'
   stats:
   - '&8⇨ &7Phạm vi: &e1500 Khối'
   - '&8⇨ &7Sức nổ: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Tên lửa Nâng cao GtG'
   - '&7Biến thể Tầm xa'
   - '&7''Tôi hết ý tưởng viết lời giới thiệu rồi'''
-  name: '&eTên lửa Nâng cao GtG LR'
+  name: 'Tên lửa Nâng cao GtG LR'
   stats:
   - '&8⇨ &7Phạm vi: &e2500 Khối'
   - '&8⇨ &7Sức nổ: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Tên lửa Lửa'
   - '&7Tên lửa Napalm, rải lửa khắp nơi khi trúng đích.'
   - '&7''Máy xóa sổ Nhà trẻ! Đã thử và kiểm nghiệm™'''
-  name: '&cTên lửa Napalm'
+  name: 'Tên lửa Napalm'
   stats:
   - '&8⇨ &7Phạm vi: &e1600 Khối'
   - '&8⇨ &7Sức nổ: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Phát ra tín hiệu đá đỏ khi có tên lửa trong vòng 700 khối'
-  name: '&eRa đa Tên lửa'
+  name: 'Ra đa Tên lửa'
   type:
   - '&7&oMáy Móc'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Tên lửa Bẫy'
   - '&7Một vụ nổ nhỏ giải phóng ra mạng nhện'
   - '&7''Đừng hỏi nó được làm từ gì.'''
-  name: '&cTên lửa Dính'
+  name: 'Tên lửa Dính'
   stats:
   - '&8⇨ &7Phạm vi: &e1600 Khối'
   - '&8⇨ &7Sức nổ: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7CÁC ID NÀY LÀ TOÀN CỤC'
   - '&7BẤT KỲ AI CŨNG CÓ THỂ SỬA CHÚNG NẾU'
   - '&7HỌ CÓ ID ĐÓ'
-  name: '&6Danh sách Người chơi'
+  name: 'Danh sách Người chơi'
   type:
   - '&7&oLinh Tinh'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Dùng để theo dõi tên lửa hoặc người chơi cần bắn'
-  name: '&eRa đa'
+  name: 'Ra đa'
   type:
   - '&7&oThành Phần'
 ROCKETFUEL:
   description:
   - '&7Cháy với sức mạnh của 1000 than đá...'
-  name: '&eNhiên liệu Tên lửa đẩy'
+  name: 'Nhiên liệu Tên lửa đẩy'
   type:
   - '&7&oTài Nguyên'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Một máy tính đơn giản có thể dẫn đường cho tên lửa'
-  name: '&eMáy tính Bay Đơn giản'
+  name: 'Máy tính Bay Đơn giản'
   type:
   - '&7&oThành Phần'
 SMALLBODY:
   description:
   - '&7Dùng để tạo ra một tên lửa'
   - '&7''Tốt nhất là đừng làm móp nó'''
-  name: '&eKhung Tên lửa Nhỏ'
+  name: 'Khung Tên lửa Nhỏ'
   type:
   - '&7&oThành Phần'
 SMALLFIN:
   description:
   - '&7Dùng để tạo ra một tên lửa'
-  name: '&eCánh Tên lửa Nhỏ'
+  name: 'Cánh Tên lửa Nhỏ'
   type:
   - '&7&oThành Phần'
 SMALLMISSILE:
   description:
   - '&7Tên lửa Đất-đối-Đất Nhỏ'
   - '&7Biến thể Thường'
-  name: '&eTên lửa GtG Nhỏ'
+  name: 'Tên lửa GtG Nhỏ'
   stats:
   - '&8⇨ &7Phạm vi: &e750 Khối'
   - '&8⇨ &7Sức nổ: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Tên lửa Đất-đối-Đất Nhỏ'
   - '&7Biến thể Chính xác'
   - '&7''Timmy bé nhỏ chẳng có cơ hội nào'''
-  name: '&eTên lửa GtG Nhỏ AC'
+  name: 'Tên lửa GtG Nhỏ AC'
   stats:
   - '&8⇨ &7Phạm vi: &e700 Khối'
   - '&8⇨ &7Sức nổ: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Tên lửa Đất-đối-Đất Nhỏ'
   - '&7Biến thể Nổ Mạnh'
-  name: '&eTên lửa GtG Nhỏ HE'
+  name: 'Tên lửa GtG Nhỏ HE'
   stats:
   - '&8⇨ &7Phạm vi: &e600 Khối'
   - '&8⇨ &7Sức nổ: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Tên lửa Đất-đối-Đất Nhỏ'
   - '&7Biến thể Tầm xa'
   - '&7''Timmy ở rất xa cũng chẳng có cơ hội nào'''
-  name: '&eTên lửa GtG Nhỏ LR'
+  name: 'Tên lửa GtG Nhỏ LR'
   stats:
   - '&8⇨ &7Phạm vi: &e900 Khối'
   - '&8⇨ &7Sức nổ: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Dùng để tạo ra một tên lửa.'
   - '&7''Đừng chạm vào phần màu đỏ'''
-  name: '&eĐầu đạn Nhỏ'
+  name: 'Đầu đạn Nhỏ'
   type:
   - '&7&oThành Phần'
 SUGARFUEL:
   description:
   - '&7Rẻ, năng lượng cao, hoàn hảo cho tên lửa nhỏ.'
-  name: '&eNhiên liệu Đường'
+  name: 'Nhiên liệu Đường'
   type:
   - '&7&oTài Nguyên'
 ULTRALITE_INGOT:
   description:
   - '&7Thỏi siêu nhẹ dùng cho tên lửa'
-  name: '&eThỏi UltraLite'
+  name: 'Thỏi UltraLite'
   type:
   - '&7&oThành Phần'
 ULTRALITE_PLATE:
   description:
   - '&7Một tấm siêu nhẹ dành cho tên lửa'
-  name: '&eTấm UltraLite'
+  name: 'Tấm UltraLite'
   type:
   - '&7&oThành Phần'
 WARHEAD:
   description:
   - '&7Dùng để tạo ra một tên lửa.'
   - '&7''Hết đời khoai tây'''
-  name: '&eĐầu đạn Tên lửa'
+  name: 'Đầu đạn Tên lửa'
   type:
   - '&7&oThành Phần'
 WARHEADAP:
   description:
   - '&7Dùng để tạo ra Tên lửa Xuyên giáp'
   - '&7''Hết đời hầm trú'''
-  name: '&eĐầu đạn Gia cố'
+  name: 'Đầu đạn Gia cố'
   type:
   - '&7&oThành Phần'

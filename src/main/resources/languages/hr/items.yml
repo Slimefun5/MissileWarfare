@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Nadograđena inačica tijela projektila'
-  name: '&eNapredno tijelo projektila'
+  name: 'Napredno tijelo projektila'
   type:
   - '&7&oKomponenta'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Protuprojektilni / Protuelitrni'
   - '&7Protuprojektilna varijanta'
   - '&7''Timmyjev vatromet je otkazan'''
-  name: '&eProtuprojektilni projektil'
+  name: 'Protuprojektilni projektil'
   stats:
   - '&8⇨ &7Domet: &e600 blokova'
   - '&8⇨ &7Snaga: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7koji koriste elitre'
   - '&7Osim onih na'
   - '&7ID-u dodijeljenom ovome'
-  name: '&6Protuelitrni lanser'
+  name: 'Protuelitrni lanser'
   type:
   - '&7&oStroj'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Protuprojektilni / Protuelitrni'
   - '&7Protuprojektilna varijanta'
   - '&7''Timmyjev vatromet je otkazan'''
-  name: '&eProtuelitrni projektil'
+  name: 'Protuelitrni projektil'
   stats:
   - '&8⇨ &7Domet: &e700 blokova'
   - '&8⇨ &7Snaga: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Cilja i obara druge projektile u području.'
-  name: '&6Protuprojektilni lanser'
+  name: 'Protuprojektilni lanser'
   type:
   - '&7&oStroj'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Otrovno'
   - '&7Uzrokuje sporu i bolnu smrt!'
-  name: '&eKlor'
+  name: 'Klor'
   type:
   - '&7&oResurs'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Kuglica klora'
-  name: '&eKuglica klora'
+  name: 'Kuglica klora'
   type:
   - '&7&oResurs'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Komprimiran tako jako da je postao krutina'
-  name: '&eKomprimirani eksplozivni prah'
+  name: 'Komprimirani eksplozivni prah'
   type:
   - '&7&oResurs'
 EXPLOSIVEPOWDER:
   description:
   - '&7Rukujte pažljivo!'
-  name: '&eEksplozivni prah'
+  name: 'Eksplozivni prah'
   type:
   - '&7&oResurs'
 GROUNDLAUNCHER:
   description:
   - '&7Gađa zadano područje na tlu.'
-  name: '&6GtG lanser projektila'
+  name: 'GtG lanser projektila'
   stats:
   - '&8⇨ &7Zadana visina leta: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Vodit će te?!?'
-  name: '&eKnjiga vodič'
+  name: 'Knjiga vodič'
   type:
   - '&7&oRazno'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Bojeva glava natrpana teškim eksplozivom'
-  name: '&eTeška bojeva glava'
+  name: 'Teška bojeva glava'
   type:
   - '&7&oKomponenta'
 ICBMMISSILEBODY:
   description:
   - '&7Dizajnirano do savršenstva, elegantno, smrtonosno.'
   - '&7Tijelo ICBM projektila'
-  name: '&eTijelo ICBM-a'
+  name: 'Tijelo ICBM-a'
   type:
   - '&7&oKomponenta'
 MANPAD:
   description:
   - '&7Ručni protuprojektilni uređaj'
-  name: '&6Ručni lanser'
+  name: 'Ručni lanser'
   type:
   - '&7&oOružje'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Hoće li djelovati na tenkove?'
-  name: '&cMina'
+  name: 'Mina'
   stats:
   - '&8⇨ &7Snaga eksplozije: &e8'
   - '&8⇨ &7Nasumična šteta: &eDo 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG projektil'
   - '&7Obična varijanta'
   - '&7''Vaš dobrosusjedski projektil'''
-  name: '&eGtG projektil'
+  name: 'GtG projektil'
   stats:
   - '&8⇨ &7Domet: &e1000 blokova'
   - '&8⇨ &7Snaga: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG projektil'
   - '&7Precizna varijanta'
   - '&7''Vaš prijateljski projektil za čišćenje soba'''
-  name: '&eGtG projektil AC'
+  name: 'GtG projektil AC'
   stats:
   - '&8⇨ &7Domet: &e1250 blokova'
   - '&8⇨ &7Snaga: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG napredni projektili'
   - '&7Precizna varijanta'
   - '&7''Prilično precizan, valjda'''
-  name: '&eGtG napredni projektil AC'
+  name: 'GtG napredni projektil AC'
   stats:
   - '&8⇨ &7Domet: &e2000 blokova'
   - '&8⇨ &7Snaga: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG napredni projektili'
   - '&7Obična varijanta'
   - '&7''Pokreće ga U.I. (tehnički)'''
-  name: '&eGtG napredni projektil'
+  name: 'GtG napredni projektil'
   stats:
   - '&8⇨ &7Domet: &e2000 blokova'
   - '&8⇨ &7Snaga: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG projektil za probijanje oklopa'
   - '&7AP stupanj 1'
   - '&7''Vaš podrum više nije dugo siguran!'''
-  name: '&eGtG projektil AP'
+  name: 'GtG projektil AP I'
   stats:
   - '&8⇨ &7Probija 1 blok prije eksplozije'
   - '&8⇨ &7Neće proći kroz opsidijan'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG projektil za probijanje oklopa'
   - '&7AP stupanj 3'
   - '&7''Vaš bunker definitivno više nije dugo siguran!'''
-  name: '&eGtG projektil AP'
+  name: 'GtG projektil AP III'
   stats:
   - '&8⇨ &7Probija 2 bloka prije eksplozije'
   - '&8⇨ &775% šanse za prolazak kroz opsidijan'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG projektil za probijanje oklopa'
   - '&7AP stupanj 2'
   - '&7''Vaš bunker više nije dugo siguran!'''
-  name: '&eGtG projektil AP'
+  name: 'GtG projektil AP II'
   stats:
   - '&8⇨ &7Probija 1 blok prije eksplozije'
   - '&8⇨ &750% šanse za prolazak kroz opsidijan'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Tijelo projektila koje sadrži letno računalo'
-  name: '&eTijelo projektila'
+  name: 'Tijelo projektila'
   type:
   - '&7&oKomponenta'
 MISSILECLUSTER:
   description:
   - '&7Kasetni projektil, ispušta mnogo projektila prije pogotka'
   - '&7''Uklanja sela brže nego što možeš vrisnuti!'''
-  name: '&cKasetni projektil'
+  name: 'Kasetni projektil'
   stats:
   - '&8⇨ &7Domet: &e1600 blokova'
   - '&8⇨ &7Snaga: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Ima velik radijus eksplozije, ali malu štetu'
   - '&7Koristi se za rudarenje'
   - '&7''Bolji od 100 pijuka!'''
-  name: '&cProjektil za iskop'
+  name: 'Projektil za iskop'
   stats:
   - '&8⇨ &7Domet: &e100 blokova'
   - '&8⇨ &7Snaga: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Može bolje usmjeriti projektil'
-  name: '&eKrilca projektila'
+  name: 'Krilca projektila'
   type:
   - '&7&oKomponenta'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Projektil za čišćenje'
   - '&7Ispušta otrovni plin pri pogotku cilja'
   - '&7''Počini Timmycid.'''
-  name: '&cPlinski projektil'
+  name: 'Plinski projektil'
   stats:
   - '&8⇨ &7Domet: &e1600 blokova'
   - '&8⇨ &7Snaga: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG projektil'
   - '&7Visokoeksplozivna varijanta'
   - '&7''Vaš ne baš dobrosusjedski projektil'''
-  name: '&eGtG projektil HE'
+  name: 'GtG projektil HE'
   stats:
   - '&8⇨ &7Domet: &e1000 blokova'
   - '&8⇨ &7Snaga: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG napredni projektili'
   - '&7Visokoeksplozivna varijanta'
   - '&7''Vrlo opasno, ne dirati'''
-  name: '&eGtG napredni projektil HE'
+  name: 'GtG napredni projektil HE'
   stats:
   - '&8⇨ &7Domet: &e2000 blokova'
   - '&8⇨ &7Snaga: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Dalekometni projektil'
   - '&7Interkontinentalni balistički projektil'
   - '&7''Nigdje nije sigurno.'''
-  name: '&cICBM projektil'
+  name: 'ICBM projektil'
   stats:
   - '&8⇨ &7Domet: &e7000 blokova'
   - '&8⇨ &7Snaga: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG projektil'
   - '&7Dalekometna varijanta'
   - '&7''Vaš prijateljski gradski projektil'''
-  name: '&eGtG projektil LR'
+  name: 'GtG projektil LR'
   stats:
   - '&8⇨ &7Domet: &e1500 blokova'
   - '&8⇨ &7Snaga: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG napredni projektili'
   - '&7Dalekometna varijanta'
   - '&7''Ponestaje mi ideja za priču'''
-  name: '&eGtG napredni projektil LR'
+  name: 'GtG napredni projektil LR'
   stats:
   - '&8⇨ &7Domet: &e2500 blokova'
   - '&8⇨ &7Snaga: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Vatreni projektil'
   - '&7Napalmski projektil, pri pogotku baca vatru posvuda.'
   - '&7''Uklanjač vrtića! Isprobano i provjereno™'''
-  name: '&cNapalmski projektil'
+  name: 'Napalmski projektil'
   stats:
   - '&8⇨ &7Domet: &e1600 blokova'
   - '&8⇨ &7Snaga: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Odašilje redstone signal kada je projektil unutar 700 blokova'
-  name: '&eRadar za projektile'
+  name: 'Radar za projektile'
   type:
   - '&7&oStroj'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Projektil zamka'
   - '&7Mala eksplozija koja ispušta paučinu'
   - '&7''Ne pitaj od čega je napravljen.'''
-  name: '&cLjepljivi projektil'
+  name: 'Ljepljivi projektil'
   stats:
   - '&8⇨ &7Domet: &e1600 blokova'
   - '&8⇨ &7Snaga: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7OVI ID-OVI SU GLOBALNI'
   - '&7SVATKO IH MOŽE UREĐIVATI AKO'
   - '&7IMA ID'
-  name: '&6Popis igrača'
+  name: 'Popis igrača'
   type:
   - '&7&oRazno'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Koristi se za praćenje projektila ili igrača koje treba pogoditi'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponenta'
 ROCKETFUEL:
   description:
   - '&7Gori snagom 1000 ugljena...'
-  name: '&eRaketno gorivo'
+  name: 'Raketno gorivo'
   type:
   - '&7&oResurs'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Jednostavno računalo sposobno navoditi projektil'
-  name: '&eJednostavno letno računalo'
+  name: 'Jednostavno letno računalo'
   type:
   - '&7&oKomponenta'
 SMALLBODY:
   description:
   - '&7Koristi se pri izradi projektila'
   - '&7''Nemoj to udubiti'''
-  name: '&eMali trup projektila'
+  name: 'Mali trup projektila'
   type:
   - '&7&oKomponenta'
 SMALLFIN:
   description:
   - '&7Koristi se pri izradi projektila'
-  name: '&eMala krilca projektila'
+  name: 'Mala krilca projektila'
   type:
   - '&7&oKomponenta'
 SMALLMISSILE:
   description:
   - '&7Mali projektil zemlja-zemlja'
   - '&7Obična varijanta'
-  name: '&eMali GtG projektil'
+  name: 'Mali GtG projektil'
   stats:
   - '&8⇨ &7Domet: &e750 blokova'
   - '&8⇨ &7Snaga: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Mali projektil zemlja-zemlja'
   - '&7Precizna varijanta'
   - '&7''Mali Timmy nije imao nikakve šanse'''
-  name: '&eMali GtG projektil AC'
+  name: 'Mali GtG projektil AC'
   stats:
   - '&8⇨ &7Domet: &e700 blokova'
   - '&8⇨ &7Snaga: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Mali projektil zemlja-zemlja'
   - '&7Visokoeksplozivna varijanta'
-  name: '&eMali GtG projektil HE'
+  name: 'Mali GtG projektil HE'
   stats:
   - '&8⇨ &7Domet: &e600 blokova'
   - '&8⇨ &7Snaga: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Mali projektil zemlja-zemlja'
   - '&7Dalekometna varijanta'
   - '&7''Timmy vrlo daleko nije imao nikakve šanse'''
-  name: '&eMali GtG projektil LR'
+  name: 'Mali GtG projektil LR'
   stats:
   - '&8⇨ &7Domet: &e900 blokova'
   - '&8⇨ &7Snaga: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Koristi se pri izradi projektila.'
   - '&7''Ne diraj crveni dio'''
-  name: '&eMala bojeva glava'
+  name: 'Mala bojeva glava'
   type:
   - '&7&oKomponenta'
 SUGARFUEL:
   description:
   - '&7Jeftino, vrlo energično, savršeno za male projektile.'
-  name: '&eŠećerno gorivo'
+  name: 'Šećerno gorivo'
   type:
   - '&7&oResurs'
 ULTRALITE_INGOT:
   description:
   - '&7Super lagana poluga koja se koristi za projektile'
-  name: '&eUltraLite poluga'
+  name: 'UltraLite poluga'
   type:
   - '&7&oKomponenta'
 ULTRALITE_PLATE:
   description:
   - '&7Super lagana ploča za projektile'
-  name: '&eUltraLite ploča'
+  name: 'UltraLite ploča'
   type:
   - '&7&oKomponenta'
 WARHEAD:
   description:
   - '&7Koristi se pri izradi projektila.'
   - '&7''Zbogom krumpiru'''
-  name: '&eBojeva glava projektila'
+  name: 'Bojeva glava projektila'
   type:
   - '&7&oKomponenta'
 WARHEADAP:
   description:
   - '&7Koristi se za izradu AP projektila'
   - '&7''Zbogom bunkeru'''
-  name: '&eOjačana bojeva glava'
+  name: 'Ojačana bojeva glava'
   type:
   - '&7&oKomponenta'

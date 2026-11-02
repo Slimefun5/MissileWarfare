@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7En opgraderet udgave af missilkroppen'
-  name: '&eAvanceret missilkrop'
+  name: 'Avanceret missilkrop'
   type:
   - '&7&oKomponent'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Antimissil / Antielytra'
   - '&7Antimissilvariant'
   - '&7''Timmys fyrværkeri er aflyst'''
-  name: '&eAntimissilmissil'
+  name: 'Antimissilmissil'
   stats:
   - '&8⇨ &7Rækkevidde: &e600 blokke'
   - '&8⇨ &7Kraft: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7der bruger en elytra'
   - '&7Undtagen dem på det'
   - '&7ID, der er tildelt denne'
-  name: '&6Antielytrarampe'
+  name: 'Antielytrarampe'
   type:
   - '&7&oMaskine'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Antimissil / Antielytra'
   - '&7Antimissilvariant'
   - '&7''Timmys fyrværkeri er aflyst'''
-  name: '&eAntielytramissil'
+  name: 'Antielytramissil'
   stats:
   - '&8⇨ &7Rækkevidde: &e700 blokke'
   - '&8⇨ &7Kraft: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Målretter og skyder andre missiler i området ned.'
-  name: '&6Antimissilrampe'
+  name: 'Antimissilrampe'
   type:
   - '&7&oMaskine'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Giftigt'
   - '&7Giver en langsom og smertefuld død!'
-  name: '&eKlor'
+  name: 'Klor'
   type:
   - '&7&oRessource'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7En pille af klor'
-  name: '&eKlorpille'
+  name: 'Klorpille'
   type:
   - '&7&oRessource'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Komprimeret så hårdt, at det blev fast'
-  name: '&eKomprimeret eksplosivt pulver'
+  name: 'Komprimeret eksplosivt pulver'
   type:
   - '&7&oRessource'
 EXPLOSIVEPOWDER:
   description:
   - '&7Behandles med forsigtighed!'
-  name: '&eEksplosivt pulver'
+  name: 'Eksplosivt pulver'
   type:
   - '&7&oRessource'
 GROUNDLAUNCHER:
   description:
   - '&7Skyder mod et angivet område på jorden.'
-  name: '&6GtG-missilrampe'
+  name: 'GtG-missilrampe'
   stats:
   - '&8⇨ &7Standard marchhøjde: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Den vil vejlede dig?!?'
-  name: '&eVejledningsbog'
+  name: 'Vejledningsbog'
   type:
   - '&7&oDiverse'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Et sprænghoved fyldt med tunge sprængstoffer'
-  name: '&eTungt sprænghoved'
+  name: 'Tungt sprænghoved'
   type:
   - '&7&oKomponent'
 ICBMMISSILEBODY:
   description:
   - '&7Konstrueret til perfektion. Slank. Dødbringende.'
   - '&7Kroppen til ICBM-missilet'
-  name: '&eICBM-krop'
+  name: 'ICBM-krop'
   type:
   - '&7&oKomponent'
 MANPAD:
   description:
   - '&7Håndholdt antimissilvåben'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oVåben'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Mon den virker på kampvogne?'
-  name: '&cMine'
+  name: 'Mine'
   stats:
   - '&8⇨ &7Sprængkraft: &e8'
   - '&8⇨ &7Tilfældig skade: &eOp til 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG-missil'
   - '&7Normal variant'
   - '&7''Dit venlige nabomissil'''
-  name: '&eGtG-missil'
+  name: 'GtG-missil'
   stats:
   - '&8⇨ &7Rækkevidde: &e1000 blokke'
   - '&8⇨ &7Kraft: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG-missil'
   - '&7Præcis variant'
   - '&7''Dit venlige rumryddende missil'''
-  name: '&eGtG-missil AC'
+  name: 'GtG-missil AC'
   stats:
   - '&8⇨ &7Rækkevidde: &e1250 blokke'
   - '&8⇨ &7Kraft: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Avancerede GtG-missiler'
   - '&7Præcis variant'
   - '&7''Ret præcist, vil jeg mene'''
-  name: '&eAvanceret GtG-missil AC'
+  name: 'Avanceret GtG-missil AC'
   stats:
   - '&8⇨ &7Rækkevidde: &e2000 blokke'
   - '&8⇨ &7Kraft: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Avancerede GtG-missiler'
   - '&7Normal variant'
   - '&7''Drevet af AI (teknisk set)'''
-  name: '&eAvanceret GtG-missil'
+  name: 'Avanceret GtG-missil'
   stats:
   - '&8⇨ &7Rækkevidde: &e2000 blokke'
   - '&8⇨ &7Kraft: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Panserbrydende GtG-missil'
   - '&7AP trin 1'
   - '&7''Din kælder er ikke sikker længe!'''
-  name: '&eGtG-missil AP'
+  name: 'GtG-missil AP I'
   stats:
   - '&8⇨ &7Trænger gennem 1 blok, før det sprænger'
   - '&8⇨ &7Går ikke gennem obsidian'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Panserbrydende GtG-missil'
   - '&7AP trin 3'
   - '&7''Din bunker er helt sikkert ikke sikker længe!'''
-  name: '&eGtG-missil AP'
+  name: 'GtG-missil AP III'
   stats:
   - '&8⇨ &7Trænger gennem 2 blokke, før det sprænger'
   - '&8⇨ &775% chance for at gå gennem obsidian'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Panserbrydende GtG-missil'
   - '&7AP trin 2'
   - '&7''Din bunker er ikke sikker længe!'''
-  name: '&eGtG-missil AP'
+  name: 'GtG-missil AP II'
   stats:
   - '&8⇨ &7Trænger gennem 1 blok, før det sprænger'
   - '&8⇨ &750% chance for at gå gennem obsidian'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Missilkrop med indbygget flyvecomputer'
-  name: '&eMissilkrop'
+  name: 'Missilkrop'
   type:
   - '&7&oKomponent'
 MISSILECLUSTER:
   description:
   - '&7Klyngemissil. Udløser mange missiler før nedslag'
   - '&7''Fjerner landsbyer hurtigere, end du kan skrige!'''
-  name: '&cKlyngemissil'
+  name: 'Klyngemissil'
   stats:
   - '&8⇨ &7Rækkevidde: &e1600 blokke'
   - '&8⇨ &7Kraft: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Har en stor sprængradius, men lille skade'
   - '&7Bruges til minedrift'
   - '&7''Bedre end 100 spidshakker!'''
-  name: '&cUdgravningsmissil'
+  name: 'Udgravningsmissil'
   stats:
   - '&8⇨ &7Rækkevidde: &e100 blokke'
   - '&8⇨ &7Kraft: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Kan styre missilet bedre'
-  name: '&eMissilfinner'
+  name: 'Missilfinner'
   type:
   - '&7&oKomponent'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Rensemissil'
   - '&7Udløser giftig gas, når det rammer et mål'
   - '&7''Begå timmycid.'''
-  name: '&cGasmissil'
+  name: 'Gasmissil'
   stats:
   - '&8⇨ &7Rækkevidde: &e1600 blokke'
   - '&8⇨ &7Kraft: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG-missil'
   - '&7Højeksplosiv variant'
   - '&7''Dit knap så venlige nabomissil'''
-  name: '&eGtG-missil HE'
+  name: 'GtG-missil HE'
   stats:
   - '&8⇨ &7Rækkevidde: &e1000 blokke'
   - '&8⇨ &7Kraft: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Avancerede GtG-missiler'
   - '&7Højeksplosiv variant'
   - '&7''Meget farligt, må ikke berøres'''
-  name: '&eAvanceret GtG-missil HE'
+  name: 'Avanceret GtG-missil HE'
   stats:
   - '&8⇨ &7Rækkevidde: &e2000 blokke'
   - '&8⇨ &7Kraft: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Langtrækkende missil'
   - '&7Interkontinentalt ballistisk missil'
   - '&7''Intet sted er sikkert.'''
-  name: '&cICBM-missil'
+  name: 'ICBM-missil'
   stats:
   - '&8⇨ &7Rækkevidde: &e7000 blokke'
   - '&8⇨ &7Kraft: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG-missil'
   - '&7Langtrækkende variant'
   - '&7''Dit venlige bymissil'''
-  name: '&eGtG-missil LR'
+  name: 'GtG-missil LR'
   stats:
   - '&8⇨ &7Rækkevidde: &e1500 blokke'
   - '&8⇨ &7Kraft: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Avancerede GtG-missiler'
   - '&7Langtrækkende variant'
   - '&7''Jeg er ved at løbe tør for idéer'''
-  name: '&eAvanceret GtG-missil LR'
+  name: 'Avanceret GtG-missil LR'
   stats:
   - '&8⇨ &7Rækkevidde: &e2500 blokke'
   - '&8⇨ &7Kraft: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Ildmissil'
   - '&7Napalmmissil. Kaster ild overalt ved nedslag.'
   - '&7''Børnehavefjerner! Afprøvet og testet™'''
-  name: '&cNapalmmissil'
+  name: 'Napalmmissil'
   stats:
   - '&8⇨ &7Rækkevidde: &e1600 blokke'
   - '&8⇨ &7Kraft: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Udsender et redstone-signal, når et missil er inden for 700 blokke'
-  name: '&eMissilradar'
+  name: 'Missilradar'
   type:
   - '&7&oMaskine'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Fældemissil'
   - '&7En lille sprængning, der udløser spindelvæv'
   - '&7''Spørg ikke, hvad det er lavet af.'''
-  name: '&cKlæbrigt missil'
+  name: 'Klæbrigt missil'
   stats:
   - '&8⇨ &7Rækkevidde: &e1600 blokke'
   - '&8⇨ &7Kraft: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7DISSE ID''ER ER GLOBALE'
   - '&7ALLE KAN REDIGERE DEM, HVIS'
   - '&7DE HAR ID''ET'
-  name: '&6Spillerliste'
+  name: 'Spillerliste'
   type:
   - '&7&oDiverse'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Bruges til at spore missiler eller spillere, der skal rammes'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponent'
 ROCKETFUEL:
   description:
   - '&7Brænder med kraften fra 1000 kul...'
-  name: '&eRaketbrændstof'
+  name: 'Raketbrændstof'
   type:
   - '&7&oRessource'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7En simpel computer, der kan styre et missil'
-  name: '&eSimpel flyvecomputer'
+  name: 'Simpel flyvecomputer'
   type:
   - '&7&oKomponent'
 SMALLBODY:
   description:
   - '&7Bruges til fremstilling af et missil'
   - '&7''Du må hellere ikke bule den'''
-  name: '&eLille missilkrop'
+  name: 'Lille missilkrop'
   type:
   - '&7&oKomponent'
 SMALLFIN:
   description:
   - '&7Bruges til fremstilling af et missil'
-  name: '&eSmå missilfinner'
+  name: 'Små missilfinner'
   type:
   - '&7&oKomponent'
 SMALLMISSILE:
   description:
   - '&7Lille jord-til-jord-missil'
   - '&7Normal variant'
-  name: '&eLille GtG-missil'
+  name: 'Lille GtG-missil'
   stats:
   - '&8⇨ &7Rækkevidde: &e750 blokke'
   - '&8⇨ &7Kraft: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Lille jord-til-jord-missil'
   - '&7Præcis variant'
   - '&7''Lille Timmy havde ikke en chance'''
-  name: '&eLille GtG-missil AC'
+  name: 'Lille GtG-missil AC'
   stats:
   - '&8⇨ &7Rækkevidde: &e700 blokke'
   - '&8⇨ &7Kraft: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Lille jord-til-jord-missil'
   - '&7Højeksplosiv variant'
-  name: '&eLille GtG-missil HE'
+  name: 'Lille GtG-missil HE'
   stats:
   - '&8⇨ &7Rækkevidde: &e600 blokke'
   - '&8⇨ &7Kraft: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Lille jord-til-jord-missil'
   - '&7Langtrækkende variant'
   - '&7''Selv Timmy langt væk havde ikke en chance'''
-  name: '&eLille GtG-missil LR'
+  name: 'Lille GtG-missil LR'
   stats:
   - '&8⇨ &7Rækkevidde: &e900 blokke'
   - '&8⇨ &7Kraft: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Bruges til at fremstille et missil.'
   - '&7''Rør ikke ved den røde del'''
-  name: '&eLille sprænghoved'
+  name: 'Lille sprænghoved'
   type:
   - '&7&oKomponent'
 SUGARFUEL:
   description:
   - '&7Billigt, energirigt, perfekt til små missiler.'
-  name: '&eSukkerbrændstof'
+  name: 'Sukkerbrændstof'
   type:
   - '&7&oRessource'
 ULTRALITE_INGOT:
   description:
   - '&7Superlet barre, der bruges til missiler'
-  name: '&eUltraLite-barre'
+  name: 'UltraLite-barre'
   type:
   - '&7&oKomponent'
 ULTRALITE_PLATE:
   description:
   - '&7En superlet plade til missiler'
-  name: '&eUltraLite-plade'
+  name: 'UltraLite-plade'
   type:
   - '&7&oKomponent'
 WARHEAD:
   description:
   - '&7Bruges til at fremstille et missil.'
   - '&7''Kartoffel-væk'''
-  name: '&eMissilsprænghoved'
+  name: 'Missilsprænghoved'
   type:
   - '&7&oKomponent'
 WARHEADAP:
   description:
   - '&7Bruges til at lave AP-missiler'
   - '&7''Bunker-væk'''
-  name: '&eForstærket sprænghoved'
+  name: 'Forstærket sprænghoved'
   type:
   - '&7&oKomponent'

@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Ulepszona wersja kadłuba pocisku'
-  name: '&eZaawansowany korpus pocisku'
+  name: 'Zaawansowany korpus pocisku'
   type:
   - '&7&oKomponent'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Przeciwpociskowy / Przeciwelytrowy'
   - '&7Wariant przeciwpociskowy'
   - '&7''Fajerwerki Timmy''ego zostały odwołane'''
-  name: '&ePocisk przeciwrakietowy'
+  name: 'Pocisk przeciwrakietowy'
   stats:
   - '&8⇨ &7Zasięg: &e600 bloków'
   - '&8⇨ &7Siła: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7którzy używają elytry'
   - '&7Z wyjątkiem tych z'
   - '&7ID przypisanym do tego urządzenia'
-  name: '&6Wyrzutnia przeciw elytrom'
+  name: 'Wyrzutnia przeciw elytrom'
   type:
   - '&7&oMaszyna'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Przeciwpociskowy / Przeciwelytrowy'
   - '&7Wariant przeciwpociskowy'
   - '&7''Fajerwerki Timmy''ego zostały odwołane'''
-  name: '&ePocisk przeciw elytrom'
+  name: 'Pocisk przeciw elytrom'
   stats:
   - '&8⇨ &7Zasięg: &e700 bloków'
   - '&8⇨ &7Siła: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Namierza i zestrzeliwuje inne pociski w okolicy.'
-  name: '&6Wyrzutnia przeciwrakietowa'
+  name: 'Wyrzutnia przeciwrakietowa'
   type:
   - '&7&oMaszyna'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Trujący'
   - '&7Powoduje powolną i bolesną śmierć!'
-  name: '&eChlor'
+  name: 'Chlor'
   type:
   - '&7&oSurowiec'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Granulka chloru'
-  name: '&eTabletka chloru'
+  name: 'Tabletka chloru'
   type:
   - '&7&oSurowiec'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Sprasowane tak mocno, że stały się ciałem stałym'
-  name: '&eSprężony proszek wybuchowy'
+  name: 'Sprężony proszek wybuchowy'
   type:
   - '&7&oSurowiec'
 EXPLOSIVEPOWDER:
   description:
   - '&7Obchodź się ostrożnie!'
-  name: '&eProszek wybuchowy'
+  name: 'Proszek wybuchowy'
   type:
   - '&7&oSurowiec'
 GROUNDLAUNCHER:
   description:
   - '&7Ostrzeliwuje wskazany obszar na ziemi.'
-  name: '&6Wyrzutnia pocisków ziemia-ziemia'
+  name: 'Wyrzutnia pocisków ziemia-ziemia'
   stats:
   - '&8⇨ &7Domyślna wysokość przelotowa: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Poprowadzi cię?!?'
-  name: '&ePoradnik'
+  name: 'Poradnik'
   type:
   - '&7&oRóżne'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Głowica wypełniona ciężkimi materiałami wybuchowymi'
-  name: '&eCiężka głowica'
+  name: 'Ciężka głowica'
   type:
   - '&7&oKomponent'
 ICBMMISSILEBODY:
   description:
   - '&7Dopracowany do perfekcji, smukły, śmiercionośny.'
   - '&7Kadłub pocisku ICBM'
-  name: '&eKorpus ICBM'
+  name: 'Korpus ICBM'
   type:
   - '&7&oKomponent'
 MANPAD:
   description:
   - '&7Podręczne urządzenie przeciwpociskowe'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oBroń'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Czy zadziała na czołgi?'
-  name: '&cMina'
+  name: 'Mina'
   stats:
   - '&8⇨ &7Siła wybuchu: &e8'
   - '&8⇨ &7Losowe obrażenia: &eDo 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Pocisk GtG'
   - '&7Wariant zwykły'
   - '&7''Twój przyjazny sąsiedzki pocisk'''
-  name: '&ePocisk ziemia-ziemia'
+  name: 'Pocisk ziemia-ziemia'
   stats:
   - '&8⇨ &7Zasięg: &e1000 bloków'
   - '&8⇨ &7Siła: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Pocisk GtG'
   - '&7Wariant celny'
   - '&7''Twój przyjazny pocisk do czyszczenia pokoi'''
-  name: '&ePocisk ziemia-ziemia AC'
+  name: 'Pocisk ziemia-ziemia AC'
   stats:
   - '&8⇨ &7Zasięg: &e1250 bloków'
   - '&8⇨ &7Siła: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Zaawansowane pociski GtG'
   - '&7Wariant celny'
   - '&7''Całkiem celny, chyba'''
-  name: '&eZaawansowany pocisk ziemia-ziemia AC'
+  name: 'Zaawansowany pocisk ziemia-ziemia AC'
   stats:
   - '&8⇨ &7Zasięg: &e2000 bloków'
   - '&8⇨ &7Siła: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Zaawansowane pociski GtG'
   - '&7Wariant zwykły'
   - '&7''Napędzany przez SI (technicznie)'''
-  name: '&eZaawansowany pocisk ziemia-ziemia'
+  name: 'Zaawansowany pocisk ziemia-ziemia'
   stats:
   - '&8⇨ &7Zasięg: &e2000 bloków'
   - '&8⇨ &7Siła: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Pocisk przeciwpancerny GtG'
   - '&7Poziom 1 przeciwpancerny'
   - '&7''Twoja piwnica długo nie będzie bezpieczna!'''
-  name: '&ePocisk ziemia-ziemia AP'
+  name: 'Pocisk ziemia-ziemia AP I'
   stats:
   - '&8⇨ &7Przebija 1 blok przed wybuchem'
   - '&8⇨ &7Nie przebije obsydianu'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Pocisk przeciwpancerny GtG'
   - '&7Poziom 3 przeciwpancerny'
   - '&7''Twój bunkier zdecydowanie długo nie będzie bezpieczny!'''
-  name: '&ePocisk ziemia-ziemia AP'
+  name: 'Pocisk ziemia-ziemia AP III'
   stats:
   - '&8⇨ &7Przebija 2 bloki przed wybuchem'
   - '&8⇨ &775% szansy na przebicie obsydianu'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Pocisk przeciwpancerny GtG'
   - '&7Poziom 2 przeciwpancerny'
   - '&7''Twój bunkier długo nie będzie bezpieczny!'''
-  name: '&ePocisk ziemia-ziemia AP'
+  name: 'Pocisk ziemia-ziemia AP II'
   stats:
   - '&8⇨ &7Przebija 1 blok przed wybuchem'
   - '&8⇨ &750% szansy na przebicie obsydianu'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Kadłub pocisku z komputerem pokładowym'
-  name: '&eKorpus pocisku'
+  name: 'Korpus pocisku'
   type:
   - '&7&oKomponent'
 MISSILECLUSTER:
   description:
   - '&7Pocisk kasetowy, wypuszcza wiele pocisków przed trafieniem'
   - '&7''Usuwa wioski szybciej, niż zdążysz krzyknąć!'''
-  name: '&cPocisk kasetowy'
+  name: 'Pocisk kasetowy'
   stats:
   - '&8⇨ &7Zasięg: &e1600 bloków'
   - '&8⇨ &7Siła: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Ma duży promień wybuchu, ale małe obrażenia'
   - '&7Używany do wydobycia'
   - '&7''Lepszy niż 100 kilofów!'''
-  name: '&cPocisk wykopowy'
+  name: 'Pocisk wykopowy'
   stats:
   - '&8⇨ &7Zasięg: &e100 bloków'
   - '&8⇨ &7Siła: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Pozwalają lepiej kierować pociskiem'
-  name: '&eStateczniki pocisku'
+  name: 'Stateczniki pocisku'
   type:
   - '&7&oKomponent'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Pocisk oczyszczający'
   - '&7Uwalnia trujący gaz po trafieniu w cel'
   - '&7''Popełnij timmycyd.'''
-  name: '&cPocisk gazowy'
+  name: 'Pocisk gazowy'
   stats:
   - '&8⇨ &7Zasięg: &e1600 bloków'
   - '&8⇨ &7Siła: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Pocisk GtG'
   - '&7Wariant wysoko wybuchowy'
   - '&7''Twój niezbyt przyjazny sąsiedzki pocisk'''
-  name: '&ePocisk ziemia-ziemia HE'
+  name: 'Pocisk ziemia-ziemia HE'
   stats:
   - '&8⇨ &7Zasięg: &e1000 bloków'
   - '&8⇨ &7Siła: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Zaawansowane pociski GtG'
   - '&7Wariant wysoko wybuchowy'
   - '&7''Bardzo niebezpieczne, nie dotykać'''
-  name: '&eZaawansowany pocisk ziemia-ziemia HE'
+  name: 'Zaawansowany pocisk ziemia-ziemia HE'
   stats:
   - '&8⇨ &7Zasięg: &e2000 bloków'
   - '&8⇨ &7Siła: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Pocisk dalekiego zasięgu'
   - '&7Międzykontynentalny pocisk balistyczny'
   - '&7''Nigdzie nie jest bezpiecznie.'''
-  name: '&cPocisk ICBM'
+  name: 'Pocisk ICBM'
   stats:
   - '&8⇨ &7Zasięg: &e7000 bloków'
   - '&8⇨ &7Siła: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Pocisk GtG'
   - '&7Wariant dalekiego zasięgu'
   - '&7''Twój przyjazny miejski pocisk'''
-  name: '&ePocisk ziemia-ziemia LR'
+  name: 'Pocisk ziemia-ziemia LR'
   stats:
   - '&8⇨ &7Zasięg: &e1500 bloków'
   - '&8⇨ &7Siła: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Zaawansowane pociski GtG'
   - '&7Wariant dalekiego zasięgu'
   - '&7''Kończą mi się pomysły na opisy'''
-  name: '&eZaawansowany pocisk ziemia-ziemia LR'
+  name: 'Zaawansowany pocisk ziemia-ziemia LR'
   stats:
   - '&8⇨ &7Zasięg: &e2500 bloków'
   - '&8⇨ &7Siła: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Pocisk ogniowy'
   - '&7Pocisk napalmowy, po trafieniu rozrzuca ogień wszędzie.'
   - '&7''Usuwacz przedszkoli! Sprawdzony i przetestowany™'''
-  name: '&cPocisk napalmowy'
+  name: 'Pocisk napalmowy'
   stats:
   - '&8⇨ &7Zasięg: &e1600 bloków'
   - '&8⇨ &7Siła: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Wysyła sygnał czerwonego kamienia, gdy pocisk jest w promieniu 700 bloków'
-  name: '&eRadar pocisków'
+  name: 'Radar pocisków'
   type:
   - '&7&oMaszyna'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Pocisk pułapkowy'
   - '&7Mały wybuch, który uwalnia pajęczyny'
   - '&7''Nie pytaj, z czego jest zrobiony.'''
-  name: '&cLepki pocisk'
+  name: 'Lepki pocisk'
   stats:
   - '&8⇨ &7Zasięg: &e1600 bloków'
   - '&8⇨ &7Siła: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7TE IDENTYFIKATORY SĄ GLOBALNE'
   - '&7KAŻDY MOŻE JE ZMIENIĆ, JEŚLI'
   - '&7ZNA DANE ID'
-  name: '&6Lista graczy'
+  name: 'Lista graczy'
   type:
   - '&7&oRóżne'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Służy do śledzenia pocisków lub graczy do trafienia'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oKomponent'
 ROCKETFUEL:
   description:
   - '&7Płonie z mocą 1000 węgla...'
-  name: '&ePaliwo rakietowe'
+  name: 'Paliwo rakietowe'
   type:
   - '&7&oSurowiec'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Prosty komputer zdolny naprowadzać pocisk'
-  name: '&eProsty komputer lotu'
+  name: 'Prosty komputer lotu'
   type:
   - '&7&oKomponent'
 SMALLBODY:
   description:
   - '&7Używany przy tworzeniu pocisku'
   - '&7''Lepiej tego nie wgnieć'''
-  name: '&eMały kadłub pocisku'
+  name: 'Mały kadłub pocisku'
   type:
   - '&7&oKomponent'
 SMALLFIN:
   description:
   - '&7Używany przy tworzeniu pocisku'
-  name: '&eMałe stateczniki pocisku'
+  name: 'Małe stateczniki pocisku'
   type:
   - '&7&oKomponent'
 SMALLMISSILE:
   description:
   - '&7Mały pocisk ziemia-ziemia'
   - '&7Wariant zwykły'
-  name: '&eMały pocisk ziemia-ziemia'
+  name: 'Mały pocisk ziemia-ziemia'
   stats:
   - '&8⇨ &7Zasięg: &e750 bloków'
   - '&8⇨ &7Siła: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Mały pocisk ziemia-ziemia'
   - '&7Wariant celny'
   - '&7''Mały Timmy nie miał żadnych szans'''
-  name: '&eMały pocisk ziemia-ziemia AC'
+  name: 'Mały pocisk ziemia-ziemia AC'
   stats:
   - '&8⇨ &7Zasięg: &e700 bloków'
   - '&8⇨ &7Siła: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Mały pocisk ziemia-ziemia'
   - '&7Wariant wysoko wybuchowy'
-  name: '&eMały pocisk ziemia-ziemia HE'
+  name: 'Mały pocisk ziemia-ziemia HE'
   stats:
   - '&8⇨ &7Zasięg: &e600 bloków'
   - '&8⇨ &7Siła: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Mały pocisk ziemia-ziemia'
   - '&7Wariant dalekiego zasięgu'
   - '&7''Bardzo daleki timmy nie miał żadnych szans'''
-  name: '&eMały pocisk ziemia-ziemia LR'
+  name: 'Mały pocisk ziemia-ziemia LR'
   stats:
   - '&8⇨ &7Zasięg: &e900 bloków'
   - '&8⇨ &7Siła: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Używana przy tworzeniu pocisku.'
   - '&7''Nie dotykaj czerwonej części'''
-  name: '&eMała głowica'
+  name: 'Mała głowica'
   type:
   - '&7&oKomponent'
 SUGARFUEL:
   description:
   - '&7Tanie, bardzo energetyczne, idealne do małych pocisków.'
-  name: '&ePaliwo cukrowe'
+  name: 'Paliwo cukrowe'
   type:
   - '&7&oSurowiec'
 ULTRALITE_INGOT:
   description:
   - '&7Superlekka sztabka używana do pocisków'
-  name: '&eSztabka UltraLite'
+  name: 'Sztabka UltraLite'
   type:
   - '&7&oKomponent'
 ULTRALITE_PLATE:
   description:
   - '&7Superlekka płyta do pocisków'
-  name: '&ePłyta UltraLite'
+  name: 'Płyta UltraLite'
   type:
   - '&7&oKomponent'
 WARHEAD:
   description:
   - '&7Używana przy tworzeniu pocisku.'
   - '&7''Precz z ziemniakami'''
-  name: '&eGłowica pocisku'
+  name: 'Głowica pocisku'
   type:
   - '&7&oKomponent'
 WARHEADAP:
   description:
   - '&7Służy do tworzenia Pocisków przeciwpancernych'
   - '&7''Precz z bunkrami'''
-  name: '&eWzmocniona głowica'
+  name: 'Wzmocniona głowica'
   type:
   - '&7&oKomponent'

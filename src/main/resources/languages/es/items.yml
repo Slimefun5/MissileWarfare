@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Una versión mejorada del cuerpo del misil'
-  name: '&eCuerpo de misil avanzado'
+  name: 'Cuerpo de misil avanzado'
   type:
   - '&7&oComponente'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Antimisil / Antiélitros'
   - '&7Variante Antimisil'
   - '&7''Los fuegos artificiales de Timmy han sido cancelados'''
-  name: '&eMisil antimisiles'
+  name: 'Misil antimisiles'
   stats:
   - '&8⇨ &7Alcance: &e600 Bloques'
   - '&8⇨ &7Potencia: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7que estén usando élitros'
   - '&7Excluyendo a los que estén en el'
   - '&7ID asignado a este'
-  name: '&6Lanzador antiélitros'
+  name: 'Lanzador antiélitros'
   type:
   - '&7&oMáquina'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Antimisil / Antiélitros'
   - '&7Variante Antimisil'
   - '&7''Los fuegos artificiales de Timmy han sido cancelados'''
-  name: '&eMisil antiélitros'
+  name: 'Misil antiélitros'
   stats:
   - '&8⇨ &7Alcance: &e700 Bloques'
   - '&8⇨ &7Potencia: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Apunta y derriba otros misiles en el área.'
-  name: '&6Lanzador antimisiles'
+  name: 'Lanzador antimisiles'
   type:
   - '&7&oMáquina'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Venenoso'
   - '&7¡Provoca una muerte lenta y dolorosa!'
-  name: '&eCloro'
+  name: 'Cloro'
   type:
   - '&7&oRecurso'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Una bolita de Cloro'
-  name: '&ePastilla de cloro'
+  name: 'Pastilla de cloro'
   type:
   - '&7&oRecurso'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Comprimido tan fuerte que se volvió sólido'
-  name: '&ePólvora explosiva comprimida'
+  name: 'Pólvora explosiva comprimida'
   type:
   - '&7&oRecurso'
 EXPLOSIVEPOWDER:
   description:
   - '&7¡Manipular con cuidado!'
-  name: '&ePólvora explosiva'
+  name: 'Pólvora explosiva'
   type:
   - '&7&oRecurso'
 GROUNDLAUNCHER:
   description:
   - '&7Dispara a un área concreta del suelo.'
-  name: '&6Lanzador de misiles tierra-tierra'
+  name: 'Lanzador de misiles tierra-tierra'
   stats:
   - '&8⇨ &7Altitud de Crucero Predeterminada: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7¿¡¿Te guiará?!?'
-  name: '&eManual'
+  name: 'Manual'
   type:
   - '&7&oVarios'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Una ojiva cargada de explosivos pesados'
-  name: '&eOjiva pesada'
+  name: 'Ojiva pesada'
   type:
   - '&7&oComponente'
 ICBMMISSILEBODY:
   description:
   - '&7Diseñado a la perfección. Elegante. Letal.'
   - '&7El cuerpo del misil ICBM'
-  name: '&eCuerpo de ICBM'
+  name: 'Cuerpo de ICBM'
   type:
   - '&7&oComponente'
 MANPAD:
   description:
   - '&7Dispositivo antimisil de mano'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oArma'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7¿Funcionará con tanques?'
-  name: '&cMina'
+  name: 'Mina'
   stats:
   - '&8⇨ &7Potencia de Explosión: &e8'
   - '&8⇨ &7Daño Aleatorio: &eHasta 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Misil GtG'
   - '&7Variante Normal'
   - '&7''Tu misil amistoso de barrio'''
-  name: '&eMisil tierra-tierra'
+  name: 'Misil tierra-tierra'
   stats:
   - '&8⇨ &7Alcance: &e1000 Bloques'
   - '&8⇨ &7Potencia: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Misil GtG'
   - '&7Variante de Precisión'
   - '&7''Tu amistoso misil despeja-habitaciones'''
-  name: '&eMisil tierra-tierra AC'
+  name: 'Misil tierra-tierra AC'
   stats:
   - '&8⇨ &7Alcance: &e1250 Bloques'
   - '&8⇨ &7Potencia: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Misiles Avanzados GtG'
   - '&7Variante de Precisión'
   - '&7''Bastante preciso, supongo'''
-  name: '&eMisil tierra-tierra avanzado AC'
+  name: 'Misil tierra-tierra avanzado AC'
   stats:
   - '&8⇨ &7Alcance: &e2000 Bloques'
   - '&8⇨ &7Potencia: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Misiles Avanzados GtG'
   - '&7Variante Normal'
   - '&7''Impulsado por IA (técnicamente)'''
-  name: '&eMisil tierra-tierra avanzado'
+  name: 'Misil tierra-tierra avanzado'
   stats:
   - '&8⇨ &7Alcance: &e2000 Bloques'
   - '&8⇨ &7Potencia: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Misil Perforante GtG'
   - '&7AP de Nivel 1'
   - '&7''¡Tu sótano no estará a salvo por mucho tiempo!'''
-  name: '&eMisil tierra-tierra AP'
+  name: 'Misil tierra-tierra AP I'
   stats:
   - '&8⇨ &7Penetra 1 bloque antes de explotar'
   - '&8⇨ &7No atravesará la obsidiana'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Misil Perforante GtG'
   - '&7AP de Nivel 3'
   - '&7''¡Tu búnker desde luego no estará a salvo por mucho tiempo!'''
-  name: '&eMisil tierra-tierra AP'
+  name: 'Misil tierra-tierra AP III'
   stats:
   - '&8⇨ &7Penetra 2 bloques antes de explotar'
   - '&8⇨ &775% de probabilidad de atravesar la obsidiana'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Misil Perforante GtG'
   - '&7AP de Nivel 2'
   - '&7''¡Tu búnker no estará a salvo por mucho tiempo!'''
-  name: '&eMisil tierra-tierra AP'
+  name: 'Misil tierra-tierra AP II'
   stats:
   - '&8⇨ &7Penetra 1 bloque antes de explotar'
   - '&8⇨ &750% de probabilidad de atravesar la obsidiana'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Cuerpo de misil que contiene un ordenador de vuelo'
-  name: '&eCuerpo de misil'
+  name: 'Cuerpo de misil'
   type:
   - '&7&oComponente'
 MISSILECLUSTER:
   description:
   - '&7Misil de racimo. Despliega muchos misiles antes de impactar'
   - '&7''¡Borra aldeas más rápido de lo que puedes gritar!'''
-  name: '&cMisil de racimo'
+  name: 'Misil de racimo'
   stats:
   - '&8⇨ &7Alcance: &e1600 Bloques'
   - '&8⇨ &7Potencia: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Tiene un gran radio de explosión pero poco daño'
   - '&7Se usa para minar'
   - '&7''¡Mejor que 100 Picos!'''
-  name: '&cMisil de excavación'
+  name: 'Misil de excavación'
   stats:
   - '&8⇨ &7Alcance: &e100 Bloques'
   - '&8⇨ &7Potencia: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Capaz de dirigir mejor el misil'
-  name: '&eAletas de misil'
+  name: 'Aletas de misil'
   type:
   - '&7&oComponente'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Misil de Limpieza'
   - '&7Despliega gas venenoso al alcanzar un objetivo'
   - '&7''Comete Timmicidio.'''
-  name: '&cMisil de gas'
+  name: 'Misil de gas'
   stats:
   - '&8⇨ &7Alcance: &e1600 Bloques'
   - '&8⇨ &7Potencia: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Misil GtG'
   - '&7Variante Altamente Explosiva'
   - '&7''Tu misil no-tan-amistoso de barrio'''
-  name: '&eMisil tierra-tierra HE'
+  name: 'Misil tierra-tierra HE'
   stats:
   - '&8⇨ &7Alcance: &e1000 Bloques'
   - '&8⇨ &7Potencia: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Misiles Avanzados GtG'
   - '&7Variante Altamente Explosiva'
   - '&7''Muy peligroso, no tocar'''
-  name: '&eMisil tierra-tierra avanzado HE'
+  name: 'Misil tierra-tierra avanzado HE'
   stats:
   - '&8⇨ &7Alcance: &e2000 Bloques'
   - '&8⇨ &7Potencia: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Misil de Largo Alcance'
   - '&7Misil Balístico Intercontinental'
   - '&7''Ningún lugar es seguro.'''
-  name: '&cMisil ICBM'
+  name: 'Misil ICBM'
   stats:
   - '&8⇨ &7Alcance: &e7000 Bloques'
   - '&8⇨ &7Potencia: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Misil GtG'
   - '&7Variante de Largo Alcance'
   - '&7''Tu misil urbano amistoso'''
-  name: '&eMisil tierra-tierra LR'
+  name: 'Misil tierra-tierra LR'
   stats:
   - '&8⇨ &7Alcance: &e1500 Bloques'
   - '&8⇨ &7Potencia: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Misiles Avanzados GtG'
   - '&7Variante de Largo Alcance'
   - '&7''Se me acaban las ideas para las descripciones'''
-  name: '&eMisil tierra-tierra avanzado LR'
+  name: 'Misil tierra-tierra avanzado LR'
   stats:
   - '&8⇨ &7Alcance: &e2500 Bloques'
   - '&8⇨ &7Potencia: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Misil Incendiario'
   - '&7Misil de napalm. Lanza fuego por todas partes al impactar.'
   - '&7''¡Eliminador de guarderías! Probado y comprobado™'''
-  name: '&cMisil de napalm'
+  name: 'Misil de napalm'
   stats:
   - '&8⇨ &7Alcance: &e1600 Bloques'
   - '&8⇨ &7Potencia: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Emite una señal de redstone cuando un misil está a menos de 700 bloques'
-  name: '&eRadar de misiles'
+  name: 'Radar de misiles'
   type:
   - '&7&oMáquina'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Misil Trampa'
   - '&7Una pequeña explosión que libera telarañas'
   - '&7''No preguntes de qué está hecho.'''
-  name: '&cMisil pegajoso'
+  name: 'Misil pegajoso'
   stats:
   - '&8⇨ &7Alcance: &e1600 Bloques'
   - '&8⇨ &7Potencia: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ESTOS ID SON GLOBALES'
   - '&7CUALQUIERA PUEDE EDITARLOS SI'
   - '&7TIENE EL ID'
-  name: '&6Lista de jugadores'
+  name: 'Lista de jugadores'
   type:
   - '&7&oVarios'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Se usa para rastrear misiles o jugadores a los que golpear'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oComponente'
 ROCKETFUEL:
   description:
   - '&7Arde con la fuerza de 1000 carbones...'
-  name: '&eCombustible para cohetes'
+  name: 'Combustible para cohetes'
   type:
   - '&7&oRecurso'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Un ordenador simple capaz de guiar un misil'
-  name: '&eComputadora de vuelo simple'
+  name: 'Computadora de vuelo simple'
   type:
   - '&7&oComponente'
 SMALLBODY:
   description:
   - '&7Se usa en la creación de un misil'
   - '&7''Más te vale no abollar eso'''
-  name: '&eFuselaje de misil pequeño'
+  name: 'Fuselaje de misil pequeño'
   type:
   - '&7&oComponente'
 SMALLFIN:
   description:
   - '&7Se usa en la creación de un misil'
-  name: '&eAletas de misil pequeñas'
+  name: 'Aletas de misil pequeñas'
   type:
   - '&7&oComponente'
 SMALLMISSILE:
   description:
   - '&7Misil Tierra-Tierra Pequeño'
   - '&7Variante Normal'
-  name: '&eMisil tierra-tierra pequeño'
+  name: 'Misil tierra-tierra pequeño'
   stats:
   - '&8⇨ &7Alcance: &e750 Bloques'
   - '&8⇨ &7Potencia: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Misil Tierra-Tierra Pequeño'
   - '&7Variante de Precisión'
   - '&7''El pequeño Timmy nunca tuvo ninguna oportunidad'''
-  name: '&eMisil tierra-tierra pequeño AC'
+  name: 'Misil tierra-tierra pequeño AC'
   stats:
   - '&8⇨ &7Alcance: &e700 Bloques'
   - '&8⇨ &7Potencia: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Misil Tierra-Tierra Pequeño'
   - '&7Variante Altamente Explosiva'
-  name: '&eMisil tierra-tierra pequeño HE'
+  name: 'Misil tierra-tierra pequeño HE'
   stats:
   - '&8⇨ &7Alcance: &e600 Bloques'
   - '&8⇨ &7Potencia: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Misil Tierra-Tierra Pequeño'
   - '&7Variante de Largo Alcance'
   - '&7''El lejano Timmy nunca tuvo ninguna oportunidad'''
-  name: '&eMisil tierra-tierra pequeño LR'
+  name: 'Misil tierra-tierra pequeño LR'
   stats:
   - '&8⇨ &7Alcance: &e900 Bloques'
   - '&8⇨ &7Potencia: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Se usa en la creación de un misil.'
   - '&7''No toques la parte roja'''
-  name: '&eOjiva pequeña'
+  name: 'Ojiva pequeña'
   type:
   - '&7&oComponente'
 SUGARFUEL:
   description:
   - '&7Barato, de alta energía, perfecto para misiles pequeños.'
-  name: '&eCombustible de azúcar'
+  name: 'Combustible de azúcar'
   type:
   - '&7&oRecurso'
 ULTRALITE_INGOT:
   description:
   - '&7Lingote súper ligero usado para misiles'
-  name: '&eLingote UltraLite'
+  name: 'Lingote UltraLite'
   type:
   - '&7&oComponente'
 ULTRALITE_PLATE:
   description:
   - '&7Una placa súper ligera para misiles'
-  name: '&ePlaca UltraLite'
+  name: 'Placa UltraLite'
   type:
   - '&7&oComponente'
 WARHEAD:
   description:
   - '&7Se usa en la creación de un misil.'
   - '&7''Adiós-a-la-patata'''
-  name: '&eOjiva de misil'
+  name: 'Ojiva de misil'
   type:
   - '&7&oComponente'
 WARHEADAP:
   description:
   - '&7Se usa para crear Misiles AP'
   - '&7''Adiós-al-búnker'''
-  name: '&eOjiva reforzada'
+  name: 'Ojiva reforzada'
   type:
   - '&7&oComponente'

@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Uma versão melhorada do corpo de míssil'
-  name: '&eCorpo de Míssil Avançado'
+  name: 'Corpo de Míssil Avançado'
   type:
   - '&7&oComponente'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Antimíssil / Antiélitros'
   - '&7Variante Antimíssil'
   - '&7''Os fogos de artifício do Timmy foram cancelados'''
-  name: '&eMíssil Antimíssil'
+  name: 'Míssil Antimíssil'
   stats:
   - '&8⇨ &7Alcance: &e600 Blocos'
   - '&8⇨ &7Potência: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7que estejam a usar élitros'
   - '&7Excluindo os que estão no'
   - '&7ID atribuído a este'
-  name: '&6Lançador Antiélitros'
+  name: 'Lançador Antiélitros'
   type:
   - '&7&oMáquina'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Antimíssil / Antiélitros'
   - '&7Variante Antimíssil'
   - '&7''Os fogos de artifício do Timmy foram cancelados'''
-  name: '&eMíssil Antiélitros'
+  name: 'Míssil Antiélitros'
   stats:
   - '&8⇨ &7Alcance: &e700 Blocos'
   - '&8⇨ &7Potência: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Marca e abate outros mísseis na área.'
-  name: '&6Lançador Antimíssil'
+  name: 'Lançador Antimíssil'
   type:
   - '&7&oMáquina'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Venenoso'
   - '&7Provoca uma morte lenta e dolorosa!'
-  name: '&eCloro'
+  name: 'Cloro'
   type:
   - '&7&oRecurso'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Uma pastilha de Cloro'
-  name: '&ePastilha de Cloro'
+  name: 'Pastilha de Cloro'
   type:
   - '&7&oRecurso'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Comprimida com tanta força que se tornou sólida'
-  name: '&ePólvora Explosiva Comprimida'
+  name: 'Pólvora Explosiva Comprimida'
   type:
   - '&7&oRecurso'
 EXPLOSIVEPOWDER:
   description:
   - '&7Manuseia com cuidado!'
-  name: '&ePólvora Explosiva'
+  name: 'Pólvora Explosiva'
   type:
   - '&7&oRecurso'
 GROUNDLAUNCHER:
   description:
   - '&7Dispara sobre uma área indicada no solo.'
-  name: '&6Lançador de Mísseis GtG'
+  name: 'Lançador de Mísseis GtG'
   stats:
   - '&8⇨ &7Altitude de Cruzeiro Predefinida: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Vai Guiar-te?!?'
-  name: '&eLivro-Guia'
+  name: 'Livro-Guia'
   type:
   - '&7&oDiverso'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Uma ogiva carregada de explosivos pesados'
-  name: '&eOgiva Pesada'
+  name: 'Ogiva Pesada'
   type:
   - '&7&oComponente'
 ICBMMISSILEBODY:
   description:
   - '&7Concebido na perfeição, elegante, mortífero.'
   - '&7O corpo do míssil ICBM'
-  name: '&eCorpo de ICBM'
+  name: 'Corpo de ICBM'
   type:
   - '&7&oComponente'
 MANPAD:
   description:
   - '&7Dispositivo antimíssil de mão'
-  name: '&6Manpad'
+  name: 'Manpad'
   type:
   - '&7&oArma'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Será que funciona em tanques?'
-  name: '&cMina'
+  name: 'Mina'
   stats:
   - '&8⇨ &7Potência da Explosão: &e8'
   - '&8⇨ &7Dano Aleatório: &eAté 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7Míssil GtG'
   - '&7Variante Normal'
   - '&7''O teu simpático míssil de bairro'''
-  name: '&eMíssil GtG'
+  name: 'Míssil GtG'
   stats:
   - '&8⇨ &7Alcance: &e1000 Blocos'
   - '&8⇨ &7Potência: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7Míssil GtG'
   - '&7Variante Precisa'
   - '&7''O teu simpático míssil limpa-salas'''
-  name: '&eMíssil GtG AC'
+  name: 'Míssil GtG AC'
   stats:
   - '&8⇨ &7Alcance: &e1250 Blocos'
   - '&8⇨ &7Potência: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7Mísseis Avançados GtG'
   - '&7Variante Precisa'
   - '&7''Bastante preciso, acho eu'''
-  name: '&eMíssil Avançado GtG AC'
+  name: 'Míssil Avançado GtG AC'
   stats:
   - '&8⇨ &7Alcance: &e2000 Blocos'
   - '&8⇨ &7Potência: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7Mísseis Avançados GtG'
   - '&7Variante Normal'
   - '&7''Movido a IA (tecnicamente)'''
-  name: '&eMíssil Avançado GtG'
+  name: 'Míssil Avançado GtG'
   stats:
   - '&8⇨ &7Alcance: &e2000 Blocos'
   - '&8⇨ &7Potência: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7Míssil GtG Perfurante de Armadura'
   - '&7AP de Nível 1'
   - '&7''A tua cave não fica segura por muito tempo!'''
-  name: '&eMíssil GtG AP'
+  name: 'Míssil GtG AP I'
   stats:
   - '&8⇨ &7Penetra 1 bloco antes de explodir'
   - '&8⇨ &7Não atravessa obsidiana'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7Míssil GtG Perfurante de Armadura'
   - '&7AP de Nível 3'
   - '&7''O teu bunker não fica mesmo nada seguro por muito tempo!'''
-  name: '&eMíssil GtG AP'
+  name: 'Míssil GtG AP III'
   stats:
   - '&8⇨ &7Penetra 2 blocos antes de explodir'
   - '&8⇨ &775% de probabilidade de atravessar obsidiana'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7Míssil GtG Perfurante de Armadura'
   - '&7AP de Nível 2'
   - '&7''O teu bunker não fica seguro por muito tempo!'''
-  name: '&eMíssil GtG AP'
+  name: 'Míssil GtG AP II'
   stats:
   - '&8⇨ &7Penetra 1 bloco antes de explodir'
   - '&8⇨ &750% de probabilidade de atravessar obsidiana'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Corpo de míssil com um computador de voo'
-  name: '&eCorpo de Míssil'
+  name: 'Corpo de Míssil'
   type:
   - '&7&oComponente'
 MISSILECLUSTER:
   description:
   - '&7Míssil de fragmentação, liberta muitos mísseis antes de atingir'
   - '&7''Elimina aldeias mais depressa do que consegues gritar!'''
-  name: '&cMíssil de Fragmentação'
+  name: 'Míssil de Fragmentação'
   stats:
   - '&8⇨ &7Alcance: &e1600 Blocos'
   - '&8⇨ &7Potência: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Tem um grande raio de explosão mas pouco dano'
   - '&7Usado para minerar'
   - '&7''Melhor do que 100 Picaretas!'''
-  name: '&cMíssil de Escavação'
+  name: 'Míssil de Escavação'
   stats:
   - '&8⇨ &7Alcance: &e100 Blocos'
   - '&8⇨ &7Potência: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Capazes de dirigir melhor o míssil'
-  name: '&eAletas de Míssil'
+  name: 'Aletas de Míssil'
   type:
   - '&7&oComponente'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Míssil de Limpeza'
   - '&7Liberta gás venenoso ao atingir um alvo'
   - '&7''Comete timmicídio.'''
-  name: '&cMíssil de Gás'
+  name: 'Míssil de Gás'
   stats:
   - '&8⇨ &7Alcance: &e1600 Blocos'
   - '&8⇨ &7Potência: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7Míssil GtG'
   - '&7Variante de Alto Explosivo'
   - '&7''O teu nem-tão-simpático míssil de bairro'''
-  name: '&eMíssil GtG HE'
+  name: 'Míssil GtG HE'
   stats:
   - '&8⇨ &7Alcance: &e1000 Blocos'
   - '&8⇨ &7Potência: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7Mísseis Avançados GtG'
   - '&7Variante de Alto Explosivo'
   - '&7''Muito perigoso, não tocar'''
-  name: '&eMíssil Avançado GtG HE'
+  name: 'Míssil Avançado GtG HE'
   stats:
   - '&8⇨ &7Alcance: &e2000 Blocos'
   - '&8⇨ &7Potência: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Míssil de Longo Alcance'
   - '&7Míssil Balístico Intercontinental'
   - '&7''Não há sítio seguro.'''
-  name: '&cMíssil ICBM'
+  name: 'Míssil ICBM'
   stats:
   - '&8⇨ &7Alcance: &e7000 Blocos'
   - '&8⇨ &7Potência: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7Míssil GtG'
   - '&7Variante de Longo Alcance'
   - '&7''O teu simpático míssil de cidade'''
-  name: '&eMíssil GtG LR'
+  name: 'Míssil GtG LR'
   stats:
   - '&8⇨ &7Alcance: &e1500 Blocos'
   - '&8⇨ &7Potência: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7Mísseis Avançados GtG'
   - '&7Variante de Longo Alcance'
   - '&7''Estou a ficar sem ideias para as descrições'''
-  name: '&eMíssil Avançado GtG LR'
+  name: 'Míssil Avançado GtG LR'
   stats:
   - '&8⇨ &7Alcance: &e2500 Blocos'
   - '&8⇨ &7Potência: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Míssil Incendiário'
   - '&7Míssil de napalm, lança fogo por todo o lado ao atingir.'
   - '&7''Removedor de Infantários! Testado e aprovado™'''
-  name: '&cMíssil de Napalm'
+  name: 'Míssil de Napalm'
   stats:
   - '&8⇨ &7Alcance: &e1600 Blocos'
   - '&8⇨ &7Potência: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Emite um sinal de redstone quando um míssil está a menos de 700 blocos'
-  name: '&eRadar de Mísseis'
+  name: 'Radar de Mísseis'
   type:
   - '&7&oMáquina'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Míssil-Armadilha'
   - '&7Uma pequena explosão que liberta teias de aranha'
   - '&7''Não perguntes de que é feito.'''
-  name: '&cMíssil Pegajoso'
+  name: 'Míssil Pegajoso'
   stats:
   - '&8⇨ &7Alcance: &e1600 Blocos'
   - '&8⇨ &7Potência: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ESTES IDS SÃO GLOBAIS'
   - '&7QUALQUER UM PODE EDITÁ-LOS SE'
   - '&7TIVER O ID'
-  name: '&6Lista de Jogadores'
+  name: 'Lista de Jogadores'
   type:
   - '&7&oDiverso'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Usado para localizar mísseis ou jogadores a atingir'
-  name: '&eRadar'
+  name: 'Radar'
   type:
   - '&7&oComponente'
 ROCKETFUEL:
   description:
   - '&7Arde com a força de 1000 carvões...'
-  name: '&eCombustível de Foguetão'
+  name: 'Combustível de Foguetão'
   type:
   - '&7&oRecurso'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Um computador simples capaz de guiar um míssil'
-  name: '&eComputador de Voo Simples'
+  name: 'Computador de Voo Simples'
   type:
   - '&7&oComponente'
 SMALLBODY:
   description:
   - '&7Usada na criação de um míssil'
   - '&7''É melhor não a amolgares'''
-  name: '&eFuselagem de Míssil Pequeno'
+  name: 'Fuselagem de Míssil Pequeno'
   type:
   - '&7&oComponente'
 SMALLFIN:
   description:
   - '&7Usada na criação de um míssil'
-  name: '&eAletas de Míssil Pequeno'
+  name: 'Aletas de Míssil Pequeno'
   type:
   - '&7&oComponente'
 SMALLMISSILE:
   description:
   - '&7Míssil Solo-Solo Pequeno'
   - '&7Variante Normal'
-  name: '&eMíssil GtG Pequeno'
+  name: 'Míssil GtG Pequeno'
   stats:
   - '&8⇨ &7Alcance: &e750 Blocos'
   - '&8⇨ &7Potência: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Míssil Solo-Solo Pequeno'
   - '&7Variante Precisa'
   - '&7''O pequeno Timmy nunca teve hipótese'''
-  name: '&eMíssil GtG Pequeno AC'
+  name: 'Míssil GtG Pequeno AC'
   stats:
   - '&8⇨ &7Alcance: &e700 Blocos'
   - '&8⇨ &7Potência: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Míssil Solo-Solo Pequeno'
   - '&7Variante de Alto Explosivo'
-  name: '&eMíssil GtG Pequeno HE'
+  name: 'Míssil GtG Pequeno HE'
   stats:
   - '&8⇨ &7Alcance: &e600 Blocos'
   - '&8⇨ &7Potência: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Míssil Solo-Solo Pequeno'
   - '&7Variante de Longo Alcance'
   - '&7''O timmy lá muito ao longe nunca teve hipótese'''
-  name: '&eMíssil GtG Pequeno LR'
+  name: 'Míssil GtG Pequeno LR'
   stats:
   - '&8⇨ &7Alcance: &e900 Blocos'
   - '&8⇨ &7Potência: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Usada na criação de um míssil.'
   - '&7''Não toques na parte vermelha'''
-  name: '&eOgiva Pequena'
+  name: 'Ogiva Pequena'
   type:
   - '&7&oComponente'
 SUGARFUEL:
   description:
   - '&7Barato, muito energético, perfeito para mísseis pequenos.'
-  name: '&eCombustível de Açúcar'
+  name: 'Combustível de Açúcar'
   type:
   - '&7&oRecurso'
 ULTRALITE_INGOT:
   description:
   - '&7Lingote superleve usado em mísseis'
-  name: '&eLingote de UltraLite'
+  name: 'Lingote de UltraLite'
   type:
   - '&7&oComponente'
 ULTRALITE_PLATE:
   description:
   - '&7Uma placa superleve para mísseis'
-  name: '&ePlaca de UltraLite'
+  name: 'Placa de UltraLite'
   type:
   - '&7&oComponente'
 WARHEAD:
   description:
   - '&7Usada na criação de um míssil.'
   - '&7''Adeus-batata'''
-  name: '&eOgiva de Míssil'
+  name: 'Ogiva de Míssil'
   type:
   - '&7&oComponente'
 WARHEADAP:
   description:
   - '&7Usada para criar Mísseis AP'
   - '&7''Adeus-bunker'''
-  name: '&eOgiva Reforçada'
+  name: 'Ogiva Reforçada'
   type:
   - '&7&oComponente'

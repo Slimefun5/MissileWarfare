@@ -1,7 +1,7 @@
 ADVANCEDMISSILEBODY:
   description:
   - '&7Uzlabota raķetes korpusa versija'
-  name: '&eProgresīvs raķetes korpuss'
+  name: 'Progresīvs raķetes korpuss'
   type:
   - '&7&oSastāvdaļa'
 ANTIAIRMISSILE:
@@ -9,7 +9,7 @@ ANTIAIRMISSILE:
   - '&7Pretraķešu / pretelitru'
   - '&7Pretraķešu variants'
   - '&7''Timija uguņošana ir atcelta'''
-  name: '&ePretraķešu raķete'
+  name: 'Pretraķešu raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e600 bloki'
   - '&8⇨ &7Spēks: &e4'
@@ -23,7 +23,7 @@ ANTIELYTRA:
   - '&7kas lieto elitras'
   - '&7Izņemot tos, kuriem ir'
   - '&7šim piešķirtais ID'
-  name: '&6Pretelitru palaidējs'
+  name: 'Pretelitru palaidējs'
   type:
   - '&7&oMašīna'
   usage:
@@ -34,7 +34,7 @@ ANTIELYTRAMISSILE:
   - '&7Pretraķešu / pretelitru'
   - '&7Pretraķešu variants'
   - '&7''Timija uguņošana ir atcelta'''
-  name: '&ePretelitru raķete'
+  name: 'Pretelitru raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e700 bloki'
   - '&8⇨ &7Spēks: &e4'
@@ -45,7 +45,7 @@ ANTIELYTRAMISSILE:
 ANTIMISSILELAUNCHER:
   description:
   - '&7Notēmē un notriec citas raķetes apgabalā.'
-  name: '&6Pretraķešu palaidējs'
+  name: 'Pretraķešu palaidējs'
   type:
   - '&7&oMašīna'
   usage:
@@ -56,7 +56,7 @@ CHLORINE:
   description:
   - '&7Indīgs'
   - '&7Izraisa lēnu un sāpīgu nāvi!'
-  name: '&eHlors'
+  name: 'Hlors'
   type:
   - '&7&oResurss'
   usage:
@@ -64,25 +64,25 @@ CHLORINE:
 CHLORINEPELLET:
   description:
   - '&7Hlora lodīte'
-  name: '&eHlora lodīte'
+  name: 'Hlora lodīte'
   type:
   - '&7&oResurss'
 COMPRESSEDEXPLOSIVES:
   description:
   - '&7Saspiests tik stipri, ka kļuvis ciets'
-  name: '&eSaspiests sprāgstošais pulveris'
+  name: 'Saspiests sprāgstošais pulveris'
   type:
   - '&7&oResurss'
 EXPLOSIVEPOWDER:
   description:
   - '&7Rīkojies uzmanīgi!'
-  name: '&eSprāgstošais pulveris'
+  name: 'Sprāgstošais pulveris'
   type:
   - '&7&oResurss'
 GROUNDLAUNCHER:
   description:
   - '&7Šauj uz norādītu apgabalu uz zemes.'
-  name: '&6GtG raķešu palaidējs'
+  name: 'GtG raķešu palaidējs'
   stats:
   - '&8⇨ &7Noklusētais lidojuma augstums: &eY:120'
   type:
@@ -95,7 +95,7 @@ GROUNDLAUNCHER:
 GUIDEBOOK:
   description:
   - '&7Tā tevi vadīs?!?'
-  name: '&eCeļveža grāmata'
+  name: 'Ceļveža grāmata'
   type:
   - '&7&oDažādi'
   usage:
@@ -103,20 +103,20 @@ GUIDEBOOK:
 HEAVYWARHEAD:
   description:
   - '&7Kaujas galviņa, pilna ar smagām sprāgstvielām'
-  name: '&eSmaga kaujas galviņa'
+  name: 'Smaga kaujas galviņa'
   type:
   - '&7&oSastāvdaļa'
 ICBMMISSILEBODY:
   description:
   - '&7Izstrādāts līdz pilnībai. Slaids. Nāvējošs.'
   - '&7ICBM raķetes korpuss'
-  name: '&eICBM korpuss'
+  name: 'ICBM korpuss'
   type:
   - '&7&oSastāvdaļa'
 MANPAD:
   description:
   - '&7Rokas pretraķešu ierīce'
-  name: '&6Pārnēsājamais raķešu palaidējs'
+  name: 'Pārnēsājamais raķešu palaidējs'
   type:
   - '&7&oIerocis'
   usage:
@@ -125,7 +125,7 @@ MANPAD:
 MINE:
   description:
   - '&7Vai tā darbosies pret tankiem?'
-  name: '&cMīna'
+  name: 'Mīna'
   stats:
   - '&8⇨ &7Sprādziena spēks: &e8'
   - '&8⇨ &7Nejaušs bojājums: &eLīdz 10'
@@ -138,7 +138,7 @@ MISSILE:
   - '&7GtG raķete'
   - '&7Parastais variants'
   - '&7''Tava draudzīgā kaimiņu raķete'''
-  name: '&eGtG raķete'
+  name: 'GtG raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1000 bloki'
   - '&8⇨ &7Spēks: &e4.5'
@@ -151,7 +151,7 @@ MISSILEAC:
   - '&7GtG raķete'
   - '&7Precīzais variants'
   - '&7''Tava draudzīgā istabu tīrītāja raķete'''
-  name: '&eGtG raķete AC'
+  name: 'GtG raķete AC'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1250 bloki'
   - '&8⇨ &7Spēks: &e4.5'
@@ -164,7 +164,7 @@ MISSILEACADV:
   - '&7GtG progresīvās raķetes'
   - '&7Precīzais variants'
   - '&7''Diezgan precīzi, laikam'''
-  name: '&eGtG progresīvā raķete AC'
+  name: 'GtG progresīvā raķete AC'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e2000 bloki'
   - '&8⇨ &7Spēks: &e4.5'
@@ -177,7 +177,7 @@ MISSILEADV:
   - '&7GtG progresīvās raķetes'
   - '&7Parastais variants'
   - '&7''Darbina MI (tehniski)'''
-  name: '&eGtG progresīvā raķete'
+  name: 'GtG progresīvā raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e2000 bloki'
   - '&8⇨ &7Spēks: &e4'
@@ -190,7 +190,7 @@ MISSILEAPONE:
   - '&7GtG bruņu caursitoša raķete'
   - '&71. līmeņa AP'
   - '&7''Tavs pagrabs vairs ilgi nebūs drošs!'''
-  name: '&eGtG raķete AP'
+  name: 'GtG raķete AP I'
   stats:
   - '&8⇨ &7Izsit 1 bloku pirms sprādziena'
   - '&8⇨ &7Neizsitīs obsidiānu'
@@ -205,7 +205,7 @@ MISSILEAPTHR:
   - '&7GtG bruņu caursitoša raķete'
   - '&73. līmeņa AP'
   - '&7''Tavs bunkurs noteikti vairs ilgi nebūs drošs!'''
-  name: '&eGtG raķete AP'
+  name: 'GtG raķete AP III'
   stats:
   - '&8⇨ &7Izsit 2 blokus pirms sprādziena'
   - '&8⇨ &775% iespēja izsist obsidiānu'
@@ -221,7 +221,7 @@ MISSILEAPTWO:
   - '&7GtG bruņu caursitoša raķete'
   - '&72. līmeņa AP'
   - '&7''Tavs bunkurs vairs ilgi nebūs drošs!'''
-  name: '&eGtG raķete AP'
+  name: 'GtG raķete AP II'
   stats:
   - '&8⇨ &7Izsit 1 bloku pirms sprādziena'
   - '&8⇨ &750% iespēja izsist obsidiānu'
@@ -235,14 +235,14 @@ MISSILEAPTWO:
 MISSILEBODY:
   description:
   - '&7Raķetes korpuss ar lidojuma datoru'
-  name: '&eRaķetes korpuss'
+  name: 'Raķetes korpuss'
   type:
   - '&7&oSastāvdaļa'
 MISSILECLUSTER:
   description:
   - '&7Kasešu raķete, pirms trāpīšanas izmet daudzas raķetes'
   - '&7''Iznīcina ciemus ātrāk, nekā tu paspēj iekliegties!'''
-  name: '&cKasešu raķete'
+  name: 'Kasešu raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1600 bloki'
   - '&8⇨ &7Spēks: &e4'
@@ -256,7 +256,7 @@ MISSILEEXCAV:
   - '&7Liels sprādziena rādiuss, bet mazi bojājumi'
   - '&7Izmanto ieguvei'
   - '&7''Labāk nekā 100 cērtes!'''
-  name: '&cRakšanas raķete'
+  name: 'Rakšanas raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e100 bloki'
   - '&8⇨ &7Spēks: &e14'
@@ -267,7 +267,7 @@ MISSILEEXCAV:
 MISSILEFINS:
   description:
   - '&7Spēj labāk virzīt raķeti'
-  name: '&eRaķetes stabilizatori'
+  name: 'Raķetes stabilizatori'
   type:
   - '&7&oSastāvdaļa'
 MISSILEGAS:
@@ -275,7 +275,7 @@ MISSILEGAS:
   - '&7Tīrīšanas raķete'
   - '&7Trāpot mērķī, izlaiž indīgu gāzi'
   - '&7''Izdari timijcīdu.'''
-  name: '&cGāzes raķete'
+  name: 'Gāzes raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1600 bloki'
   - '&8⇨ &7Spēks: &e0.5'
@@ -288,7 +288,7 @@ MISSILEHE:
   - '&7GtG raķete'
   - '&7Ļoti sprādzienbīstams variants'
   - '&7''Tava ne tik draudzīgā kaimiņu raķete'''
-  name: '&eGtG raķete HE'
+  name: 'GtG raķete HE'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1000 bloki'
   - '&8⇨ &7Spēks: &e5'
@@ -301,7 +301,7 @@ MISSILEHEADV:
   - '&7GtG progresīvās raķetes'
   - '&7Ļoti sprādzienbīstams variants'
   - '&7''Ļoti bīstams, neaiztiec'''
-  name: '&eGtG progresīvā raķete HE'
+  name: 'GtG progresīvā raķete HE'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e2000 bloki'
   - '&8⇨ &7Spēks: &e6'
@@ -314,7 +314,7 @@ MISSILEICBM:
   - '&7Tāldarbības raķete'
   - '&7Starpkontinentālā ballistiskā raķete'
   - '&7''Nekur nav droši.'''
-  name: '&cICBM raķete'
+  name: 'ICBM raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e7000 bloki'
   - '&8⇨ &7Spēks: &e10'
@@ -327,7 +327,7 @@ MISSILELR:
   - '&7GtG raķete'
   - '&7Tāla darbības rādiusa variants'
   - '&7''Tava draudzīgā pilsētas raķete'''
-  name: '&eGtG raķete LR'
+  name: 'GtG raķete LR'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1500 bloki'
   - '&8⇨ &7Spēks: &e4.5'
@@ -340,7 +340,7 @@ MISSILELRADV:
   - '&7GtG progresīvās raķetes'
   - '&7Tāla darbības rādiusa variants'
   - '&7''Man beidzas idejas aprakstiem'''
-  name: '&eGtG progresīvā raķete LR'
+  name: 'GtG progresīvā raķete LR'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e2500 bloki'
   - '&8⇨ &7Spēks: &e4'
@@ -353,7 +353,7 @@ MISSILENAPALM:
   - '&7Uguns raķete'
   - '&7Napalma raķete, trāpot izmet uguni visapkārt.'
   - '&7''Bērnudārzu likvidētājs! Pārbaudīts un izmēģināts™'''
-  name: '&cNapalma raķete'
+  name: 'Napalma raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1600 bloki'
   - '&8⇨ &7Spēks: &e2'
@@ -364,7 +364,7 @@ MISSILENAPALM:
 MISSILERADAR:
   description:
   - '&7Izstaro sarkanakmens signālu, kad raķete ir 700 bloku robežās'
-  name: '&eRaķešu radars'
+  name: 'Raķešu radars'
   type:
   - '&7&oMašīna'
   usage:
@@ -375,7 +375,7 @@ MISSILESTICK:
   - '&7Slazdu raķete'
   - '&7Neliels sprādziens, kas izlaiž zirnekļtīklus'
   - '&7''Nejautā, no kā tā ir taisīta.'''
-  name: '&cLipīgā raķete'
+  name: 'Lipīgā raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e1600 bloki'
   - '&8⇨ &7Spēks: &e1'
@@ -388,7 +388,7 @@ PLAYERLIST:
   - '&7ŠIE ID IR GLOBĀLI'
   - '&7IKVIENS TOS VAR REDIĢĒT, JA'
   - '&7VIŅAM IR ŠIS ID'
-  name: '&6Spēlētāju saraksts'
+  name: 'Spēlētāju saraksts'
   type:
   - '&7&oDažādi'
   usage:
@@ -396,39 +396,39 @@ PLAYERLIST:
 RADAR:
   description:
   - '&7Izmanto, lai izsekotu raķetes vai trāpāmos spēlētājus'
-  name: '&eRadars'
+  name: 'Radars'
   type:
   - '&7&oSastāvdaļa'
 ROCKETFUEL:
   description:
   - '&7Deg ar 1000 ogļu spēku...'
-  name: '&eRaķešu degviela'
+  name: 'Raķešu degviela'
   type:
   - '&7&oResurss'
 SIMPLEFLIGHTCOMPUTER:
   description:
   - '&7Vienkāršs dators, kas spēj vadīt raķeti'
-  name: '&eVienkāršs lidojuma dators'
+  name: 'Vienkāršs lidojuma dators'
   type:
   - '&7&oSastāvdaļa'
 SMALLBODY:
   description:
   - '&7Izmanto raķetes izveidē'
   - '&7''Labāk to nesaliec'''
-  name: '&eMazas raķetes korpuss'
+  name: 'Mazas raķetes korpuss'
   type:
   - '&7&oSastāvdaļa'
 SMALLFIN:
   description:
   - '&7Izmanto raķetes izveidē'
-  name: '&eMazas raķetes stabilizatori'
+  name: 'Mazas raķetes stabilizatori'
   type:
   - '&7&oSastāvdaļa'
 SMALLMISSILE:
   description:
   - '&7Maza zeme-zeme raķete'
   - '&7Parastais variants'
-  name: '&eMaza GtG raķete'
+  name: 'Maza GtG raķete'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e750 bloki'
   - '&8⇨ &7Spēks: &e3'
@@ -441,7 +441,7 @@ SMALLMISSILEAC:
   - '&7Maza zeme-zeme raķete'
   - '&7Precīzais variants'
   - '&7''Mazajam Timijam nebija ne mazāko izredžu'''
-  name: '&eMaza GtG raķete AC'
+  name: 'Maza GtG raķete AC'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e700 bloki'
   - '&8⇨ &7Spēks: &e3'
@@ -453,7 +453,7 @@ SMALLMISSILEHE:
   description:
   - '&7Maza zeme-zeme raķete'
   - '&7Ļoti sprādzienbīstams variants'
-  name: '&eMaza GtG raķete HE'
+  name: 'Maza GtG raķete HE'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e600 bloki'
   - '&8⇨ &7Spēks: &e3.5'
@@ -466,7 +466,7 @@ SMALLMISSILELR:
   - '&7Maza zeme-zeme raķete'
   - '&7Tāla darbības rādiusa variants'
   - '&7''Ļoti tālajam Timijam nebija ne mazāko izredžu'''
-  name: '&eMaza GtG raķete LR'
+  name: 'Maza GtG raķete LR'
   stats:
   - '&8⇨ &7Darbības rādiuss: &e900 bloki'
   - '&8⇨ &7Spēks: &e3'
@@ -478,38 +478,38 @@ SMALLWARHEAD:
   description:
   - '&7Izmanto raķetes izveidē.'
   - '&7''Neaiztiec sarkano daļu'''
-  name: '&eMaza kaujas galviņa'
+  name: 'Maza kaujas galviņa'
   type:
   - '&7&oSastāvdaļa'
 SUGARFUEL:
   description:
   - '&7Lēta, augstas enerģijas, ideāla mazām raķetēm.'
-  name: '&eCukura degviela'
+  name: 'Cukura degviela'
   type:
   - '&7&oResurss'
 ULTRALITE_INGOT:
   description:
   - '&7Īpaši viegls lietnis, ko izmanto raķetēm'
-  name: '&eUltraLite lietnis'
+  name: 'UltraLite lietnis'
   type:
   - '&7&oSastāvdaļa'
 ULTRALITE_PLATE:
   description:
   - '&7Īpaši viegla plāksne raķetēm'
-  name: '&eUltraLite plāksne'
+  name: 'UltraLite plāksne'
   type:
   - '&7&oSastāvdaļa'
 WARHEAD:
   description:
   - '&7Izmanto raķetes izveidē.'
   - '&7''Kartupeļu iznīcinātājs'''
-  name: '&eRaķetes kaujas galviņa'
+  name: 'Raķetes kaujas galviņa'
   type:
   - '&7&oSastāvdaļa'
 WARHEADAP:
   description:
   - '&7Izmanto AP raķešu izveidei'
   - '&7''Bunkuru iznīcinātājs'''
-  name: '&ePastiprināta kaujas galviņa'
+  name: 'Pastiprināta kaujas galviņa'
   type:
   - '&7&oSastāvdaļa'
