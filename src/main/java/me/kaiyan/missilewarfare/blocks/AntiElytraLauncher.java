@@ -8,7 +8,6 @@ import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockDispenseHandler;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockPlaceHandler;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockUseHandler;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import me.kaiyan.missilewarfare.MissileWarfare;
 import me.kaiyan.missilewarfare.missiles.ElytraMissileController;
 import me.kaiyan.missilewarfare.util.PlayerID;
@@ -21,6 +20,7 @@ import net.md_5.bungee.api.ChatMessageType;
 import net.md_5.bungee.api.chat.ComponentBuilder;
 import org.bukkit.Material;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import me.kaiyan.missilewarfare.util.MaterialCompat;
 import org.bukkit.NamespacedKey;
 import org.bukkit.OfflinePlayer;
@@ -32,6 +32,7 @@ import me.kaiyan.missilewarfare.util.BlockDataCompat;
 import org.bukkit.entity.Player;
 import org.bukkit.event.block.BlockDispenseEvent;
 import org.bukkit.event.block.BlockPlaceEvent;
+import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.persistence.PersistentDataContainer;
 import org.bukkit.persistence.PersistentDataType;
@@ -173,9 +174,10 @@ public class AntiElytraLauncher extends SlimefunItem {
      * @param target the player to target
      */
     public void fireMissile(@Nonnull Dispenser disp, @Nonnull Player target) {
-        ItemStack missileitem = VariantsAPI.getOtherFirstMissile(disp.getInventory(), SlimefunItem.getById("ANTIELYTRAMISSILE"));
-        if (SlimefunItem.getByItem(missileitem) == SlimefunItem.getById("ANTIELYTRAMISSILE")) {
-            ItemUtils.consumeItem(missileitem, false);
+        Inventory inventory = disp.getInventory();
+        int missileSlot = VariantsAPI.getOtherFirstMissileSlot(inventory, SlimefunItem.getById("ANTIELYTRAMISSILE"));
+        if (missileSlot >= 0) {
+            InventoryCompat.consumeSlot(inventory, missileSlot, 1, false);
             ElytraMissileController missile = new ElytraMissileController(5, 2.5f, disp.getBlock().getLocation().add(new Vector(0.5, 1.5, 0.5)).toVector(), disp.getWorld(), target);
             missile.FireMissile(target);
         } else {

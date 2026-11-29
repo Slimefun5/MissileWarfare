@@ -8,7 +8,6 @@ import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockDispenseHandler;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockPlaceHandler;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockUseHandler;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import me.kaiyan.missilewarfare.items.MissileClass;
 import me.kaiyan.missilewarfare.MissileWarfare;
 import me.kaiyan.missilewarfare.missiles.MissileController;
@@ -17,6 +16,7 @@ import me.kaiyan.missilewarfare.util.VariantsAPI;
 import org.bukkit.ChatColor;
 import org.bukkit.Material;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import me.kaiyan.missilewarfare.util.MaterialCompat;
 import org.bukkit.NamespacedKey;
 import org.bukkit.World;
@@ -33,6 +33,7 @@ import org.bukkit.conversations.StringPrompt;
 import org.bukkit.entity.Player;
 import org.bukkit.event.block.BlockDispenseEvent;
 import org.bukkit.event.block.BlockPlaceEvent;
+import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.persistence.PersistentDataContainer;
 import org.bukkit.persistence.PersistentDataType;
@@ -243,13 +244,15 @@ public class GroundMissileLauncher extends SlimefunItem {
      * @param disp the dispenser block acting as the launcher
      */
     public void fireMissile(@Nonnull Dispenser disp) {
-        ItemStack missileitem = VariantsAPI.getFirstMissile(disp.getInventory());
+        Inventory inventory = disp.getInventory();
+        int missileSlot = VariantsAPI.getFirstMissileSlot(inventory);
+        ItemStack missileitem = missileSlot >= 0 ? inventory.getItem(missileSlot) : null;
         int type = VariantsAPI.getIntTypeFromSlimefunitem(SlimefunItem.getByItem(missileitem));
 
         MissileClass missile = VariantsAPI.missileStatsFromType(type);
         boolean fired = fireMissile(disp, missile);
         if (fired) {
-            ItemUtils.consumeItem(missileitem, false);
+            InventoryCompat.consumeSlot(inventory, missileSlot, 1, false);
         }
     }
 

@@ -153,38 +153,36 @@ public class VariantsAPI {
     }
 
     /**
-     * Returns the first missile item found in the given inventory.
+     * Returns the slot of the first missile item found in the given inventory.
      *
      * @param inv the inventory to search
-     * @return the first missile ItemStack, or {@code null} if none found
+     * @return the slot of the first missile, or {@code -1} if none found
      */
-    @Nullable
-    public static ItemStack getFirstMissile(@Nonnull Inventory inv) {
-        for (ItemStack item : inv) {
-            SlimefunItem slimefun_item = SlimefunItem.getByItem(item);
+    public static int getFirstMissileSlot(@Nonnull Inventory inv) {
+        for (int slot = 0; slot < inv.getSize(); slot++) {
+            SlimefunItem slimefun_item = SlimefunItem.getByItem(inv.getItem(slot));
             if (slimefun_item != null && getIntTypeFromSlimefunitem(slimefun_item) != 0) {
-                return item;
+                return slot;
             }
         }
-        return null;
+        return -1;
     }
 
     /**
-     * Returns the first missile item in the inventory that matches the given Slimefun item type.
+     * Returns the slot of the first missile item in the inventory that matches the given Slimefun item type.
      *
      * @param inv          the inventory to search
      * @param slimefunItem the Slimefun item to match against
-     * @return the first matching ItemStack, or {@code null} if none found
+     * @return the slot of the first matching item, or {@code -1} if none found
      */
-    @Nullable
-    public static ItemStack getOtherFirstMissile(@Nonnull Inventory inv, @Nonnull SlimefunItem slimefunItem) {
-        for (ItemStack item : inv) {
-            SlimefunItem _item = SlimefunItem.getByItem(item);
+    public static int getOtherFirstMissileSlot(@Nonnull Inventory inv, @Nonnull SlimefunItem slimefunItem) {
+        for (int slot = 0; slot < inv.getSize(); slot++) {
+            SlimefunItem _item = SlimefunItem.getByItem(inv.getItem(slot));
             if (_item != null && _item.getId().equals(slimefunItem.getId())) {
-                return item;
+                return slot;
             }
         }
-        return null;
+        return -1;
     }
 
     /**

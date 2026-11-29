@@ -6,7 +6,6 @@ import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockDispenseHandler;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockPlaceHandler;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import me.kaiyan.missilewarfare.MissileWarfare;
 import me.kaiyan.missilewarfare.missiles.MissileController;
 import me.kaiyan.missilewarfare.util.Messages;
@@ -15,6 +14,7 @@ import me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config;
 import me.mrCookieSlime.Slimefun.Objects.handlers.BlockTicker;
 import org.bukkit.Material;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import me.kaiyan.missilewarfare.util.MaterialCompat;
 import org.bukkit.NamespacedKey;
 import org.bukkit.block.Block;
@@ -24,6 +24,7 @@ import org.bukkit.block.TileState;
 import me.kaiyan.missilewarfare.util.BlockDataCompat;
 import org.bukkit.event.block.BlockDispenseEvent;
 import org.bukkit.event.block.BlockPlaceEvent;
+import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.persistence.PersistentDataContainer;
 import org.bukkit.persistence.PersistentDataType;
@@ -121,9 +122,10 @@ public class AntiMissileLauncher extends SlimefunItem {
      * @param target the missile controller to intercept
      */
     public void fireMissile(@Nonnull Dispenser disp, @Nonnull MissileController target) {
-        ItemStack missileitem = VariantsAPI.getOtherFirstMissile(disp.getInventory(), SlimefunItem.getById("ANTIAIRMISSILE"));
-        if (SlimefunItem.getByItem(missileitem) == SlimefunItem.getById("ANTIAIRMISSILE")) {
-            ItemUtils.consumeItem(missileitem, false);
+        Inventory inventory = disp.getInventory();
+        int missileSlot = VariantsAPI.getOtherFirstMissileSlot(inventory, SlimefunItem.getById("ANTIAIRMISSILE"));
+        if (missileSlot >= 0) {
+            InventoryCompat.consumeSlot(inventory, missileSlot, 1, false);
             MissileController missile = new MissileController(false, disp.getBlock().getLocation().add(new Vector(0.5, 1.35, 0.5)).toVector(), new Vector(0, 0, 0), 8, disp.getWorld(), 3, 0, 0, new Vector(0, 0, 0));
             missile.FireMissileAtMissile(target);
         }
