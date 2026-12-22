@@ -52,6 +52,11 @@ public class MissileWarfare extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
+        if (!RequiredSlimefun.isPresent()) {
+            RequiredSlimefun.disable(this);
+            return;
+        }
+
         int pluginId = 31437;
         // Consolidated metrics: only start our own bStats if the server opted out (metrics.disable-addon-metrics = false).
         if (Slimefun.getCfg().contains("metrics.disable-addon-metrics") && !Slimefun.getCfg().getBoolean("metrics.disable-addon-metrics")) {
@@ -508,6 +513,10 @@ public class MissileWarfare extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onDisable() {
+        if (activemissiles == null) {
+            return;
+        }
+
         for (MissileController missile : activemissiles) {
             try {
                 missile.armourStand.remove();
