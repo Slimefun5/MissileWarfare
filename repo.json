@@ -2,5 +2,6 @@
   "format": 4,
   "name": "MissileWarfare",
   "importName": "missile-warfare",
+  "id": "git:205dbea263fcfc95792a6866e881140fb66324fd",
   "description": "A slimefun addon aimed towards missiles and other kinds of warfare"
 }
